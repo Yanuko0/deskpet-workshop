@@ -1,7 +1,22 @@
 {
  "v": 1,
- "updated": "2026-12-17T02:28:47.847Z",
- "games": [],
+ "updated": "2026-12-17T03:27:26.164Z",
+ "games": [
+  {
+   "v": 1,
+   "kind": "game",
+   "id": "gmxqzzwmggfr",
+   "name": "總之弱弱的診所",
+   "desc": "https://x.com/sabaaa_m/status/2129466877315604770?ref_src=tw",
+   "url": "https://15504.sv07.novelgame.jp/vip/?title=%E3%81%A8%E3%82%8A%E3%81%BE%E3%82%88%E3%82%8F%E3%82%88%E3%82%8F%E3%82%AF%E3%83%AA%E3%83%8B%E3%83%83%E3%82%AF&url=aHR0cHM6Ly9kbTF5Y3JpOHEzNDZkLmNsb3VkZnJvbnQubmV0L2dhbWUvMTU1MDQvdG9yaXlvd2EvaW5kZXguaHRtbD92aXA9MQ==",
+   "thumb": "thumb.jpg",
+   "by": "さばみぞれ",
+   "at": "2026-12-17T03:27:21.328Z",
+   "ver": 1,
+   "up": "",
+   "oh": "191c23a3b3f55931d089bb10ee7587910dcf1184e0bbfed4e06b077f12b8e38c"
+  }
+ ],
  "skins": [],
  "l2d": [
   {
