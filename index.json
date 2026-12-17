@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-17T09:49:44.890Z",
+ "updated": "2026-12-17T09:53:49.928Z",
  "games": [
   {
    "v": 1,
@@ -540,7 +540,7 @@
    "by": "Eikanya/Live2d-model",
    "at": "2026-12-17T09:32:14.914Z",
    "ver": 1,
-   "up": "",
+   "up": "2026-12-17T09:53:33.870Z",
    "oh": "7b9d117ed55f6dbe1598947ea5d9e35191ebe4dbea19ff801d9a0d4ada4f4635"
   },
   {
@@ -993,5 +993,128 @@
    "up": "",
    "oh": "93ef62637451b3284d1573a926f95276682e6708f06dc854a5add3a2ee74593b"
   }
- ]
+ ],
+ "tagdefs": {
+  "tags": [
+   {
+    "name": "休閒",
+    "ic": "☕",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "解謎",
+    "ic": "🧩",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "恐怖",
+    "ic": "👻",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "動作",
+    "ic": "⚔️",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "冒險",
+    "ic": "🗺️",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "模擬",
+    "ic": "🏪",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "劇情",
+    "ic": "📖",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "手機可玩",
+    "ic": "📱",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "多人",
+    "ic": "👥",
+    "kinds": [
+     "game"
+    ]
+   },
+   {
+    "name": "可愛",
+    "ic": "🎀",
+    "kinds": [
+     "skin",
+     "l2d"
+    ]
+   },
+   {
+    "name": "帥氣",
+    "ic": "😎",
+    "kinds": [
+     "skin",
+     "l2d"
+    ]
+   },
+   {
+    "name": "動物",
+    "ic": "🐾",
+    "kinds": [
+     "skin",
+     "l2d"
+    ]
+   },
+   {
+    "name": "原創",
+    "ic": "✏️",
+    "kinds": [
+     "skin",
+     "l2d"
+    ]
+   },
+   {
+    "name": "二創",
+    "ic": "🎨",
+    "kinds": [
+     "skin",
+     "l2d"
+    ]
+   },
+   {
+    "name": "節慶",
+    "ic": "🎉",
+    "kinds": [
+     "skin",
+     "l2d"
+    ]
+   },
+   {
+    "name": "會動",
+    "ic": "✨",
+    "kinds": [
+     "skin"
+    ]
+   }
+  ],
+  "alias": {}
+ }
 }
