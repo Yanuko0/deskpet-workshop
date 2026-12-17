@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrf3ndgxnhr",
+ "name": "碧藍航線-濟安 異域綺夢",
+ "desc": "艦船：濟安｜造型：異域綺夢｜原始檔名：jian_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 9732243,
+ "sha": "8ed612ff8a5ed12c6e626add89b603f37094fa1f93d81d220bca764932d7207d",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T10:29:38.452Z",
+ "ver": 1,
+ "oh": "faddafcf4897f78d09be857a67ae040799b4c2f92ae1ca163da96c066a46b033"
+}

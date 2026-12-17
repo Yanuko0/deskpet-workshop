@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrf3b109bxb",
+ "name": "碧藍航線-格奈森瑙 夢魘魅影",
+ "desc": "艦船：格奈森瑙｜造型：夢魘魅影｜原始檔名：genaisennao_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 3882441,
+ "sha": "4516cb4c66df378e764037afc3d607bedbbef14fd8e87ad31f799ce7abf22359",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T10:29:22.452Z",
+ "ver": 1,
+ "oh": "eca1158dc42e1709635a864a1fda39f0cc582a246585270aec2ab348513af0df"
+}
