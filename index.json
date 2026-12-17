@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-17T02:26:47.381Z",
+ "updated": "2026-12-17T02:28:47.847Z",
  "games": [],
  "skins": [],
  "l2d": [
@@ -21,24 +21,6 @@
    "ver": 1,
    "up": "",
    "oh": "edcd03d49f7aa98c98cfd9b6d0294425b3a2d9356b693fbea2063a2bdd929d6a"
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxqwhte48ywa",
-   "name": "feiteliedadi_4",
-   "desc": "",
-   "thumb": "thumb.png",
-   "spine": false,
-   "v2": false,
-   "bytes": 36920108,
-   "sha": "e080d87e14e12f195f1d466150b386abcc33b6192b10455f06e26a49b56216c2",
-   "lic": "",
-   "by": "立瑜",
-   "at": "2026-12-17T01:48:46.732Z",
-   "ver": 1,
-   "up": "",
-   "oh": "65338094c2498ab7d430f71ada8f19b560427bdcebbe7ef8504f721c9ed7c5d1"
   }
  ]
 }
