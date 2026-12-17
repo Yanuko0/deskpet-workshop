@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxroomvrg52u",
+ "name": "碧藍航線-伊吹 永夢的青女",
+ "desc": "艦船：伊吹｜造型：永夢的青女｜原始檔名：yichui_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 6550630,
+ "sha": "f6a68fb50fd205d316e99831c71ce159e39564c132e4ceccdf94abb8d630a8d6",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:57:54.135Z",
+ "ver": 1,
+ "oh": "98ca60e784a58dc607bce30fc501a435b809e79581ecc8343201118cb58baf4b"
+}

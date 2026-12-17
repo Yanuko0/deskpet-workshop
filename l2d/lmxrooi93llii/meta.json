@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrooi93llii",
+ "name": "碧藍航線-雪風 冬之雪風",
+ "desc": "艦船：雪風｜造型：冬之雪風｜原始檔名：xuefeng_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 3459303,
+ "sha": "424e6860e4351f837cf0a45219c8030962f4fbfb176254878a77facba392e187",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:57:48.135Z",
+ "ver": 1,
+ "oh": "316ac6708188268e20c1a4226698ad3d25d66e9b95d615d83aeed9e1b3217c3f"
+}

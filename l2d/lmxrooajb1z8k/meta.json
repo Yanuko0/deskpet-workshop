@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrooajb1z8k",
+ "name": "碧藍航線-興登堡 微醺勝負",
+ "desc": "艦船：興登堡｜造型：微醺勝負｜原始檔名：xingdengbao_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 6799189,
+ "sha": "614155e6b87bb175235b0e27e39e0fb67f38689bb70d9c8a6f970a546b33cab0",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:57:38.135Z",
+ "ver": 1,
+ "oh": "9c9d8373044307c907f0717a7094b67f983199b8ae605ddf8a3aac71cc79c56b"
+}

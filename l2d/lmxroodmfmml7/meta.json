@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxroodmfmml7",
+ "name": "碧藍航線-信濃 幻夢奇術",
+ "desc": "艦船：信濃｜造型：幻夢奇術｜原始檔名：xinnong_5",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 19857749,
+ "sha": "372394a2707597a08dda2595ff81876a047dccc733f47876e2f71775d59ef630",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:57:42.135Z",
+ "ver": 1,
+ "oh": "0f9940a869887b66658847c24055bd4a95e1885221945d82b3ac2852dd9ba743"
+}

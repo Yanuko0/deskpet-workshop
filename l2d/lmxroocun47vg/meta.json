@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxroocun47vg",
+ "name": "碧藍航線-信濃 白沙幽夢",
+ "desc": "艦船：信濃｜造型：白沙幽夢｜原始檔名：xinnong_4",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 15921304,
+ "sha": "8fb1ebfe9ae347f01ecac3a735ff4e576c22d68642139751b3bf17bd79452239",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:57:41.135Z",
+ "ver": 1,
+ "oh": "d88c7fe5b689a981b7907ab11ea16d771c73264c8f4d8f1888333e00d9866988"
+}

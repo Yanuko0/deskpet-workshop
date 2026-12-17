@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxroobb35nsz",
+ "name": "碧藍航線-興登堡 深閨舞戲",
+ "desc": "艦船：興登堡｜造型：深閨舞戲｜原始檔名：xingdengbao_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 31603096,
+ "sha": "7e1234594d186481e5fae6e917d0b03413f343aa05004c357181d443f42e3003",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:57:39.135Z",
+ "ver": 1,
+ "oh": "fb984acd1bd7b333a55e105c7a05abe65c05f5e4a11475308590e2a0653b32b9"
+}

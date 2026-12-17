@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxroojsnchzc",
+ "name": "碧藍航線-速科夫 Loisirs balnéaires",
+ "desc": "艦船：速科夫｜造型：Loisirs balnéaires｜原始檔名：xukufu_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 7693394,
+ "sha": "b03c5ca247010ef9a92d9ef208522d5730cabed397caabb31921a86931e115cf",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:57:50.135Z",
+ "ver": 1,
+ "oh": "ce55bc69e213fa740d240999de8b18bb924fd1452eeb38286b5448aa93104331"
+}
