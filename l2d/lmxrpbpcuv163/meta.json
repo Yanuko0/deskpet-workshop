@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrpbpcuv163",
+ "name": "碧藍航線-雲仙 嬉水碧海",
+ "desc": "艦船：雲仙｜造型：嬉水碧海｜原始檔名：yunxian_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 28527102,
+ "sha": "d63924a2700addc5d18fd471f6b999153d08b9734499c49e610b06e102c31a5e",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T15:15:50.430Z",
+ "ver": 1,
+ "oh": "31dbe9ecc74306879018a6b575d90dcf38b8c5ff595bc65648948e29cc572e09"
+}

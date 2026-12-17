@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrpbtziy999",
+ "name": "碧藍航線-Z46 未知的閃亮舞台",
+ "desc": "艦船：Z46｜造型：未知的閃亮舞台｜原始檔名：z46_4",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 6557581,
+ "sha": "c599831db4f7e340ad24b334241f8d14d42e8714fa2112124bdb38f10087fa81",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T15:15:56.430Z",
+ "ver": 1,
+ "oh": "4efefbbf42c4505a0fc6bf005c270630c5fc8682a541af84b5f2fe82666a6e16"
+}

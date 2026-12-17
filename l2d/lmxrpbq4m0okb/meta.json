@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrpbq4m0okb",
+ "name": "碧藍航線-雲仙 萬船聚懷",
+ "desc": "艦船：雲仙｜造型：萬船聚懷｜原始檔名：yunxian_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 20215177,
+ "sha": "1f649b6df0e5f627d560bbee091f9a1abc8ad2622c24015be1afd0233fc6f7db",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T15:15:51.430Z",
+ "ver": 1,
+ "oh": "faf05348a928393b7068d6cc350400c5dc8b61f5942700765b2d6bbc3a27dec1"
+}
