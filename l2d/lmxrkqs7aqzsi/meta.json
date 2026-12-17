@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrkqs7aqzsi",
+ "name": "碧藍航線-歐根親王 Final Lap",
+ "desc": "艦船：歐根親王｜造型：Final Lap｜原始檔名：ougen_5",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 5551877,
+ "sha": "9c16be212eea10250f30332c17c80d2fa844c81ec97301976fd3be3e6217fb9d",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T13:07:35.878Z",
+ "ver": 1,
+ "oh": "4acfad530234a0329381555785f1aa91002bf532895920f5199a94487228853a"
+}
