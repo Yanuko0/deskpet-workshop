@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrlcktgpotz",
+ "name": "碧藍航線-歐若拉 渝城秘技",
+ "desc": "艦船：歐若拉｜造型：渝城秘技｜原始檔名：ouruola_4",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 4865526,
+ "sha": "2bd64dbfa1f1798d0ac9f8306e1d52bb630c13f27d9b28d1c8f512aa483ade55",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T13:24:32.740Z",
+ "ver": 1,
+ "oh": "215cd07824bf03a507d467d290e947b1d92fa3bd9ff25fad2fe4deb0335d7fd9"
+}

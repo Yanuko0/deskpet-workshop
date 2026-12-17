@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrlcq7w5li2",
+ "name": "碧藍航線-齊柏林伯爵 沙灘上的烏爾德",
+ "desc": "艦船：齊柏林伯爵｜造型：沙灘上的烏爾德｜原始檔名：qibolin_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 5103745,
+ "sha": "fe8d4e61794cbe8d29007dd8d1c743dcb3cecd233bb84c558c6532238b157877",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T13:24:39.740Z",
+ "ver": 1,
+ "oh": "8375fc32f7ce58d3e53f20c8a23de1993b863ec720bd7847af1bcb39182a931c"
+}

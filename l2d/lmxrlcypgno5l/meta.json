@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrlcypgno5l",
+ "name": "碧藍航線-聖路易斯 雪下之飲",
+ "desc": "艦船：聖路易斯｜造型：雪下之飲｜原始檔名：shengluyisi_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 4505936,
+ "sha": "ae4497bf1710094bf3af608806232bbfc0f6f9ea4e4abd8ac5d538f16adf5c65",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T13:24:50.740Z",
+ "ver": 1,
+ "oh": "ae94261a5a8b0812b4bcb7f4617117fcede1b95cd3ee5d5f649f2ee8d642292c"
+}
