@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrnl2jjtylp",
+ "name": "碧藍航線-太原 金蛇鬧春",
+ "desc": "艦船：太原｜造型：金蛇鬧春｜原始檔名：taiyuan_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 2670628,
+ "sha": "f724313c3941eefead110778148bae4f2f2969660cb352831185d3869dd13473",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:27:08.191Z",
+ "ver": 1,
+ "oh": "52ead309ff1ed2033a571658e95a269a217b51734b44d063e0ca0c65b7898d86"
+}

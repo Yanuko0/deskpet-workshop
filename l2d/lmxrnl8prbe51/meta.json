@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrnl8prbe51",
+ "name": "碧藍航線-U-2501 首套換裝",
+ "desc": "艦船：U-2501｜造型：首套換裝｜原始檔名：u2501_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 25871001,
+ "sha": "c63af92d5b824914a58475cea2bdef46d764dc6ae9790770d072fa2a99ebb275",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T14:27:16.191Z",
+ "ver": 1,
+ "oh": "d58631bfadb0808ac286cd5bd3112014a727d3f0c6abf8eb7206d05c6f1f73e0"
+}
