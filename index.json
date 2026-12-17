@@ -1,7 +1,21 @@
 {
  "v": 1,
- "updated": "2026-12-17T03:53:38.607Z",
+ "updated": "2026-12-17T04:18:34.810Z",
  "games": [
+  {
+   "v": 1,
+   "kind": "game",
+   "id": "gmxr1uc6q4me5",
+   "name": "午夜入境",
+   "desc": "查一查可能碰到不是人類的東西...",
+   "url": "https://midnight-entry-gate07.khakiimage64.chatgpt.site/",
+   "thumb": "thumb.jpg",
+   "by": "Yue Zibui",
+   "at": "2026-12-17T04:18:29.042Z",
+   "ver": 1,
+   "up": "",
+   "oh": "7b15700b0071369dd8e62bba71c9236dfbe4085edd90a3da5e990cebc1f1ed1b"
+  },
   {
    "v": 1,
    "kind": "game",
