@@ -1,7 +1,21 @@
 {
  "v": 1,
- "updated": "2026-12-17T03:29:25.605Z",
+ "updated": "2026-12-17T03:47:48.348Z",
  "games": [
+  {
+   "v": 1,
+   "kind": "game",
+   "id": "gmxr0qryzwtrv",
+   "name": "最後一部電梯",
+   "desc": "核心玩法：玩家在 50 樓往 1 樓下降的電梯中，只靠「關門」按鈕判斷來者是人類還是怪物，最多可救 15 人，單局約 3",
+   "url": "https://tesaguridesu.com/games/fiftieth-floor/?lang=ja",
+   "thumb": "thumb.jpg",
+   "by": "ひらこ（Hirako）",
+   "at": "2026-12-17T03:47:43.258Z",
+   "ver": 1,
+   "up": "",
+   "oh": "b79f8356f9f4f364032bfcd3523ea9f38b1df8d35d02b1cb87feef75946ec5c0"
+  },
   {
    "v": 1,
    "kind": "game",
