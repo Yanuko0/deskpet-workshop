@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrhtu2nysiu",
+ "name": "碧藍航線-綾波 黯然禮裝",
+ "desc": "艦船：綾波｜造型：黯然禮裝｜原始檔名：lingbo_10",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 4305804,
+ "sha": "258a0eb3ead0777624ad93140dafb65e2c445f664780a1e80ad09a4dd6a71955",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T11:45:59.423Z",
+ "ver": 1,
+ "oh": "b68e2e54c99a2b8426cc60e123309523d841a2600eaa1d72c56c5192b9001648"
+}

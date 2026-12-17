@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrhtg6nl8ox",
+ "name": "碧藍航線-駿河 百花慶雲",
+ "desc": "艦船：駿河｜造型：百花慶雲｜原始檔名：junhe_5",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 4306388,
+ "sha": "5bbda06075e02f20301aca20ca71061cb7f67eae6c8fd277b53891e8d7a8f516",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T11:45:41.423Z",
+ "ver": 1,
+ "oh": "90ec1ffbf30dbe7021f7f18e10c689728ad29a62313d166c3761f6757e542cd6"
+}
