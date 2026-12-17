@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrdob3u3bwh",
+ "name": "碧藍航線-俾斯麥 鐵血的輝光",
+ "desc": "艦船：俾斯麥｜造型：鐵血的輝光｜原始檔名：bisimai_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 2046643,
+ "sha": "60cefcc5afdcebbbe78f29f4f7fc00a6aa045f2e348589757ad3067e5e2bd9d6",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T09:49:43.098Z",
+ "ver": 1,
+ "oh": "23a3ee7596c069262eb6fac906ea9033c449bc26a7f7ae3a1c323030fccbebd7"
+}

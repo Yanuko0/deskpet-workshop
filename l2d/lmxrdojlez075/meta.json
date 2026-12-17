@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrdojlez075",
+ "name": "碧藍航線-柴郡 冰雪公主",
+ "desc": "艦船：柴郡｜造型：冰雪公主｜原始檔名：chaijun_4",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 7455412,
+ "sha": "0967bcd834eb6f535a73787e4a2f286a543fc0afddc5dc528e97657a79a8d84c",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T09:49:54.098Z",
+ "ver": 1,
+ "oh": "0316ed876ba01f883c566721424005a07e34f7d1689e5ebd87678cb3c30c05d5"
+}

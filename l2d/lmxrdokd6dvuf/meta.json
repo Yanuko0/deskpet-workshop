@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrdokd6dvuf",
+ "name": "碧藍航線-柴郡 絢爛夜夢",
+ "desc": "艦船：柴郡｜造型：絢爛夜夢｜原始檔名：chaijun_5",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 16723640,
+ "sha": "ae8ed931c25ed139fd3d611cba72435d426e37872e0dfeaa45b91cdef53c0627",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T09:49:55.098Z",
+ "ver": 1,
+ "oh": "b0e760be122e6a69a350fe356e6c3f11222ea65c8e16a1824c1f57d5dbb10475"
+}

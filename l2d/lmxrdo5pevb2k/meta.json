@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrdo5pevb2k",
+ "name": "碧藍航線-半人馬 沙濱的水之精靈",
+ "desc": "艦船：半人馬｜造型：沙濱的水之精靈｜原始檔名：banrenma_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 4485033,
+ "sha": "f1ef76e62c2ee17394c8936e8a10a099caa1816623f763197418d2ce7ee31a90",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T09:49:36.098Z",
+ "ver": 1,
+ "oh": "1c32d45aa5cf001843f8bb3bc6f2500a709378c902184e651dd0ec06277c1fbe"
+}

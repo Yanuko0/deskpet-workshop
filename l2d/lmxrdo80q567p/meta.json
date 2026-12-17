@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrdo80q567p",
+ "name": "碧藍航線-貝勒森林 水色療癒",
+ "desc": "艦船：貝勒森林｜造型：水色療癒｜原始檔名：beilaosenlin_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 33177539,
+ "sha": "44cad229384dd27e4631a85476edcd6096f69131816207ecc6be6f6ab7af6685",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T09:49:39.098Z",
+ "ver": 1,
+ "oh": "cfe306d400d52ddf61d12600e5eb78c6b49e0b902146f0bc449fa94ac16c97a0"
+}
