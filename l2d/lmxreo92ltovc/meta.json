@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxreo92ltovc",
+ "name": "碧藍航線-大鳳 毒蘋果",
+ "desc": "艦船：大鳳｜造型：毒蘋果｜原始檔名：dafeng_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 4286476,
+ "sha": "64c7556d1c3a2c6449004d8b93b8a590ee2f51b022dc856c339a19094ef70213",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T10:17:40.077Z",
+ "ver": 1,
+ "oh": "c7fb2583acc527e7edc77f0fb734d72bd438801938500f0a0341d56592b05308"
+}

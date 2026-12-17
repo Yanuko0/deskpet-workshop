@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxreonqdf9fa",
+ "name": "碧藍航線-弗里茨·魯梅 Schwarzes Kaninchen",
+ "desc": "艦船：弗里茨·魯梅｜造型：Schwarzes Kaninchen｜原始檔名：fulici_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 19636377,
+ "sha": "cb3cb4df304dfbab3ca0767183828a6bbdfed6e949e6d0adcce499c0d217f4da",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T10:17:59.077Z",
+ "ver": 1,
+ "oh": "2000edabfa3b4a91e4ffe42e8e4e30a900a3765556080cc9550fc6ef30f87de6"
+}

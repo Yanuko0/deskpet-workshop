@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxreo7j1mnn8",
+ "name": "碧藍航線-吹雪 Music Pixy",
+ "desc": "艦船：吹雪｜造型：Music Pixy｜原始檔名：chuixue_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 3690682,
+ "sha": "472513b9cfa756460e03330ef593896d97144fc102415d1189edd1d735b64fb9",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T10:17:38.077Z",
+ "ver": 1,
+ "oh": "e3aea288b5b4912c35683eddf1fa3acf8dda4768ec302223195d0f71ab9be081"
+}

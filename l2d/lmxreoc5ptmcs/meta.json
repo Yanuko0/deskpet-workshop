@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxreoc5ptmcs",
+ "name": "碧藍航線-大鳳 綺願良宵",
+ "desc": "艦船：大鳳｜造型：綺願良宵｜原始檔名：dafeng_7",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 21169468,
+ "sha": "72548bb184bd007f3f01727f29b02d6e9e611bb390577c203e687c82ee20b36c",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T10:17:44.077Z",
+ "ver": 1,
+ "oh": "d59ae0402a39c2fed215c96863e19d3ad195f414363c802446c76d251e382374"
+}
