@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-17T15:17:24.834Z",
+ "updated": "2026-12-17T15:30:40.699Z",
  "games": [
   {
    "v": 1,
@@ -138,8 +138,8 @@
    "thumb": "thumb.png",
    "spine": false,
    "v2": false,
-   "bytes": 19247876,
-   "sha": "0981c6001e99f855756363dfb6c2a0b24d80c7968c13eaa6fcaaceb282baaec5",
+   "bytes": 6914763,
+   "sha": "67e3ba105c33dd19133c47648baa82564395ff4cbe6ccbf53ed73ef4b552cd2f",
    "lic": "",
    "by": "Eikanya/Live2d-model",
    "at": "2026-12-17T15:15:58.430Z",
