@@ -1,7 +1,21 @@
 {
  "v": 1,
- "updated": "2026-12-17T03:47:48.348Z",
+ "updated": "2026-12-17T03:53:38.607Z",
  "games": [
+  {
+   "v": 1,
+   "kind": "game",
+   "id": "gmxr0y9whu5pe",
+   "name": "一人手搖飲生存模擬器",
+   "desc": "支援手機與 PC 網頁，但手機虛擬搖桿體感較卡，想拚高分或完美接單建議用 PC",
+   "url": "https://www.samaote.com/zh/game/55man/",
+   "thumb": "thumb.jpg",
+   "by": "Sam Aoteman",
+   "at": "2026-12-17T03:53:33.088Z",
+   "ver": 1,
+   "up": "",
+   "oh": "aa701727212467bc5c6ddd06cf32cfa5f7c185f8e56c950d70b7a8f583f0bd4f"
+  },
   {
    "v": 1,
    "kind": "game",
