@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrbfcsz39fd",
+ "name": "碧藍航線-阿達爾貝特親王 閉店後的特別時光",
+ "desc": "艦船：阿達爾貝特親王｜造型：閉店後的特別時光｜原始檔名：adaerbote_2",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 7000609,
+ "sha": "33ccb6b6acbc4966e742211941cce1a9f9294cbede85fbbc81fb86e5a0d1a58e",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T08:46:46.163Z",
+ "ver": 1,
+ "oh": "afd645d5eccbccc8c2f28af65c21614815efec447fe82def1e1c449bdcd46839"
+}

@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxrbfp5fecvs",
+ "name": "碧藍航線-安克拉治 舟畔共明月",
+ "desc": "艦船：安克拉治｜造型：舟畔共明月｜原始檔名：ankeleiqi_3",
+ "thumb": "thumb.png",
+ "spine": false,
+ "v2": false,
+ "bytes": 11656296,
+ "sha": "29c95618c6975707289768045aa5bb5c6857539262cb0aebaff1698d0e13504e",
+ "lic": "",
+ "by": "Eikanya/Live2d-model",
+ "at": "2026-12-17T08:47:02.163Z",
+ "ver": 1,
+ "oh": "a650e8b2738d0114cab829191fdaa2802e11262c4feba3bf97631af44a02daa6"
+}
