@@ -1,0 +1,159 @@
+{
+ "v": 1,
+ "tags": [
+  {
+   "name": "休閒",
+   "ic": "☕",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "解謎",
+   "ic": "🧩",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "恐怖",
+   "ic": "👻",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "動作",
+   "ic": "⚔️",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "冒險",
+   "ic": "🗺️",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "模擬",
+   "ic": "🏪",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "劇情",
+   "ic": "📖",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "手機可玩",
+   "ic": "📱",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "多人",
+   "ic": "👥",
+   "kinds": [
+    "game"
+   ]
+  },
+  {
+   "name": "可愛",
+   "ic": "🎀",
+   "kinds": [
+    "skin",
+    "l2d"
+   ]
+  },
+  {
+   "name": "帥氣",
+   "ic": "😎",
+   "kinds": [
+    "skin",
+    "l2d"
+   ]
+  },
+  {
+   "name": "動物",
+   "ic": "🐾",
+   "kinds": [
+    "skin",
+    "l2d"
+   ]
+  },
+  {
+   "name": "原創",
+   "ic": "✏️",
+   "kinds": [
+    "skin",
+    "l2d"
+   ]
+  },
+  {
+   "name": "二創",
+   "ic": "🎨",
+   "kinds": [
+    "skin",
+    "l2d"
+   ]
+  },
+  {
+   "name": "節慶",
+   "ic": "🎉",
+   "kinds": [
+    "skin",
+    "l2d"
+   ]
+  },
+  {
+   "name": "會動",
+   "ic": "✨",
+   "kinds": [
+    "skin"
+   ]
+  },
+  {
+   "name": "碧藍航線",
+   "ic": "⚓",
+   "kinds": [
+    "l2d"
+   ]
+  },
+  {
+   "name": "整張場景",
+   "ic": "🖼️",
+   "kinds": [
+    "l2d"
+   ]
+  },
+  {
+   "name": "有語音",
+   "ic": "🔊",
+   "kinds": [
+    "l2d"
+   ]
+  },
+  {
+   "name": "可拖曳",
+   "ic": "👆",
+   "kinds": [
+    "l2d"
+   ]
+  },
+  {
+   "name": "多段互動",
+   "ic": "🔁",
+   "kinds": [
+    "l2d"
+   ]
+  }
+ ],
+ "alias": {}
+}
