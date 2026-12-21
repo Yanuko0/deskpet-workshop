@@ -1,7 +1,21 @@
 {
  "v": 1,
- "updated": "2026-12-18T17:48:42.000Z",
+ "updated": "2026-12-21T03:57:09.998Z",
  "games": [
+  {
+   "v": 1,
+   "kind": "game",
+   "id": "gmxwqscab9etu",
+   "name": "僅限人類顧客",
+   "desc": "這款作品是 2026 年 12 月在瀏覽器平台發布的免費規則怪談恐怖遊戲，玩家扮演便利商店大夜班店員，依遞增的規則分辨人",
+   "url": "https://asobi-lounge.com/humans-only",
+   "thumb": "thumb.jpg",
+   "by": "ZANGE",
+   "at": "2026-12-21T03:55:37.139Z",
+   "ver": 1,
+   "up": "",
+   "oh": "2bdf549e91acb30836c0a51864b0430b8b3b452604ae7d92ae6b452ef2682134"
+  },
   {
    "v": 1,
    "kind": "game",
