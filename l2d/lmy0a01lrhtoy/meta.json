@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a01lrhtoy",
+ "name": "棕色塵埃2-日影 和藹的無情（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11875984,
+ "sha": "7b6bb3de72f5a565989bc177f01f7b9cba6635d9705fddd23775503eb5afd34e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:47.775Z",
+ "ver": 1,
+ "oh": "81ac9d533bc9166b467ff67cff70f4fb6b6cfab3a4f0d210633c441675365927",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

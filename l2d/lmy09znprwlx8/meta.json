@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09znprwlx8",
+ "name": "棕色塵埃2-涅肯達莉亞 致命之眼（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9086923,
+ "sha": "bc9d9a306ccad22bd915360736956b7220f7808da63dca65311840eab057a2c5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:29.775Z",
+ "ver": 1,
+ "oh": "e81cd02872c53d00b8fab6c87fb0b57be00c3ddada9b4b88e2835b99c6e376d4",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

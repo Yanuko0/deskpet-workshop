@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a05gn0m3u",
+ "name": "棕色塵埃2-妖精弓手 星風之女",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2036140,
+ "sha": "90d5bc1f405876236c35922533841f2514de85f361b4d20a741ca7f3871381a4",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:52.775Z",
+ "ver": 1,
+ "oh": "7c1c277598ba1e5b91c239c406e71700e524f73120ae0839341f547bf1fd487b",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

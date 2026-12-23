@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zq13v7qk",
+ "name": "棕色塵埃2-艾莉絲 受祝福的冒險家",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1780492,
+ "sha": "2a0d99f65d38231f397d899486b857d644026ab3485f5a898cb2b4c2b0c4e070",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:32.775Z",
+ "ver": 1,
+ "oh": "09d1168e5e567f10e9088be09ed26b14a788887722bc7346bb487a40b0494789",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

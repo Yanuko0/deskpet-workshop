@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a068fhe7m",
+ "name": "棕色塵埃2-妖精弓手 星風之女（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8445376,
+ "sha": "44333c29aacd66231738e11ccd033b6720d221af62952fcb9f3fabab575c3f68",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:53.775Z",
+ "ver": 1,
+ "oh": "4c7cec91f2c4b6f9e57f661f7a94ccca7d54f5a36608016120c749a38c3422e5",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

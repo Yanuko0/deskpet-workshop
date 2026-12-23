@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a02djgs4f",
+ "name": "棕色塵埃2-哥布林殺手 小鬼殺手",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1724255,
+ "sha": "b009f6927ced2cc1f7b3b8920c1f3ad4448d91ef44102ed23681d70c213dfc0c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:48.775Z",
+ "ver": 1,
+ "oh": "c96a82ebad353d75e270563a33438edc47d3f2dfeaae0813798430630c61781a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a08jris8u",
+ "name": "棕色塵埃2-斑鳩 清廉之焰",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1424920,
+ "sha": "2a34e82b58c1288a4252faa5a58dad9b113588b1cd7224b502a25a40ee4e8b06",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:56.775Z",
+ "ver": 1,
+ "oh": "99314a58116fbf2b46b9fde4bdd2ee48b72ff6bc90856d6b382b0c53edfbc820",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

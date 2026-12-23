@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zscf5bx3",
+ "name": "棕色塵埃2-艾莉絲 只屬於你的貓咪（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9285413,
+ "sha": "2ce50e7c6992f4bddec2d69a794f8d2e7f9037cb4736a2ffb7f58a4848b29a7d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:35.775Z",
+ "ver": 1,
+ "oh": "06b4dab65bbb443d44f81c585b1ef994c2d72aac371090b9b57df95fa9370798",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

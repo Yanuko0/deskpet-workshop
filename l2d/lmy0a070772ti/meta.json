@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a070772ti",
+ "name": "棕色塵埃2-劍之聖女 至高神的大主教",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2719014,
+ "sha": "7c8f220e412ffc40b49eb436cb0d6d1031255bb109b6d03be4b244b194d32923",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:54.775Z",
+ "ver": 1,
+ "oh": "5180bcfde6b0fb7f781615c7cf5d3a997cb9273b669f54a6b93307b57696c58f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

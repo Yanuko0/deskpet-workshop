@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ztvzlzlr",
+ "name": "棕色塵埃2-洛琪希 受尊敬的師傅（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11195487,
+ "sha": "269e3bc0f9984fe5b5bf26c0ce9307820a02f252122a7a1908bcdac0ec0249c6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:37.775Z",
+ "ver": 1,
+ "oh": "3d569a7c316a3ca54ffcb23a13546cbc69746585b2cbb215f28ae492b8fe5096",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

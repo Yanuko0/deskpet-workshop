@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zxqv5mpe",
+ "name": "棕色塵埃2-夜櫻 信念之拳",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2348721,
+ "sha": "40db44e178fdc36023107f941adae53b0ba7fe575344fb9c6183fd027a6bd69f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:42.775Z",
+ "ver": 1,
+ "oh": "78df0cbcc81021ad286d084719fa949c3e1a55e52c5397756006662c6adbe0fc",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

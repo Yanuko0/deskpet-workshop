@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a00tz1dzq",
+ "name": "棕色塵埃2-日影 和藹的無情",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1184680,
+ "sha": "51d7f18b2432e86f05b1f608213716d92a89b41286541154511d6c0ba87ffdd9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:46.775Z",
+ "ver": 1,
+ "oh": "46ce1c10edd13b9a29764ef98c5f213c8567ca51e49a3adf791039729e880644",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

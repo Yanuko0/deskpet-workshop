@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zzafzdqw",
+ "name": "棕色塵埃2-雪泉 雪花之舞",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1281004,
+ "sha": "f40da05288ea5bc63208ac65fa7c0b689972294d2acea59362ff7748d87fe887",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:44.775Z",
+ "ver": 1,
+ "oh": "3c01cc27dd832b5b64ef3d3ba4b82c7e60727e16f7876a98fd8fbf7fac9ca4b2",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

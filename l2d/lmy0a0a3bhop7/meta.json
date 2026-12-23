@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a0a3bhop7",
+ "name": "棕色塵埃2-羽前京香 無窮之鎖",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1957834,
+ "sha": "5b09709af9b5078cb33605f61599dd8fd1c4d50493578c4b8eb67449fa1882fd",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:58.775Z",
+ "ver": 1,
+ "oh": "6a7140096f78252d2fe6c42cea405baf61b26b1e8e0d700c84cea70bf30b58af",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

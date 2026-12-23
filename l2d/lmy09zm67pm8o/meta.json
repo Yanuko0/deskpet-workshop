@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zm67pm8o",
+ "name": "棕色塵埃2-帕萊特 奇蹟紫羅蘭（緣之客）",
+ "desc": "二段互動，可以換道具：手、麥克筆、細毛筆。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 21735986,
+ "sha": "caead4d88a8ce285fa740c35618513ef6cecf532581a836bba5ca04f1c770729",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:27.775Z",
+ "ver": 1,
+ "oh": "ffaf03462e98836e4fbf05ac077dbd981d0f889b85983742ef2398471c4710c1",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

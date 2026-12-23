@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zvfjyakm",
+ "name": "棕色塵埃2-洛琪希 洩露的慾望（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8954630,
+ "sha": "f4546412cec5a87db8ad6b5a0a7a75a5242fbd87ccbd407d9df5c946b0e90b5b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:39.775Z",
+ "ver": 1,
+ "oh": "5b8af434c76904cd63c44c178c6acd253aa273be0da83d0429cfb97f30bfd984",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

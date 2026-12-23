@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zmxz1hmv",
+ "name": "棕色塵埃2-涅肯達莉亞 致命之眼",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1858800,
+ "sha": "54759c5eacfa87c1735dcab20e07edf2024a7dfdc14693f6550a3073b9d92f2a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:28.775Z",
+ "ver": 1,
+ "oh": "250d28a8b5c7029cc77b0a7ff30d785d76473d5c2105beb189789ab3801ea681",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

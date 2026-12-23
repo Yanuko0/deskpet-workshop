@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zp9b5jr1",
+ "name": "棕色塵埃2-涅肯達莉亞 殘破木乃伊（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10971066,
+ "sha": "269aae78b9fb30ca73df4f663b2839fc868a25577ea3a7619535cf2bd61665e6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:31.775Z",
+ "ver": 1,
+ "oh": "f34308298cedc543a9079def3ec30d3a1ab356c8b816eb4a33b74557040fae99",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

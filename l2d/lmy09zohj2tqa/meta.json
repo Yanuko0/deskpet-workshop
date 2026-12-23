@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zohj2tqa",
+ "name": "棕色塵埃2-涅肯達莉亞 殘破木乃伊",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2299301,
+ "sha": "aa23454a09ec8d3340525f825ac6ccbef9fbb5a732d814a5125894b7eb2f9e82",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:30.775Z",
+ "ver": 1,
+ "oh": "1b8bfe8215390435134adc4793cd98c84559e9919d32e03f680e8e5622969c60",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

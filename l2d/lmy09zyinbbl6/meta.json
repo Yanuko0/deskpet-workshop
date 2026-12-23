@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zyinbbl6",
+ "name": "棕色塵埃2-夜櫻 信念之拳（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12183175,
+ "sha": "746084248f8a6ecfa059a273edcb6e49af368452626f235cab50e1c68617e033",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:43.775Z",
+ "ver": 1,
+ "oh": "d39f6636f20257a4a1e3c9c7850f027970bc8508791a849a2f603d4662ead30e",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

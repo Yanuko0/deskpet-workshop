@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zrknw8p8",
+ "name": "棕色塵埃2-艾莉絲 只屬於你的貓咪",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1337500,
+ "sha": "51f0cd0a30e48daa7e33376aee359b7976b317fb916b6ba213d5f3a61c229a73",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:34.775Z",
+ "ver": 1,
+ "oh": "d03f6148f9782895ea5c39f6c062713b576e082244d150576dd63449510e7e5e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

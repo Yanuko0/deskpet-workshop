@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zt472lf0",
+ "name": "棕色塵埃2-洛琪希 受尊敬的師傅",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1596145,
+ "sha": "ae2ba599bb8c9c4aa7c5797e58b7ed9bea0b77dc7882efaada73c1747890d09b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:36.775Z",
+ "ver": 1,
+ "oh": "f2eb21c09bedb38c098b9f2b7a41f1d0ded4baf5042715822168ffd9c1da911a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

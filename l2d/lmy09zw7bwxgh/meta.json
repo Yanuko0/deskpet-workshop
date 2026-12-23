@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zw7bwxgh",
+ "name": "棕色塵埃2-詠 溫和的破壞者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1593653,
+ "sha": "47a823909eaee650f6cd3a190194302fda6a568f4bf0d81238c4ea01e5f34c03",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:40.775Z",
+ "ver": 1,
+ "oh": "d7c1c34627a22f028feb25e30bfb6c03cfabd365cac42bcb438a55fe3eee862d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

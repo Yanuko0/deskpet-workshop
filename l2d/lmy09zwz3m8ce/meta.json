@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09zwz3m8ce",
+ "name": "棕色塵埃2-詠 溫和的破壞者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9604270,
+ "sha": "91ff6a9e0fd96110d60216d808bb3cf3e02946cd28af3d235dbc0e1f3d60de78",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:41.775Z",
+ "ver": 1,
+ "oh": "d8648d1bff0f711e19cc2c73a5ec1e1bf63538e1b7196610fbd7595e27436b4f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

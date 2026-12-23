@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a07rzw7mc",
+ "name": "棕色塵埃2-劍之聖女 至高神的大主教（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15140352,
+ "sha": "8d25a60625963292731b2807eaddd8a61af366bce563f0f169084bc8c690f59e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:55.775Z",
+ "ver": 1,
+ "oh": "51f2aa94bccc5de2fec9a4ff57058d7b0dba93f3bdc01af375ccaf842ce0e7b2",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

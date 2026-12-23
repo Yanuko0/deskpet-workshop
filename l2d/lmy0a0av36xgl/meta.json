@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a0av36xgl",
+ "name": "棕色塵埃2-羽前京香 無窮之鎖（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9620079,
+ "sha": "937b98a5755487b35e9c595af5ef6c127af21146973ff0fbd1562deff9f00e74",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:59.775Z",
+ "ver": 1,
+ "oh": "a9ab60601a2cd50659e841463aa386c079789f5e95e811361c8bc60dd94bd050",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

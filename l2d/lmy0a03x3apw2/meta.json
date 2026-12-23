@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a03x3apw2",
+ "name": "棕色塵埃2-女神官 地母神的祭司",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2089037,
+ "sha": "56d935e3208e553caec0820984ef794f322a0ec5013e6a03737c320b1be3d2f1",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:16:50.775Z",
+ "ver": 1,
+ "oh": "2e5941b83f698d7834f0614864491b6ed8eff4cc7014d06f8f9ca9512d4769ac",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
