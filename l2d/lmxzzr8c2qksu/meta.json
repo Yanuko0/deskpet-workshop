@@ -3,16 +3,16 @@
  "kind": "l2d",
  "id": "lmxzzr8c2qksu",
  "name": "棕色塵埃2-泰瑞絲 奶牛比基尼（尊爵不凡）",
- "desc": "二段互動，可以換道具：手、道具8、道具9、道具10。要先把桌寵更新到最新版",
+ "desc": "二段互動，可以換道具：手、糖漿罐、牛奶瓶、乳牛玩偶。要先把桌寵更新到最新版",
  "thumb": "thumb.png",
  "spine": true,
  "v2": false,
- "bytes": 35859328,
- "sha": "6073bbef275ccfc7bfff6fa683a9f398e2b965b74320dda327da72936deeb42f",
+ "bytes": 35880778,
+ "sha": "e73c9db440cc0e6f8624f0aa713677ffd873881b8b302c45f6744fe696ed6aa9",
  "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
  "by": "myssal/Brown-Dust-2-Asset",
  "at": "2026-12-23T10:30:00.434Z",
- "ver": 1,
+ "ver": 2,
  "oh": "c22070b527c61a8882d0e7f792be91ab91ef7ded97c5a7be78a7033dc709faf1",
  "tags": [
   "棕色塵埃2",
@@ -20,5 +20,6 @@
   "多段互動",
   "可拖曳",
   "有語音"
- ]
+ ],
+ "up": "2026-12-23T15:13:55.000Z"
 }

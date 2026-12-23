@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T10:30:28.000Z",
+ "updated": "2026-12-23T15:14:05.000Z",
  "games": [
   {
    "v": 1,
@@ -141,6 +141,181 @@
   {
    "v": 1,
    "kind": "l2d",
+   "id": "lmxzzrq2yi4sh",
+   "name": "棕色塵埃2-奧利維爾 引退的傳奇（緣之客）",
+   "desc": "二段互動，可以換道具：手、玩具（彩色）、玩具（透明）。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 22147096,
+   "sha": "c4ac73076fb30a04f083aa08079679e68fb0d41c72c4c0c61e108acb7e11a239",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:30:23.434Z",
+   "ver": 2,
+   "up": "2026-12-23T15:14:05.000Z",
+   "oh": "b097a89b72699fa8e9890bc7de8edf4a727c6b680159d0f5d9ff6c1ff9b06b93",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzrhleu05j",
+   "name": "棕色塵埃2-墨菲亞 白日夢兔女郎（緣之客）",
+   "desc": "三段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 15266521,
+   "sha": "460f2297e306297393c173ff8f8edeb2e930d897a79013385f75f2a1ae21b6f5",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:30:12.434Z",
+   "ver": 2,
+   "up": "2026-12-23T15:13:59.000Z",
+   "oh": "66c7df1d5e7e5d01949da784cf64d04f540b0770c7886e71afe4fdbc78bd6707",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzrdqik40r",
+   "name": "棕色塵埃2-羅安 名人兔女郎（緣之客）",
+   "desc": "二段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 20694122,
+   "sha": "952a31b9247df6dcb7b4cf7b2abac29de37e49d6591a4fe437503a67f30050a2",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:30:07.434Z",
+   "ver": 2,
+   "up": "2026-12-23T15:13:57.000Z",
+   "oh": "a2aafc6a1848d9c8946e48248f144d638947407788e8591fb3eefa987cb9131d",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzr8c2qksu",
+   "name": "棕色塵埃2-泰瑞絲 奶牛比基尼（尊爵不凡）",
+   "desc": "二段互動，可以換道具：手、糖漿罐、牛奶瓶、乳牛玩偶。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 35880778,
+   "sha": "e73c9db440cc0e6f8624f0aa713677ffd873881b8b302c45f6744fe696ed6aa9",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:30:00.434Z",
+   "ver": 2,
+   "up": "2026-12-23T15:13:55.000Z",
+   "oh": "c22070b527c61a8882d0e7f792be91ab91ef7ded97c5a7be78a7033dc709faf1",
+   "tags": [
+    "棕色塵埃2",
+    "尊爵不凡",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzr4h6n0cw",
+   "name": "棕色塵埃2-泰瑞絲 保健社（緣之客）",
+   "desc": "二段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 14739775,
+   "sha": "69bccee696d31ee925039b94d5bbd18a4adea716faacc4e3c1853eb0483b56a0",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:29:55.434Z",
+   "ver": 2,
+   "up": "2026-12-23T15:13:50.000Z",
+   "oh": "93e1c425527c25bd8b1f45a564f6538d53d4689ca3904feed094d2b3c3adbb3b",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzqz2q373m",
+   "name": "棕色塵埃2-席比雅 比基尼特務（緣之客）",
+   "desc": "三段互動，可以換道具：手、按摩棒、乳液、低周波貼片。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 17668813,
+   "sha": "79fe2279e3c99aaa986cb7af7591145aa3078e3930d359626a9e6bacd06c6694",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:29:48.434Z",
+   "ver": 2,
+   "up": "2026-12-23T15:13:48.000Z",
+   "oh": "03f208d566c8a1ba67f51787533f679055a5b588d5905428c2c7cf2d704dee45",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzqp1mnj7r",
+   "name": "棕色塵埃2-伊柯利普斯 惡夢兔女郎（緣之客）",
+   "desc": "四段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 19133587,
+   "sha": "d12911d4a7a9713d2b1fef482631a3ec1a25d7a11f35db86c88a0d1bf86336c1",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:29:35.434Z",
+   "ver": 2,
+   "up": "2026-12-23T15:13:45.000Z",
+   "oh": "d6fdda1f6c6f3b90afc4f2fcb7ccf7edbd9db7a0bb08f9a06872e847a7ccd1f1",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
    "id": "lmxzzrseadx9t",
    "name": "棕色塵埃2-奧利維爾 魔法冬日",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -205,31 +380,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzrq2yi4sh",
-   "name": "棕色塵埃2-奧利維爾 引退的傳奇（緣之客）",
-   "desc": "二段互動，可以換道具：手、道具21、道具22。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 22117273,
-   "sha": "82212151cc4f6fe78d4a39af3d2c7440298cac704f5147bf7ff900da85a595e1",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:30:23.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "b097a89b72699fa8e9890bc7de8edf4a727c6b680159d0f5d9ff6c1ff9b06b93",
-   "tags": [
-    "棕色塵埃2",
-    "緣之客",
-    "多段互動",
-    "可拖曳",
     "有語音"
    ]
   },
@@ -471,31 +621,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmxzzrhleu05j",
-   "name": "棕色塵埃2-墨菲亞 白日夢兔女郎（緣之客）",
-   "desc": "三段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 15267129,
-   "sha": "80c55f74170ece532d4c2f4327d28d206485ac7cf012ff181e853f0d58ddb498",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:30:12.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "66c7df1d5e7e5d01949da784cf64d04f540b0770c7886e71afe4fdbc78bd6707",
-   "tags": [
-    "棕色塵埃2",
-    "緣之客",
-    "多段互動",
-    "可拖曳",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmxzzrgtmnw5g",
    "name": "棕色塵埃2-墨菲亞 白日夢兔女郎（技能動畫）",
    "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
@@ -584,31 +709,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzrdqik40r",
-   "name": "棕色塵埃2-羅安 名人兔女郎（緣之客）",
-   "desc": "二段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 20791372,
-   "sha": "556f7f3f2d6992ae74f7f4e8f36b4dfb2af13b5d6c1c7744341f24dfb397ad5f",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:30:07.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "a2aafc6a1848d9c8946e48248f144d638947407788e8591fb3eefa987cb9131d",
-   "tags": [
-    "棕色塵埃2",
-    "緣之客",
-    "多段互動",
-    "可拖曳",
     "有語音"
    ]
   },
@@ -757,31 +857,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmxzzr8c2qksu",
-   "name": "棕色塵埃2-泰瑞絲 奶牛比基尼（尊爵不凡）",
-   "desc": "二段互動，可以換道具：手、道具8、道具9、道具10。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 35859328,
-   "sha": "6073bbef275ccfc7bfff6fa683a9f398e2b965b74320dda327da72936deeb42f",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:30:00.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "c22070b527c61a8882d0e7f792be91ab91ef7ded97c5a7be78a7033dc709faf1",
-   "tags": [
-    "棕色塵埃2",
-    "尊爵不凡",
-    "多段互動",
-    "可拖曳",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmxzzr7ka0r2s",
    "name": "棕色塵埃2-泰瑞絲 奶牛比基尼（技能動畫）",
    "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
@@ -871,31 +946,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzr4h6n0cw",
-   "name": "棕色塵埃2-泰瑞絲 保健社（緣之客）",
-   "desc": "二段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 14756731,
-   "sha": "522d79d0646968cb83f05e7dd4663b5a80e87dd8573f418cdf87bcacd6da8c91",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:29:55.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "93e1c425527c25bd8b1f45a564f6538d53d4689ca3904feed094d2b3c3adbb3b",
-   "tags": [
-    "棕色塵埃2",
-    "緣之客",
-    "多段互動",
-    "可拖曳",
     "有語音"
    ]
   },
@@ -1037,31 +1087,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzqz2q373m",
-   "name": "棕色塵埃2-席比雅 比基尼特務（緣之客）",
-   "desc": "三段互動，可以換道具：手、道具2、道具11、道具12。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 17646610,
-   "sha": "366b015ef1e2a0d55144d16cfceb64a45398d0203c369ab46fe7f57ad96fc160",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:29:48.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "03f208d566c8a1ba67f51787533f679055a5b588d5905428c2c7cf2d704dee45",
-   "tags": [
-    "棕色塵埃2",
-    "緣之客",
-    "多段互動",
-    "可拖曳",
     "有語音"
    ]
   },
@@ -1344,31 +1369,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzqp1mnj7r",
-   "name": "棕色塵埃2-伊柯利普斯 惡夢兔女郎（緣之客）",
-   "desc": "四段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 19135557,
-   "sha": "9fc33eb8d823b70cb895d66ba9732e6fba7f73663f17f6a85c346a513ba6c35c",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:29:35.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "d6fdda1f6c6f3b90afc4f2fcb7ccf7edbd9db7a0bb08f9a06872e847a7ccd1f1",
-   "tags": [
-    "棕色塵埃2",
-    "緣之客",
-    "多段互動",
-    "可拖曳",
     "有語音"
    ]
   },

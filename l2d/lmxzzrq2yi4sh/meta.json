@@ -3,16 +3,16 @@
  "kind": "l2d",
  "id": "lmxzzrq2yi4sh",
  "name": "棕色塵埃2-奧利維爾 引退的傳奇（緣之客）",
- "desc": "二段互動，可以換道具：手、道具21、道具22。要先把桌寵更新到最新版",
+ "desc": "二段互動，可以換道具：手、玩具（彩色）、玩具（透明）。要先把桌寵更新到最新版",
  "thumb": "thumb.png",
  "spine": true,
  "v2": false,
- "bytes": 22117273,
- "sha": "82212151cc4f6fe78d4a39af3d2c7440298cac704f5147bf7ff900da85a595e1",
+ "bytes": 22147096,
+ "sha": "c4ac73076fb30a04f083aa08079679e68fb0d41c72c4c0c61e108acb7e11a239",
  "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
  "by": "myssal/Brown-Dust-2-Asset",
  "at": "2026-12-23T10:30:23.434Z",
- "ver": 1,
+ "ver": 2,
  "oh": "b097a89b72699fa8e9890bc7de8edf4a727c6b680159d0f5d9ff6c1ff9b06b93",
  "tags": [
   "棕色塵埃2",
@@ -20,5 +20,6 @@
   "多段互動",
   "可拖曳",
   "有語音"
- ]
+ ],
+ "up": "2026-12-23T15:14:05.000Z"
 }
