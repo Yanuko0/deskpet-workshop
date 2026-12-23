@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzw40c5y9d4",
+ "name": "棕色塵埃2-內布利斯 新進員工",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1900250,
+ "sha": "32a0a97e0ebfe507231c749dd4b755867e663f0f30698772f51b846a047535ca",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T08:47:58.133Z",
+ "ver": 1,
+ "oh": "b3c9c295fed46cef35a967cb36e60a68424dca0f897ba4fa10992504d5b77e34",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

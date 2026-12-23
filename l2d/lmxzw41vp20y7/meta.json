@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzw41vp20y7",
+ "name": "棕色塵埃2-內布利斯 新進員工（緣之客）",
+ "desc": "三段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10386468,
+ "sha": "f8c1ed73942706d13589a75c3919c3a407c8c3f1aa14b3d0818ecd23acb3496a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T08:48:00.133Z",
+ "ver": 1,
+ "oh": "78c2fb4c18cf2a986187252a648332f2d4b4839b0542ff23d9d761ff8cf6d52b",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzw42nh240w",
+ "name": "棕色塵埃2-悠絲緹亞 仲夏之夢",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2487570,
+ "sha": "c0bdf0da885b3e19bb47d694eb90deca712473532aa6af966ec53ce13688deae",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T08:48:01.133Z",
+ "ver": 1,
+ "oh": "cf8a46da3934a51aa39cd9654eb0780a4c98ac9ef6a576769e642382d8c8609f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "尊爵不凡",
+  "有語音"
+ ]
+}

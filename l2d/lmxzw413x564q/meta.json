@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzw413x564q",
+ "name": "棕色塵埃2-內布利斯 新進員工（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5408717,
+ "sha": "210ad1e2fa6473efa49eedd20fe0062f127ab8de74dca6a45d2d4c0f3ae424f1",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T08:47:59.133Z",
+ "ver": 1,
+ "oh": "a9e3394f99f2d4cd46caf58aa2aa6716ec14ccc47d4e637ea99d4e4e32a0253f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}
