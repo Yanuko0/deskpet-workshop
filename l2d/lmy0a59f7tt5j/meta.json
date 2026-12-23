@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a59f7tt5j",
+ "name": "棕色塵埃2-盧班希亞 海洋先鋒（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7663901,
+ "sha": "f5dfcaa071c3fa8b846999dc054c0a8b07d522bb105751376c81fa55c1046bb2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:51.187Z",
+ "ver": 1,
+ "oh": "c75b4532955c543949f7dd70b298354945148f99a2e498ef66970646b0215463",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4t7vixy0",
+ "name": "棕色塵埃2-貝那卡 勝利應援",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2546985,
+ "sha": "98af4002b54440b14fb957dd3de96fe782af14356ad5537395cdaef6fe01ead4",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:30.187Z",
+ "ver": 1,
+ "oh": "0ac1a6e16c27aa3e0d713072c7cd7e8e86ac497ac7ef636245e9420c0ef3d8a1",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

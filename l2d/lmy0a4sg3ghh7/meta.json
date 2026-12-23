@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4sg3ghh7",
+ "name": "棕色塵埃2-貝那卡 風之舞姬（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9526226,
+ "sha": "cfe9370dc13ff62d6ab131c490aef8e41b93c9fa821ef636ffbf805df57a9cc5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:29.187Z",
+ "ver": 1,
+ "oh": "3da2861847c6d45afd759ddc6945d61848ca28972f0f7b908fe9df4fd12b44e8",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

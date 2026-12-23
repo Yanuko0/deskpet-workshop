@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4tzn9t3r",
+ "name": "棕色塵埃2-貝那卡 勝利應援（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13714690,
+ "sha": "efed848ecfe56084cc6f7f6c73b6480dc0f8949fe48f79d6d751df145f924cdd",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:31.187Z",
+ "ver": 1,
+ "oh": "5330134f84998fb4ca09632da325252547dd2351e886dca6d354113aed7a4c69",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

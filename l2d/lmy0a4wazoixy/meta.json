@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4wazoixy",
+ "name": "棕色塵埃2-萊維亞 忌妒之夜",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5209094,
+ "sha": "e936bcc7f9f67f7c1a908bed990f905fc7f3c687517407b2b6c6c99e25c0e038",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:34.187Z",
+ "ver": 1,
+ "oh": "98a97d97b0ed6b232bc94e9c9577b1a3b25c77805a3ce7456f44d98232adb811",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

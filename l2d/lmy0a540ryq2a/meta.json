@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a540ryq2a",
+ "name": "棕色塵埃2-米卡埃拉 終極解脫",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2354307,
+ "sha": "60fe5eca212fba56c815da7379882d5b6d8f3adfa4897e154b425cd8d5efe67d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:44.187Z",
+ "ver": 1,
+ "oh": "739336d2253ff4df64ad944a1fd490edd124a1b3e3964f9b94dc9e2ea55d900e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

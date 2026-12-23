@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a57vnieim",
+ "name": "棕色塵埃2-盧班希亞 野犬（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15933251,
+ "sha": "628764771450ad31ff27ea7686be569a663d4e0a892e1fd16ea7fc2ff68a1790",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:49.187Z",
+ "ver": 1,
+ "oh": "dc0c03ecfbf7658efae8c973e3eae2480d902cb04ee091fc013d5cf0121f6152",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

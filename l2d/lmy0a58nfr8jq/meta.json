@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a58nfr8jq",
+ "name": "棕色塵埃2-盧班希亞 海洋先鋒",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2280671,
+ "sha": "50759c409c63db2390044fd3824eac547c2d160e6db010ce5250d1167d7b638e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:50.187Z",
+ "ver": 1,
+ "oh": "95bf4a7158a04f0ece4a1450aab3d62b4179d97789ce105cbe3014e1c7d81a6f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

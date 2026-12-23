@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4qwj1yuv",
+ "name": "棕色塵埃2-貝那卡 DJ（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7682967,
+ "sha": "09658b7a81d3027f2df190755d798ce1e7f778f06c833d6c010375566b37aead",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:27.187Z",
+ "ver": 1,
+ "oh": "a8d57844ad8c3a70dbeb7a7461f5667c09afb8ed2fbfdd1dc63a478678aacc00",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

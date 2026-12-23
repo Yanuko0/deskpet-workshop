@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4ymbn5xf",
+ "name": "棕色塵埃2-萊維亞 過熱（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11572209,
+ "sha": "6f46c8bbf761cc0e52f9698d4753c8eee45faab9d22204a0a3f01338fd2deb07",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:37.187Z",
+ "ver": 1,
+ "oh": "3d20df815a043e797c4d8475a414729eeb7c502e84969cd2da58c803c471e1a8",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

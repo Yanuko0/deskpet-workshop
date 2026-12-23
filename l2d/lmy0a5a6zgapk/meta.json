@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5a6zgapk",
+ "name": "棕色塵埃2-盧班希亞 疾馳聖誕",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3782358,
+ "sha": "c2d219c112b39d8c4cc6a21d270fe12ebc43b4d2b2b631c0b1c28172a22fcf1b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:52.187Z",
+ "ver": 1,
+ "oh": "bb828a83fdb46cf13da45b168f57b8bdeb381a382ad5f7c638fb92ab3a16bf6a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "尊爵不凡",
+  "有語音"
+ ]
+}

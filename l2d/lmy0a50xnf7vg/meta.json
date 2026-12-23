@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a50xnf7vg",
+ "name": "棕色塵埃2-米卡埃拉 簽名女王",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1951919,
+ "sha": "1b46bd33e63b7a055bf0be50228ca0791b8de6b251c6db9c2a00b64889f6e8ae",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:40.187Z",
+ "ver": 1,
+ "oh": "dc487c1358a5f5864184e52b9c04824a7f8513a9c981f9df222db4e5ca95e202",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a54sj6fbh",
+ "name": "棕色塵埃2-米卡埃拉 終極解脫（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13290128,
+ "sha": "df65a82efdd1b3aeac033d516a1b2b81654232682cee96fc053fca96c3d8a138",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:45.187Z",
+ "ver": 1,
+ "oh": "14dc6ac35382b3e35990b7cb5acacdc5eaf2804d7722865c441487de6cf2ae3c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

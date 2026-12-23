@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a51pficsv",
+ "name": "棕色塵埃2-米卡埃拉 簽名女王（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12212530,
+ "sha": "739c0a3cb3b235396f51bad1d3136a367f6df7469fdeb299ed12c4c9d0204923",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:41.187Z",
+ "ver": 1,
+ "oh": "76c4198962187825248c1177055c0dea2c84b05db4a8c21592a17942cce9a1c3",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

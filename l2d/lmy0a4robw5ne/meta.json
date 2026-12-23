@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4robw5ne",
+ "name": "棕色塵埃2-貝那卡 風之舞姬",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2597846,
+ "sha": "e97152893f07ff51ad13ee3dba8ff7b44d8cc851915fbbb369baa82b4fdbb8cf",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:28.187Z",
+ "ver": 1,
+ "oh": "92965c2122c2527933f6de668bac99499e5e863d4bf2f18bd5c471236b25835a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a52h7eo06",
+ "name": "棕色塵埃2-米卡埃拉 神聖者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2219476,
+ "sha": "545e7c5414cae64f3565dec9e4d86523c1bd61d0fb8d572326f94c6fc9d6829a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:42.187Z",
+ "ver": 1,
+ "oh": "cd135cdb4531d017e9e3fa57c40b48f1ccbc8a3e012249388141086a79059f9f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4q4r3f0j",
+ "name": "棕色塵埃2-貝那卡 DJ",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2224948,
+ "sha": "86c8800d592b75bc4cb291258147e66618bb99b8918681ae996012efd0f4ef34",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:26.187Z",
+ "ver": 1,
+ "oh": "e084cf7cd6153825c5f0f36f7e66709efa9c191fcd1666c2ba36cdb3816009dc",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

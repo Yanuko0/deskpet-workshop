@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a56c32uqm",
+ "name": "棕色塵埃2-盧班希亞 印鑑掠奪者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11204150,
+ "sha": "ce7e4c9faa5f062f4de8f57273dfe1aee4283783b57007b70367a17e564f6151",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:47.187Z",
+ "ver": 1,
+ "oh": "3c8e292dbc330dc4c537d2709030de85ab192484f56ac4c663ef3fa18e67c643",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

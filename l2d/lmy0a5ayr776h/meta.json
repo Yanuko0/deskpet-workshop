@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5ayr776h",
+ "name": "棕色塵埃2-盧班希亞 疾馳聖誕（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13011799,
+ "sha": "2f2635e7d069b4382e7ec01921e1823340e631c5c201b38b1f42fc14398b2c91",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:53.187Z",
+ "ver": 1,
+ "oh": "4a2c495c5c79b299d2e1ae6074cbd194992afe631bdf76bedbc677213071b721",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "尊爵不凡",
+  "整張場景",
+  "有語音"
+ ]
+}

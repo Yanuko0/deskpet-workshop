@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4xujy2sw",
+ "name": "棕色塵埃2-萊維亞 過熱",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2274398,
+ "sha": "c5cd69c6c000fd3a2072b40ecfd43b7af72165ff9bb78a97e9dd6c73937976e8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:36.187Z",
+ "ver": 1,
+ "oh": "458ca82a860c515e9c7efaccfda22ed6167982b2c6e442f0b10b96dec41db384",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

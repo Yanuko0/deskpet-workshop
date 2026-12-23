@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4ze3chjb",
+ "name": "棕色塵埃2-米卡埃拉 海邊正義",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2997186,
+ "sha": "516d651fe04c4064e2f42b56fdabbf98ec2b130a2ab0d017c5713afee0746feb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:38.187Z",
+ "ver": 1,
+ "oh": "1f472849d935c2bb6457116b1aa11262e37beff75ca2e5a9940a6201737b744c",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

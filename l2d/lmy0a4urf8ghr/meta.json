@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a4urf8ghr",
+ "name": "棕色塵埃2-萊維亞 田徑社社長",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1484155,
+ "sha": "2426493da21365b87b3afca980475a8d82305aa4acfa9d54cf4546c3276e151e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:20:32.187Z",
+ "ver": 1,
+ "oh": "0cff4fdfef417c4b9dfcbfa17191fe6a00a5389094ee0dec2fc5a7c59a640318",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
