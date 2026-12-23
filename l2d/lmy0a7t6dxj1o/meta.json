@@ -7,18 +7,20 @@
  "thumb": "thumb.png",
  "spine": true,
  "v2": false,
- "bytes": 32701198,
- "sha": "c6f2717beafb0eea42ff1074f3ccecd4567d253f4ad70f7f4a2d1cf3040d4a1c",
+ "bytes": 32701251,
+ "sha": "5765a80001410fd117f5bb633cdf33cdd4a3effbf5629c03e4bccf5599bb506b",
  "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
  "by": "myssal/Brown-Dust-2-Asset",
  "at": "2026-12-23T15:22:50.101Z",
- "ver": 1,
+ "ver": 2,
  "oh": "7d5f3006de64bd3d3c839f10db14fd03a938bc8c31c55bb22d1c1a595534fc1b",
  "tags": [
   "棕色塵埃2",
   "緣之客",
   "多段互動",
   "可拖曳",
-  "有語音"
- ]
+  "有語音",
+  "可切換R18"
+ ],
+ "up": "2026-12-23T17:04:11.000Z"
 }

@@ -7,18 +7,20 @@
  "thumb": "thumb.png",
  "spine": true,
  "v2": false,
- "bytes": 57064545,
- "sha": "eaa253bb3a52b4188568f41e339b5146815a35af13f3723585dee74f5d6d2015",
+ "bytes": 57064597,
+ "sha": "fb7fbc476436bae96420db2298f4530d2447e718414c2a9c3b2f50158ce79296",
  "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
  "by": "myssal/Brown-Dust-2-Asset",
  "at": "2026-12-23T15:22:53.101Z",
- "ver": 1,
+ "ver": 2,
  "oh": "23be119ff78ab1fa1f8183ba4988d5ab3773cfacad0e8b1b9a7abe72bf427c68",
  "tags": [
   "棕色塵埃2",
   "尊爵不凡",
   "多段互動",
   "可拖曳",
-  "有語音"
- ]
+  "有語音",
+  "可切換R18"
+ ],
+ "up": "2026-12-23T17:04:57.000Z"
 }

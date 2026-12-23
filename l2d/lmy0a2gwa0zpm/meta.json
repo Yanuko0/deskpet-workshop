@@ -7,18 +7,20 @@
  "thumb": "thumb.png",
  "spine": true,
  "v2": false,
- "bytes": 13660919,
- "sha": "8d25e73af75718fae2143af561952e9d353e308757633507895897ad83199ae0",
+ "bytes": 13661224,
+ "sha": "a1e092b0500e8691295fce5e21313c8434e5a51752526284c213d81613d018fc",
  "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
  "by": "myssal/Brown-Dust-2-Asset",
  "at": "2026-12-23T15:18:40.906Z",
- "ver": 1,
+ "ver": 2,
  "oh": "5b2ad684286bbc40d3b312f28dbffd7d8b564c808832a87cf0c030b84c49176b",
  "tags": [
   "棕色塵埃2",
   "技能動畫",
   "尊爵不凡",
   "整張場景",
-  "有語音"
- ]
+  "有語音",
+  "可切換R18"
+ ],
+ "up": "2026-12-23T17:03:50.000Z"
 }
