@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7ty58xyp",
+ "name": "棕色塵埃2-傑尼斯 神秘兔女郎（尊爵不凡）",
+ "desc": "三段互動，可以換道具：手、道具17、道具18。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 33670941,
+ "sha": "72b78c316100af52a2d88a12cd1003718c683c2c0ff461f3d047636b7b700ca5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:51.101Z",
+ "ver": 1,
+ "oh": "2299907d9f800aa3a4ea31edfda99c88d17ee15cbc267b8ad86a82aa449a74c0",
+ "tags": [
+  "棕色塵埃2",
+  "尊爵不凡",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

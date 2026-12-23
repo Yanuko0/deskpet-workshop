@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7vhpfjzo",
+ "name": "棕色塵埃2-盧班希亞 疾馳聖誕（尊爵不凡）",
+ "desc": "四段互動，可以點、可以拉（韓文、日文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 57064545,
+ "sha": "eaa253bb3a52b4188568f41e339b5146815a35af13f3723585dee74f5d6d2015",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:53.101Z",
+ "ver": 1,
+ "oh": "23be119ff78ab1fa1f8183ba4988d5ab3773cfacad0e8b1b9a7abe72bf427c68",
+ "tags": [
+  "棕色塵埃2",
+  "尊爵不凡",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

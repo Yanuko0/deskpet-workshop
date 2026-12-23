@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T15:22:34.000Z",
+ "updated": "2026-12-23T15:23:49.000Z",
  "games": [
   {
    "v": 1,
@@ -138,6 +138,130 @@
  ],
  "skins": [],
  "l2d": [
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a7w9hyewk",
+   "name": "棕色塵埃2-阿奇拉 封印的欲望（緣之客）",
+   "desc": "二段互動，可以點（韓文語音）。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 21535411,
+   "sha": "af823845db5e5a83d430be3cdb40672a21482021ac509ce01de928ba1890b8b6",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:22:54.101Z",
+   "ver": 1,
+   "up": "",
+   "oh": "cec893f991afbed77654bbdd16ea7406d082965601f12b34b7be0b9df578aca5",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a7vhpfjzo",
+   "name": "棕色塵埃2-盧班希亞 疾馳聖誕（尊爵不凡）",
+   "desc": "四段互動，可以點、可以拉（韓文、日文語音）。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 57064545,
+   "sha": "eaa253bb3a52b4188568f41e339b5146815a35af13f3723585dee74f5d6d2015",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:22:53.101Z",
+   "ver": 1,
+   "up": "",
+   "oh": "23be119ff78ab1fa1f8183ba4988d5ab3773cfacad0e8b1b9a7abe72bf427c68",
+   "tags": [
+    "棕色塵埃2",
+    "尊爵不凡",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a7upx78y0",
+   "name": "棕色塵埃2-尤里 永遠的吉祥物（尊爵不凡）",
+   "desc": "三段互動，可以換道具：手、道具25、道具26、道具27、道具28。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 40673562,
+   "sha": "73c7ba014c7819ff4e03c020cff0f5380d16762d7f2f7b1da20eda7808433ae2",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:22:52.101Z",
+   "ver": 1,
+   "up": "",
+   "oh": "51714356435f2942a517a936b4e0138b6b82a2f5e5a16efd38467c2c0e257281",
+   "tags": [
+    "棕色塵埃2",
+    "尊爵不凡",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a7ty58xyp",
+   "name": "棕色塵埃2-傑尼斯 神秘兔女郎（尊爵不凡）",
+   "desc": "三段互動，可以換道具：手、道具17、道具18。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 33670941,
+   "sha": "72b78c316100af52a2d88a12cd1003718c683c2c0ff461f3d047636b7b700ca5",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:22:51.101Z",
+   "ver": 1,
+   "up": "",
+   "oh": "2299907d9f800aa3a4ea31edfda99c88d17ee15cbc267b8ad86a82aa449a74c0",
+   "tags": [
+    "棕色塵埃2",
+    "尊爵不凡",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a7t6dxj1o",
+   "name": "棕色塵埃2-艾尼爾 酷魅兔女郎（緣之客）",
+   "desc": "五段互動，可以換道具：手、道具30。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 32701198,
+   "sha": "c6f2717beafb0eea42ff1074f3ccecd4567d253f4ad70f7f4a2d1cf3040d4a1c",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:22:50.101Z",
+   "ver": 1,
+   "up": "",
+   "oh": "7d5f3006de64bd3d3c839f10db14fd03a938bc8c31c55bb22d1c1a595534fc1b",
+   "tags": [
+    "棕色塵埃2",
+    "緣之客",
+    "多段互動",
+    "可拖曳",
+    "有語音"
+   ]
+  },
   {
    "v": 1,
    "kind": "l2d",

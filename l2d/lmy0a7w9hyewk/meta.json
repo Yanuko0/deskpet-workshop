@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7w9hyewk",
+ "name": "棕色塵埃2-阿奇拉 封印的欲望（緣之客）",
+ "desc": "二段互動，可以點（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 21535411,
+ "sha": "af823845db5e5a83d430be3cdb40672a21482021ac509ce01de928ba1890b8b6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:54.101Z",
+ "ver": 1,
+ "oh": "cec893f991afbed77654bbdd16ea7406d082965601f12b34b7be0b9df578aca5",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "有語音"
+ ]
+}
