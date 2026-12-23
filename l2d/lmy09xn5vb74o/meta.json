@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xn5vb74o",
+ "name": "棕色塵埃2-莉亞特里斯 羅戴夫之星（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 6501045,
+ "sha": "055acada3586a0d4dfef462b2d904ba1579083b85aedc770430955a3248615a8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:55.747Z",
+ "ver": 1,
+ "oh": "b9a54c2726983a94fcea058bf3c3170aa39d3e7fdcfc005c298539f8991649ac",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

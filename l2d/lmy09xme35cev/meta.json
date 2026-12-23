@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xme35cev",
+ "name": "棕色塵埃2-莉亞特里斯 羅戴夫之星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1949020,
+ "sha": "aab04ac66f8597a958e21028c94e71a956810f90a4adf59ebe4b8c61d7e897b5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:54.747Z",
+ "ver": 1,
+ "oh": "4553d8e030cf86587c064eb09c6aaa8d89fba2510cc286f696888737396ac35f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x4n7qr5q",
+ "name": "棕色塵埃2-格雷 迷霧神射手（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12305097,
+ "sha": "b87a6ff66a02f060dcb089acdc373f4abf5571e60b89acd9a7cf04c4c329ca2f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:31.747Z",
+ "ver": 1,
+ "oh": "ef82077af97666142c7de44d344829d1dc24275b8d4617f140555640d0125dc7",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09wxp7xfm9",
+ "name": "棕色塵埃2-拉德爾 草藥獵人（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8218954,
+ "sha": "a38d3db5e13f40dc9cd058b93577b15e66cf455884bcb108a8c259f5792b8f2f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:22.747Z",
+ "ver": 1,
+ "oh": "44ce13b7c6730ce4983ed5cce4b5fd35098ef297c65049350f3152b6758553f7",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x0sbb444",
+ "name": "棕色塵埃2-拉德爾 暗黑騎士",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3302374,
+ "sha": "15c2f61f1a98947f06fd698b1d9ba0ca7fc2f74ed7ff6d33b91194b2cfd4dd51",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:26.747Z",
+ "ver": 1,
+ "oh": "0ae50084e8022d9f17773224803a05e732c3994e68586e471e3bcc549ec445e6",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

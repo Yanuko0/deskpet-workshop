@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09wz8r2lca",
+ "name": "棕色塵埃2-拉德爾 霍爾蒙克斯",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1586590,
+ "sha": "ef3a44665039b4ecb9c45c5f737b71d6e93e114731cbd891b3c3c610ae2a525b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:24.747Z",
+ "ver": 1,
+ "oh": "4c4b8e0f0f2549f362a9096f29ea197c2843dc52e04b208542236d56356cef9f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

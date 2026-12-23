@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xcczr7tq",
+ "name": "棕色塵埃2-魯 流浪貓",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4347811,
+ "sha": "bf643cb21b06e36881c5952fb503ebf504b669a2b07dbc76b7c15fd773918c17",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:41.747Z",
+ "ver": 1,
+ "oh": "baf9aa020b5b58e708eb23c018b03e76b5aed9506b0e2881b91d590e4d52c063",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

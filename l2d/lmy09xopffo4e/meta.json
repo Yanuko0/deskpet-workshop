@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xopffo4e",
+ "name": "棕色塵埃2-莉亞特里斯 霓虹跟蹤狂（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 6044822,
+ "sha": "f13863d567e73d634605e3a62fa605f4fbab192c2b242f37292d01e87b577346",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:57.747Z",
+ "ver": 1,
+ "oh": "0c0701724c644d55c9787346339fc0081cb7469d9b5ee772bc703d14651cb8b5",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

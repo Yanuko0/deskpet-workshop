@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x6yjs96j",
+ "name": "棕色塵埃2-格雷 泳池派對",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1716188,
+ "sha": "57ddd29f5a265644b12ad476d5121feb33b33e1d21c93840ed48a8acbe141b77",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:34.747Z",
+ "ver": 1,
+ "oh": "d8ce71f25a50c664453cb05892430ddf48a07dff62a7000895f1de441392122f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

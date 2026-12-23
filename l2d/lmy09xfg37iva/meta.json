@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xfg37iva",
+ "name": "棕色塵埃2-奧爾施塔因 青雲道士（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 6210070,
+ "sha": "94f3bd05cfa630ed6e34ba864b0ae42458b1f803aab9daad11fac761a91c02fe",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:45.747Z",
+ "ver": 1,
+ "oh": "ca03c3fa5a1f96a9433ad0bcb0ed363157990d547f9fbc82d30739d94567271c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

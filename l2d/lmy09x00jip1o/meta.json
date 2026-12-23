@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x00jip1o",
+ "name": "棕色塵埃2-拉德爾 霍爾蒙克斯（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7782309,
+ "sha": "f76642dc33b689e98d0bfe731f14383d3ecf2d0f9ce31b17d82c75e83e119efa",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:25.747Z",
+ "ver": 1,
+ "oh": "3ace81186cfe020178e5d47a30a323a838d9a510ba5477f6ff928897d9da1645",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xbl7jnih",
+ "name": "棕色塵埃2-魯 自然的腳爪（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 6422324,
+ "sha": "13b2aa467737edfcd3a4ef206b17bfe7ea3c419484d93ee75e65245ca30e303e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:40.747Z",
+ "ver": 1,
+ "oh": "0bd326ce4b3762e2e86e191b10b923d84b95326ab95c9bde9d70f3c7077307b6",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

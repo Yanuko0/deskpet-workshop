@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xr0r0plf",
+ "name": "棕色塵埃2-莉亞特里斯 甜蜜的誘惑",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1740072,
+ "sha": "a5829477209bcc861639cdaca190f1095936e679d60b7b6a17914fa7e5432477",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:00.747Z",
+ "ver": 1,
+ "oh": "9623e34b5b1997ff280c82d5fefe1d1a14c3edcfbaa86dd6f5b72e75ed280d3a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

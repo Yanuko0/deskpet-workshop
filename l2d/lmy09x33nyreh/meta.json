@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x33nyreh",
+ "name": "棕色塵埃2-莎赫拉查德 致勝王牌（尊爵不凡）",
+ "desc": "七段互動，可以點、可以拉（韓文、日文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 34584798,
+ "sha": "fd537140d29b0adf93fd2deb2fb5a1d20dc2b9412c9feb06b7f87b502b92da79",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:29.747Z",
+ "ver": 1,
+ "oh": "f4b3e839dcf8e993e554a29dadd23106e22e7a33890cd8cc1e2915ac27c8494d",
+ "tags": [
+  "棕色塵埃2",
+  "尊爵不凡",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

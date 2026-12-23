@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x5ezsto0",
+ "name": "棕色塵埃2-格雷 B級老闆",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1561158,
+ "sha": "a70028e40cc18f6165e12fc887aefb33c24d0a842d549649ae09dce927d257f9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:32.747Z",
+ "ver": 1,
+ "oh": "7f540bb6effcb607773e76f2d25c7850d8e77b10b932c88f3d48ae0fb87692fc",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

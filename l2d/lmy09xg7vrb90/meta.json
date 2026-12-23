@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xg7vrb90",
+ "name": "棕色塵埃2-露比雅 沙漠之刺",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2925327,
+ "sha": "ae149232f2f26b24a0810b81f213fd6052d38eacd796eca61f01417caf739c88",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:46.747Z",
+ "ver": 1,
+ "oh": "242218d0900c2828039563db31edb1695eeaf35113c9e8173aa2b80be24a2342",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

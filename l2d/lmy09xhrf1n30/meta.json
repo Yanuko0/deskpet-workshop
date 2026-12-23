@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xhrf1n30",
+ "name": "棕色塵埃2-露比雅 大海女帝",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2326698,
+ "sha": "75dc115956f8dd2c96ed4bce5bf1ea23dca94e37619be0b2e27eed4ab75f27e6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:48.747Z",
+ "ver": 1,
+ "oh": "ba004c041c461fc29adffd784ca4ef53ee30d109f7433c916cb171494176afc3",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

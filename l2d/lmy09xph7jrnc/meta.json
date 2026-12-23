@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xph7jrnc",
+ "name": "棕色塵埃2-莉亞特里斯 女僕代號R",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1708073,
+ "sha": "f99120aa40c4a4b488c169b74ba84349cb0adc7ecc28b1dcf23b09b9747aa558",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:58.747Z",
+ "ver": 1,
+ "oh": "e071a5b6b69f1c0ce3ffe3c2afe1bacf439aaf8ab6196d9630bc7a869d99bb6c",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

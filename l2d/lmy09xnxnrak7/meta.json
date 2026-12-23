@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xnxnrak7",
+ "name": "棕色塵埃2-莉亞特里斯 霓虹跟蹤狂",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1450310,
+ "sha": "5b878661831f36e4d69f4f4459cd9f5d77a7642cfc652217e67c17f945500326",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:56.747Z",
+ "ver": 1,
+ "oh": "72b40d0c8515ff1234fd92639ea2a79ebc82ac4d23c8141d700d3a2d33f68a89",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

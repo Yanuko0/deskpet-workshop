@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09wwxfmbuu",
+ "name": "棕色塵埃2-拉德爾 草藥獵人",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1742140,
+ "sha": "3dd40215f4e877e8d2264ae5e9dfc6c79e3160907df1bf987a32e5bf9aadb993",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:21.747Z",
+ "ver": 1,
+ "oh": "0a5a2cb6ddb16846a78d50618e8b7a6979fadea247e0f6806ee47ccc3d6e6f45",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

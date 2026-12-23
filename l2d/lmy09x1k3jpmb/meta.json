@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x1k3jpmb",
+ "name": "棕色塵埃2-拉德爾 復仇的誓約",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2802836,
+ "sha": "e5d588a6854c09d639c897b029543e9be6bf2062fef808be12cfb55e1ebfd8b0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:27.747Z",
+ "ver": 1,
+ "oh": "be4e874e98f962feee62a28bbb9dc2697ab8f6167b5f89cd62e3470fd52562e7",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

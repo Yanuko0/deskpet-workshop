@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09wygz40r8",
+ "name": "棕色塵埃2-拉德爾 孤獨的生存者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1560042,
+ "sha": "19010f0e6ab2e5aa10e120b46940d3a0974a0491c607f18c186b555f93ae6cfb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:23.747Z",
+ "ver": 1,
+ "oh": "2fe678e0257700a9ad40806cdc2f35913766a2e25299d8e0f57f1c62557c5ce4",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

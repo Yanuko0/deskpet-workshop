@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xq8zoeis",
+ "name": "棕色塵埃2-莉亞特里斯 女僕代號R（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7540509,
+ "sha": "aa6eefa614cd591981ed520dd5e31a190d32ca687eeebb485ced49c68ebf03dc",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:59.747Z",
+ "ver": 1,
+ "oh": "65533cd913166be49982369f6555a066a4c0ade786a3017d84d4231703c7205f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

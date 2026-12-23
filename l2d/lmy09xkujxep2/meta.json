@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xkujxep2",
+ "name": "棕色塵埃2-露比雅 女僕比基尼",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1536408,
+ "sha": "ccea64b0804f5b67299b2c747b435211b2fb6cfb69cec63b2e0563012bbb4bc9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:52.747Z",
+ "ver": 1,
+ "oh": "be81c40eeca053f932760ee12b631004346f8054ec3b7a5de2fede0c0ea9c1c1",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

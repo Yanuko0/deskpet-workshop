@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xa1ngjyn",
+ "name": "棕色塵埃2-魯 小紅帽（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10630550,
+ "sha": "f43c35afcdd99335d72532e71e78fb11654c6d2939ebdb5af1001d28d90ba7f9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:38.747Z",
+ "ver": 1,
+ "oh": "5c2906df7933639680d58e05eda9d10f4b7347f75539c184bf851eebcce9c70f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

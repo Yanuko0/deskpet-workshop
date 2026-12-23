@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x8i3wmdu",
+ "name": "棕色塵埃2-魯 白色貓咪（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7059278,
+ "sha": "e4866484fbc64005e138168d63bf2fc2546057525491578aadda270fad7b5fe4",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:36.747Z",
+ "ver": 1,
+ "oh": "85d12d1b797e5e979d655e61fce9db79fa30d3757c61842a82152472b16931af",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

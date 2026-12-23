@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x2bvdx1q",
+ "name": "棕色塵埃2-拉德爾 泳池派對",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1203226,
+ "sha": "2e0be10cec1fa7196ca539e5982d4e4f715480966a85e73d8ecd5fa1187f0fb9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:28.747Z",
+ "ver": 1,
+ "oh": "b54696d0d2ea976ced52d57a271743d142729af8b58ebbd278701f6f4de15ae0",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

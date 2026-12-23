@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xgznlc88",
+ "name": "棕色塵埃2-露比雅 沙漠之刺（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7887793,
+ "sha": "82efa3398125a8443e00e9634deae902a0e86fd63376f84681cb23e1d8a35398",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:47.747Z",
+ "ver": 1,
+ "oh": "17526e7d6f16d87f5b6d14af762a11209978208b08d15900a39f77c9a651dd70",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

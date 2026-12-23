@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xij71mbh",
+ "name": "棕色塵埃2-露比雅 大海女帝（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5242234,
+ "sha": "98a64e8de9a9c98616f13cd9614241ac10b4c4c655ba76c1a2dbc086764a2db5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:49.747Z",
+ "ver": 1,
+ "oh": "dd91df64576c6f4e98f11e4c40da97c46acde2d58c024ac5748a00ee266a9265",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

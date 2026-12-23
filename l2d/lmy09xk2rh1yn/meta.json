@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xk2rh1yn",
+ "name": "棕色塵埃2-露比雅 女僕代號C（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10692501,
+ "sha": "e623c8630e32d924bb24decc0f5f100b2f85fc7ca7370d332575189f3d11dccb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:51.747Z",
+ "ver": 1,
+ "oh": "be29497f3f56d0a0a4d280b910416f9713aaa11ecc9062ad5904a18148038e1e",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

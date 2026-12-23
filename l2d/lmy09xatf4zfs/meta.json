@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09xatf4zfs",
+ "name": "棕色塵埃2-魯 自然的腳爪",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3233449,
+ "sha": "1ccb00138c389ce87a6f8c05f419896f35b65bdec151f9ed5105ac0abf20afc6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:39.747Z",
+ "ver": 1,
+ "oh": "a931c27771287e84ef00e230d1c7c9d80b1323e08d965b4d8f4f4b72af50780a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

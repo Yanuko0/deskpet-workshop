@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09x99v56r4",
+ "name": "棕色塵埃2-魯 小紅帽",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2087386,
+ "sha": "a3231fff0bc2884f9b393c7c174e30676f710108490db58217aa944f9fd38035",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:14:37.747Z",
+ "ver": 1,
+ "oh": "33199f5299a2a61cdf5581c4a10333964f9fbe7b4f2b3fc4880dfeefc2b46d3d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
