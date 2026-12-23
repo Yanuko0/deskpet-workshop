@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr7ka0r2s",
+ "name": "棕色塵埃2-泰瑞絲 奶牛比基尼（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 17375218,
+ "sha": "cf395c3c10b6f8321729884862413416c0bddedee1b65c6a8d4948394ca2bd14",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:59.434Z",
+ "ver": 1,
+ "oh": "a1482b37e7a8eb47e28dfb4eeaeccab721410076c62d1347ffcd2692c5a24507",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "尊爵不凡",
+  "整張場景",
+  "有語音"
+ ]
+}

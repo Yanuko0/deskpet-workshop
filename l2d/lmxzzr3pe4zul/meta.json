@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr3pe4zul",
+ "name": "棕色塵埃2-泰瑞絲 保健社（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8481935,
+ "sha": "4391d8f6c807199187dcc81ac72ee5350ffda76d7e4e26b8eb684f04680aa69c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:54.434Z",
+ "ver": 1,
+ "oh": "a9bcf03e5dd02b3ad6e27c71af5df0e83c1c6d1afeeb9cd75e5c336095a1bead",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

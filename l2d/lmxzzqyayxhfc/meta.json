@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqyayxhfc",
+ "name": "棕色塵埃2-席比雅 比基尼特務（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12913043,
+ "sha": "278d2755cd389a5cf3ccfcf9f9f46e1e6df6c9c9f0bdb3f6147d1c1a0ed4e218",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:47.434Z",
+ "ver": 1,
+ "oh": "7f3add728c54ef71f74f9934a82fbfdb1e064e135443117a2e867714fc34a3da",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

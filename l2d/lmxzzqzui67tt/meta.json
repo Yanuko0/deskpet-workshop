@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqzui67tt",
+ "name": "棕色塵埃2-席比雅 比基尼特務",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1896345,
+ "sha": "af9d9ac71d3c8507a585c7be73eda3020b4df451172c6afd78050654712ca996",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:49.434Z",
+ "ver": 1,
+ "oh": "24e4f23d16ac82e0f67ffc15394b1ef2f0ed3a1714b5aab46e9caf08e776509c",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

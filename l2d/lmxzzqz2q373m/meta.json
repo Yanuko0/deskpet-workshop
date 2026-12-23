@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqz2q373m",
+ "name": "棕色塵埃2-席比雅 比基尼特務（緣之客）",
+ "desc": "三段互動，可以換道具：手、道具2、道具11、道具12。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 17646610,
+ "sha": "366b015ef1e2a0d55144d16cfceb64a45398d0203c369ab46fe7f57ad96fc160",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:48.434Z",
+ "ver": 1,
+ "oh": "03f208d566c8a1ba67f51787533f679055a5b588d5905428c2c7cf2d704dee45",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

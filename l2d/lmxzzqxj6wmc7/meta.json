@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqxj6wmc7",
+ "name": "棕色塵埃2-席比雅 海軍上將",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2749318,
+ "sha": "b76510dfb9a0306cf070998d4e5816fc4a06acd960e514fe95d17ef8abed0ff2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:46.434Z",
+ "ver": 1,
+ "oh": "d99e293dadfd189a2445154c2efbec759d40c59c390b627afbc04b1728273caf",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

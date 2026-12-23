@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr58ylsta",
+ "name": "棕色塵埃2-泰瑞絲 保健社",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1590813,
+ "sha": "35ed233abc28843d54eb3da7e31cd4fb0a28ca8de51779b1b0f13954e3671844",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:56.434Z",
+ "ver": 1,
+ "oh": "8de01f528e0bdca8f207b3b9aa7d3ba7fd2ffa2dc207bcd2f120c04580307af5",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

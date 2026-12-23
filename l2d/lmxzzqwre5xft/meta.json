@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqwre5xft",
+ "name": "棕色塵埃2-席比雅 海軍上將（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8957146,
+ "sha": "97f2163abaefebfc410e6d165f02cab6667fb99f53660d501b7ad49ae7261f81",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:45.434Z",
+ "ver": 1,
+ "oh": "78819953f3d19edcd9ec8be4eaca8d4395b3760b96ff2ae340a43b88a589b93e",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

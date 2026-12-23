@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr1e2l5o9",
+ "name": "棕色塵埃2-席比雅 紅蓮",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2394474,
+ "sha": "a3c691344f7cdf3ed87cb362b6442526f82c29260a406d1729242046c652ce1f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:51.434Z",
+ "ver": 1,
+ "oh": "4ca9f9dd1e018e9b396bdbc4faf4d7483e5e56195fd2181da6aa41bdd9f347d3",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

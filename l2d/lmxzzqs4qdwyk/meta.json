@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqs4qdwyk",
+ "name": "棕色塵埃2-伊柯利普斯 夢中的新娘（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13112763,
+ "sha": "6b7cbf6a6b46ef33387ed7d7a54926c8eaaf7e616b956eb48c5de8309b08cc55",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:39.434Z",
+ "ver": 1,
+ "oh": "1ff25cfcc5eb762467342a255579148abdf7062e2996f4b4dc09eb0a80e06ca4",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

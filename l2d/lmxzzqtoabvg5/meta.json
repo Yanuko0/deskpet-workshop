@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqtoabvg5",
+ "name": "棕色塵埃2-席比雅 沙漠之花（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 6650246,
+ "sha": "1dc0d46e47d48631bb0b238bc0b867e4f2a86bfdcceec35c6877af4fc02b27ba",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:41.434Z",
+ "ver": 1,
+ "oh": "505042f5ee06648e027d1c98fd4fc64e8fbb6ab5460faa90e5d334d9ce85ab9b",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

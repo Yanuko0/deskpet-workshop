@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqswi97q6",
+ "name": "棕色塵埃2-伊柯利普斯 夢中的新娘",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2595442,
+ "sha": "f15b5d91025800a98e93d994573d4d070d87e2ac71085184dfa67de05e31509c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:40.434Z",
+ "ver": 1,
+ "oh": "6329b875289694acd6f9c5f81d4783e83d48c358dc206a06cff7fd33bf1d4933",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqug2we5w",
+ "name": "棕色塵埃2-席比雅 沙漠之花",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3683457,
+ "sha": "f7dee5b126d4f94fa29a525f85bb3d5489913563940637da7561d6a52ae2b4d7",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:42.434Z",
+ "ver": 1,
+ "oh": "9703a5f9a80acf7dbd87845b5d9da07e4cef8495c1395f54228fdb6edec72296",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

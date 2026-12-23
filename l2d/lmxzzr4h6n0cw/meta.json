@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr4h6n0cw",
+ "name": "棕色塵埃2-泰瑞絲 保健社（緣之客）",
+ "desc": "二段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 14756731,
+ "sha": "522d79d0646968cb83f05e7dd4663b5a80e87dd8573f418cdf87bcacd6da8c91",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:55.434Z",
+ "ver": 1,
+ "oh": "93e1c425527c25bd8b1f45a564f6538d53d4689ca3904feed094d2b3c3adbb3b",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

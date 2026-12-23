@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqrcy9k26",
+ "name": "棕色塵埃2-伊柯利普斯 海邊度假",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1673746,
+ "sha": "10d2489add2ae98a7e25ff0cd8e5fe45f6ad41d05ecbecb1f19d59564caf3957",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:38.434Z",
+ "ver": 1,
+ "oh": "084da10fde2481edf6dd6ce241432cf946d83b94bdaecb742c7242d8c00cd8c4",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

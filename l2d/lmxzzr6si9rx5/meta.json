@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr6si9rx5",
+ "name": "棕色塵埃2-泰瑞絲 海邊天使",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1410837,
+ "sha": "e36be8a65574159d0509fcef467d5c63b5fc56d3a797a70762b91f3659e0b2f7",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:58.434Z",
+ "ver": 1,
+ "oh": "4155fd4da44e3cd34a0a16c49cee8819cfb21aa7def3f55af412f83813722a8e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

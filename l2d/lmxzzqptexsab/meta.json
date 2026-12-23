@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqptexsab",
+ "name": "棕色塵埃2-伊柯利普斯 惡夢兔女郎",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2948909,
+ "sha": "f077e09a2f3b388f58c05461751325aac8341baaa2e17d29656d7aa2da380ec4",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:36.434Z",
+ "ver": 1,
+ "oh": "670480e55f0fbd72031c90394d387a697d6cee620937967d59f94c43a8c7f441",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqo9unlsx",
+ "name": "棕色塵埃2-伊柯利普斯 惡夢兔女郎（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11473004,
+ "sha": "e5a4d85ceb1c3889430acfba56aba0a3db9d652cc39dcafbab26d3a9ac5f5181",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:34.434Z",
+ "ver": 1,
+ "oh": "ad8365ac9692783275c64772d6237adc1321dfbef00b3989367c139fb784ccc2",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

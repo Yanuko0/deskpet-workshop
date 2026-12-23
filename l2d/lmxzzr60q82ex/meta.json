@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr60q82ex",
+ "name": "棕色塵埃2-泰瑞絲 海邊天使（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11852317,
+ "sha": "dc6702bea4ae808231d17ed8658ac6c83287ab71137aab43572043fcce7c33ec",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:57.434Z",
+ "ver": 1,
+ "oh": "7b21ed562471fa08f9ec1eaa474c36e232b477c21fb7fe84aa53dd17be247c7b",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

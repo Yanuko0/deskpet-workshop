@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqql6nmcd",
+ "name": "棕色塵埃2-伊柯利普斯 海邊度假（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9980815,
+ "sha": "0db638976e5e9b47811de5761f99bc8d1de74e69e758a893b6e110ac38ae21ab",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:37.434Z",
+ "ver": 1,
+ "oh": "8b86e8f8a9e6d5a04844bc97b9a1d2594c800f03a3d2228ebff409d558697ebd",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

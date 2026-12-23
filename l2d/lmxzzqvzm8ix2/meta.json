@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqvzm8ix2",
+ "name": "棕色塵埃2-席比雅 劍后",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2417967,
+ "sha": "06e7f9a2f79f888e543a37807e19e44f784694dd09bcebcca606e22bec4c1661",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:44.434Z",
+ "ver": 1,
+ "oh": "538c0ed9c9ee635b2a88dc0f0530e47eaf0cdd386dbe00ee2ca28a52ef4f896f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

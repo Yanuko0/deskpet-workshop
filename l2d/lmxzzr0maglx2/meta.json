@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr0maglx2",
+ "name": "棕色塵埃2-席比雅 紅蓮（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8982472,
+ "sha": "9a50ab44bfa30b9a4d791c387d17d628c1557c053918bb0bf9399f6a54c60b65",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:50.434Z",
+ "ver": 1,
+ "oh": "0859be26e2404bfc299c8c3168ef434fbcccbba9fe96a050a48deba6dabd678f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

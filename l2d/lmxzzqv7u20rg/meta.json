@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqv7u20rg",
+ "name": "棕色塵埃2-席比雅 劍后（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10045305,
+ "sha": "7b2c3814dbfabbf9ad2641f6945cc001631dd65e1c87dde3f392be7595ce5d72",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:43.434Z",
+ "ver": 1,
+ "oh": "49e174fdcc9ec2c4951d83f51d21a60bd7a1cb886bef443cf87c0dab364e7c77",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

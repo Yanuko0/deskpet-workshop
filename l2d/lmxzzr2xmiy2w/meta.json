@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr2xmiy2w",
+ "name": "棕色塵埃2-泰瑞絲 破壞的天使",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1757380,
+ "sha": "8d9e870ed49665fbf2ea524720a039a6f3cfd92a5028dd13d54ddb0a3cd7620b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:53.434Z",
+ "ver": 1,
+ "oh": "64912bb15015a666a6a8bac3ba3ec30a42ae80e97115139955a04e5622b08930",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

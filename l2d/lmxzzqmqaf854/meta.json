@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzqmqaf854",
+ "name": "棕色塵埃2-伊柯利普斯 空間魔女（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7730587,
+ "sha": "ca5f044b3bbf456312bd3b52c269358920a0ec7a41b33a0a91b94f795820dc52",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:29:32.434Z",
+ "ver": 1,
+ "oh": "943b0e9f0c027670bf93180d6397cd43fbe57e7512c80dd79a7a9e4336437b5f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}
