@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ytuey946",
+ "name": "棕色塵埃2-達麗安 啟示之夢（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13498594,
+ "sha": "0e5ddfcfa8163e27186331fd511cb7d207c67c72a7fbfc8144911e13038e416a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:51.062Z",
+ "ver": 1,
+ "oh": "098dd0976f86ba7a663087eba188e1294b965af1a22097486318093c7ccd1b81",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ybbqtn4h",
+ "name": "棕色塵埃2-黛安娜 魔法革新者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11952331,
+ "sha": "9deda6801ef853a9a5ca58feb152662095f288903361d9a3a623ac6c266f7c96",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:27.062Z",
+ "ver": 1,
+ "oh": "4b7216f23a9ae88721310486f11ea5857b24d756dbd677b2cf174af784e7de7a",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

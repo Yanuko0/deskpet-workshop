@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yofyckjx",
+ "name": "棕色塵埃2-布萊德 慵懶夢境（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12181886,
+ "sha": "432cdcdd8ad332cf6e51c59f86f4e6b6ff0f37ef6343f0227ef0d563f3fba0bb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:44.062Z",
+ "ver": 1,
+ "oh": "62b31ccd7350c94ec92eca378047c6a64860ddea9262543f9474f0f342a5e1ea",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

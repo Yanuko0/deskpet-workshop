@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ywxigv6v",
+ "name": "棕色塵埃2-達麗安 啟蒙使者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 16339070,
+ "sha": "c53508f773af08c785433bebbfb152a4799f153fa3964f22dfc5eb988abded87",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:55.062Z",
+ "ver": 1,
+ "oh": "00b09ef948a8d02467ac0142697bd21892abcc1c9a4cd2353e2084c21a64fbfb",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

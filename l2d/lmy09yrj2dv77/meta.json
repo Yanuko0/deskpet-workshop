@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yrj2dv77",
+ "name": "棕色塵埃2-索妮亞 賣南瓜的少女",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1483547,
+ "sha": "77ef181d6ae4ace745eb237030273658149103eb300f74464d313fe6d80d9786",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:48.062Z",
+ "ver": 1,
+ "oh": "0dc1ade573468f9748b17fb89c9ba93bfe974c4b2e5c8d6408a9977b0f12010a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

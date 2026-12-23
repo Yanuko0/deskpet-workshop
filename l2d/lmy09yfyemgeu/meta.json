@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yfyemgeu",
+ "name": "棕色塵埃2-神聖悠絲緹亞 找回的命運",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2991004,
+ "sha": "b52a267dd3add29bebb33dbe1db20b65d0c1d0c7d05f39d6b6a828f400e520d1",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:33.062Z",
+ "ver": 1,
+ "oh": "2370da12b0c70637c0071fa15da867a9919fff9579f9a40bc134604d6687d377",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

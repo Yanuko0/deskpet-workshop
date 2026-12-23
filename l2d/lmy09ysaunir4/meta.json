@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ysaunir4",
+ "name": "棕色塵埃2-索妮亞 賣南瓜的少女（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13577361,
+ "sha": "61e256f23d7ddddedf3a256744a13598fff4cd54c12271945a80be6d3f9d0023",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:49.062Z",
+ "ver": 1,
+ "oh": "947a124842ea9ff19df56e8fb1b5f8731ca5b6d6ca55d2e714e198fed236bae9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

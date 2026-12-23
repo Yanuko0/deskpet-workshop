@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yeeuhonk",
+ "name": "棕色塵埃2-厄爾比斯 救贖之手",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1407839,
+ "sha": "e4dfe7d70f93b62781207885f543f318a4d4936e777bce79afd3f56049135753",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:31.062Z",
+ "ver": 1,
+ "oh": "585f1136cb303414511e261c61078e0eb6d628f3d4673c3d6e27fbd786abe554",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

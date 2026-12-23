@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yno6hj6q",
+ "name": "棕色塵埃2-布萊德 慵懶夢境",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1921123,
+ "sha": "14865653a635874b6f1b468313f0ca6897285ea758157cc72fa424dcad378d54",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:43.062Z",
+ "ver": 1,
+ "oh": "ee1e4d5ee2e3f2f15cbdbe1df30e0e7a0d67d41ab857ba5ff3cce4ffb753427c",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

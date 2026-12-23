@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ymwels92",
+ "name": "棕色塵埃2-布萊德 小公主（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10578072,
+ "sha": "eb1572cea6fc2d44cb1fabbe0804bd7d4855569a14d835237a3be76c1190d999",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:42.062Z",
+ "ver": 1,
+ "oh": "8a572d594158d366acb80380a4cbc3513177a0e3941373c4ebd6c536d2411bdb",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

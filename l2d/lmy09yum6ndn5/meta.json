@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yum6ndn5",
+ "name": "棕色塵埃2-達麗安 苦甜兔女郎",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2251658,
+ "sha": "a91211de21e3189a6fb4427d28561c442712080d3fcc89f4d01684860d1c3fae",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:52.062Z",
+ "ver": 1,
+ "oh": "418cfebd7138fc115e57760f838ca054a24ec2b0d544a50daf8ea638c8d2b39a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

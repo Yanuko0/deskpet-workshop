@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yajy7c5a",
+ "name": "棕色塵埃2-黛安娜 魔法革新者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2460472,
+ "sha": "1e9920dba043fdace6f2f73e4103adadd00eb55b62e8abc34f9e701d2e6c183b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:26.062Z",
+ "ver": 1,
+ "oh": "4135d08415175892bd3aa7c0b3819932bff643bff3d9eb8351ee60f0e2c81e25",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

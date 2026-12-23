@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yi9qej5j",
+ "name": "棕色塵埃2-神聖悠絲緹亞 純白聖誕（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 16353816,
+ "sha": "a19c52d2a4d337782cca06266a93725b48327f55c87c5aedca0001a5cd74102d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:36.062Z",
+ "ver": 1,
+ "oh": "f372e2166a85087b5c55c9c89ce8ac7a1349126954c9253c2463a555435766a9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

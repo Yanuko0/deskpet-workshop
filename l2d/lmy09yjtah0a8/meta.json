@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yjtah0a8",
+ "name": "棕色塵埃2-布萊德 使者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10042264,
+ "sha": "adf2ce506196d56df28d96d794c40cb8c8a5d9ea04823b302af363e0f50fb937",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:38.062Z",
+ "ver": 1,
+ "oh": "38ff20d1d2022f8ed9df1d8aeb3ff1bf693c812a2c29d3dba39aba57785afe67",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yt2mk0qp",
+ "name": "棕色塵埃2-達麗安 啟示之夢",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2235010,
+ "sha": "9456d8f78db9b4a99ee1bfb8da1f1abf98527c677ecdc081b570411b3ee2db02",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:50.062Z",
+ "ver": 1,
+ "oh": "086ec62e9467fdcd32cda327f19367873fd9f07f63ffbecfbd7daf34efed97f4",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

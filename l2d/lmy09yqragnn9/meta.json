@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yqragnn9",
+ "name": "棕色塵埃2-索妮亞 潛藏的夢（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12528632,
+ "sha": "1319b4c78876ff63a30223c4f4bf2acca2a04b1071b73649860502b5d8781c7d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:47.062Z",
+ "ver": 1,
+ "oh": "83f1b3d385bac34743e0e4565212cea6f627a7365ca172ed90af29493e6d3948",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

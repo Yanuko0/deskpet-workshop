@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ylcusuf5",
+ "name": "棕色塵埃2-布萊德 溫泉劍客（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12832154,
+ "sha": "2e834b2a94041e01e031c3ea88d3900af9912499a74833c1bda18c1d4c46926f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:40.062Z",
+ "ver": 1,
+ "oh": "e62823395eb0aeb18629b0d9bb7c7a90c50be2d537cba3544a65d8ff88d9816f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

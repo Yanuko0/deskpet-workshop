@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ykl2jjae",
+ "name": "棕色塵埃2-布萊德 溫泉劍客",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1671390,
+ "sha": "239bcc487c9f027e5c72d0ad555930132a22fd7536ca21e6bf113a3aa75243c4",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:39.062Z",
+ "ver": 1,
+ "oh": "791c14fca9474d35a64e6323bdf3cb5648d4b8be27f09df98d56ba0e2adebd01",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

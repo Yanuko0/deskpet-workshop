@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ypzimh09",
+ "name": "棕色塵埃2-索妮亞 潛藏的夢",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2965241,
+ "sha": "33e0f75846fdb2d8711fb16ebebcdf2b8d1aac2e292629e69194d0364e82761e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:46.062Z",
+ "ver": 1,
+ "oh": "46c8262b9e71b9f53014281f9e17138afb6aa4927706957bd1ab5d0fb22b7420",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

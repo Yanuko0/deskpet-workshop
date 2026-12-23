@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yhhyrn3x",
+ "name": "棕色塵埃2-神聖悠絲緹亞 純白聖誕",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2386690,
+ "sha": "a4e2bbbe1dd34cb1957a02e314280b5e561a0c94b38722d28d0124c734302d58",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:35.062Z",
+ "ver": 1,
+ "oh": "70304af8478ed58fa2bba9d27675ee93ea881e1e0e5333b2e4b2fb98aacb195c",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

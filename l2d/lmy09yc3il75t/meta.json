@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yc3il75t",
+ "name": "棕色塵埃2-黛安娜 反烏托邦",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2902073,
+ "sha": "0561a46015bd0470c63c383925fd8c0cd3f6fa4256fa13b54c1c01be70ec7b49",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:28.062Z",
+ "ver": 1,
+ "oh": "8a3dd8648f1fa031ecd283da375fa5f85091902f33d32ba5d0e0185af0f1d49e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09ygq6qb8n",
+ "name": "棕色塵埃2-神聖悠絲緹亞 找回的命運（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15606225,
+ "sha": "ab69d5758c4e5fa2f54973548bcc160310cd44f8f00b3140a4dfe1b871025fb4",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:34.062Z",
+ "ver": 1,
+ "oh": "4790b39316203534c2d143e63e2662bad147ab6e5be1d92ae7ed6dddb71faa27",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

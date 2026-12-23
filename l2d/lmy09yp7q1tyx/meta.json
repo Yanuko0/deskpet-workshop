@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yp7q1tyx",
+ "name": "棕色塵埃2-黎維塔 享樂主義者（尊爵不凡）",
+ "desc": "二段互動，可以換道具：手、觸手、透明觸手。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 25167122,
+ "sha": "ce276e1de08f98d26273cd59b3c3582d9b082a1831b02eafb5a012ed85e0eccd",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:45.062Z",
+ "ver": 1,
+ "oh": "f4186600f9112a908a5b5e2a2f5b74d8aecbfec8cfd0ab9532f37a09ae35e254",
+ "tags": [
+  "棕色塵埃2",
+  "尊爵不凡",
+  "多段互動",
+  "有語音"
+ ]
+}

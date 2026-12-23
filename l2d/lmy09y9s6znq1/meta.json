@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09y9s6znq1",
+ "name": "棕色塵埃2-黛安娜 未知的探究者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10622363,
+ "sha": "4d7fe4dfc415a3fc1d9ee1e6615bf712bc5ba609dc94b0ece32c1d3dace3f390",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:25.062Z",
+ "ver": 1,
+ "oh": "a091e7a93d61d2dbae50304a93d4af30feba995c7b0f6ad7e53e5a38eb2d746d",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

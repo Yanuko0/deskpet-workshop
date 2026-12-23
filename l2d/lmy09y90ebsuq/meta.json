@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09y90ebsuq",
+ "name": "棕色塵埃2-黛安娜 未知的探究者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1264715,
+ "sha": "085f2e064f0968417b75692930882c6b89b7624c5501ed838f99dcb1f13f55e5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:24.062Z",
+ "ver": 1,
+ "oh": "c27983e020f6219757cc994109a775183f6076f8e16af4780c5f532629def8a7",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

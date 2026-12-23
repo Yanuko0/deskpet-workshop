@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy09yj1iwbr3",
+ "name": "棕色塵埃2-布萊德 使者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1639883,
+ "sha": "ef111e682d22e2f0ff9328a78253b59c636471175ebe74b1cf7820b389a14d78",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:15:37.062Z",
+ "ver": 1,
+ "oh": "6bb72247067913cf7bcc3b167b05333941b6e7bbdadc814a502834195b9d02d8",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
