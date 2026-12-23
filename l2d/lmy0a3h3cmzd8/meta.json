@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3h3cmzd8",
+ "name": "棕色塵埃2-芮彼泰雅 貪婪之星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1833342,
+ "sha": "bc234fd06c881204bc6ea475be45ef99aab0409fae1ebe1427b7d3c7cb78c8f4",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:27.816Z",
+ "ver": 1,
+ "oh": "9b629b068e57e93c09eb133fb06f81f23db6d5912e227beca942951fb521db7e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

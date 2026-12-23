@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a41xcmxus",
+ "name": "棕色塵埃2-葛蘭西特 戰地醫護兵（緣之客）",
+ "desc": "二段互動，可以點（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 23356358,
+ "sha": "0ee540d430c5d4f137d02a6a1e03c28254838297a6a30e7587118eeb0b867c5d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:54.816Z",
+ "ver": 1,
+ "oh": "494580a446001afe6e29f19ca09f88d2d44a13fe857c8440f7e59e8425f1ed7a",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "有語音"
+ ]
+}

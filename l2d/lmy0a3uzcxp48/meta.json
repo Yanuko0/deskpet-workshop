@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3uzcxp48",
+ "name": "棕色塵埃2-班塔納 溫泉修行者（緣之客）",
+ "desc": "三段互動，可以點（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 18755889,
+ "sha": "135d0bcff36c5725e4755712df73b1e6dd917d858b84dcc6f4b7deb456dc5ad9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:45.816Z",
+ "ver": 1,
+ "oh": "376afc9ef106c97e96ae718b4125996def02fb032594650b6a93f9652933fee4",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "有語音"
+ ]
+}

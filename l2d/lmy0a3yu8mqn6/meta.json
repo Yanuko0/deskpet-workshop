@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3yu8mqn6",
+ "name": "棕色塵埃2-葛蘭西特 惡作劇幽靈",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2386352,
+ "sha": "3bc2ed44e360005670e3bc33f0d59cc809ed9362fd506a74121d3646845a229f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:50.816Z",
+ "ver": 1,
+ "oh": "9be259653cf89a7f7601eead427c59c8382fa8cebc43f0a188a30a24897e2202",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

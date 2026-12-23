@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a415kqoko",
+ "name": "棕色塵埃2-葛蘭西特 戰地醫護兵（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8276279,
+ "sha": "d78167ce66655c2f5417746584c258a1ed7950748a6534595c3ffc68560dab4b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:53.816Z",
+ "ver": 1,
+ "oh": "fb8feac3332e70aed4bd066a51bf3406913a2cdd9cebcd92c46c9ffa2e2372aa",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

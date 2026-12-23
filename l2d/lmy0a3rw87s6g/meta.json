@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3rw87s6g",
+ "name": "棕色塵埃2-班塔納 回歸偶像",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1915386,
+ "sha": "4638c75acab50ce26a68acbc99ce205f268fff188a1d44d86cff67075a4ffe1b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:41.816Z",
+ "ver": 1,
+ "oh": "cbbbd438d8fae0e7bfab6d4b9849e84c22119482c461b5fcf0a277a88aefb2bd",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

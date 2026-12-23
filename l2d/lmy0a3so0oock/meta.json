@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3so0oock",
+ "name": "棕色塵埃2-班塔納 回歸偶像（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7411525,
+ "sha": "6f7c3af76b86809c33c6aab0310d92812b411cdee55300c568d290f830958369",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:42.816Z",
+ "ver": 1,
+ "oh": "390f23272d74d46d232b929d28bbce8e38b111f767d6616e4211afb8a2b83b31",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

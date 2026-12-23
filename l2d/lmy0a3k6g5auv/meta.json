@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3k6g5auv",
+ "name": "棕色塵埃2-芮彼泰雅 水上精靈",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2099189,
+ "sha": "1f65862b1414ae0fafe6250a797bcf8d1bbfd026fc51ea922365c058bb746427",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:31.816Z",
+ "ver": 1,
+ "oh": "1e939682423abde7572427a67a0382cc42630f106bccede995378b8da5742f7e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

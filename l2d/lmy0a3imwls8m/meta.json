@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3imwls8m",
+ "name": "棕色塵埃2-芮彼泰雅 純白的祝福",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2442835,
+ "sha": "1816a150e79f205bf09d8220811ef312666efc025102e588fe207e7314d6f7a5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:29.816Z",
+ "ver": 1,
+ "oh": "e1c1c16512894a4fa09f764e9f3a9653a2510702dc3d6f75fd6fb39b71ef169b",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

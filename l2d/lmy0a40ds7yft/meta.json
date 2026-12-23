@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a40ds7yft",
+ "name": "棕色塵埃2-葛蘭西特 戰地醫護兵",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2009020,
+ "sha": "d917a7577d0ed0baa36a6ff92e109fa58122915de7a1983fb15fc54bbd79340b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:52.816Z",
+ "ver": 1,
+ "oh": "bb113672e5ad411e929eb343da10e157d7daf21d81513e507903b480bb935e4e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

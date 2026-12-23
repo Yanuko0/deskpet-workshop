@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3ky8mgq7",
+ "name": "棕色塵埃2-芮彼泰雅 水上精靈（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13053616,
+ "sha": "a7f3804e8df24ac664476c7819af80b57e1f0332caa592701139a92d7b52d93e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:32.816Z",
+ "ver": 1,
+ "oh": "5c7f898a0e1717e35787173ba27eeeb0559b5f2b71927c90bd1969668bed8a64",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

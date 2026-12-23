@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3lq0ecis",
+ "name": "棕色塵埃2-克蕾西亞 愛麗絲",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3455411,
+ "sha": "0c89f9d3777e1ab46c0e9e78df7f68ab69dff1bf06c1f78625467300b458c366",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:33.816Z",
+ "ver": 1,
+ "oh": "1e76d48e7103eee8bde46bbcc3e398096b0fe16cda7eeaf56d91c12f9dbae4bd",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

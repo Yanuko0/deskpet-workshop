@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3xaovon0",
+ "name": "棕色塵埃2-葛蘭西特 回歸偶像",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1985875,
+ "sha": "4fc00279c3b1996e6b07cb68b06a9a80ccd2d3cbebd55795f0888d501b711690",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:48.816Z",
+ "ver": 1,
+ "oh": "67694c5fd1985dbe779ec27a4138ec4a09df2e165909ca286efead58bd2c27f1",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

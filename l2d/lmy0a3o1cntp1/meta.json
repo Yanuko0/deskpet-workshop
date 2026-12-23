@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3o1cntp1",
+ "name": "棕色塵埃2-克蕾西亞 糾察隊（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10824890,
+ "sha": "bf561dd3ca3df4c7bfb57419eb047423f96b1ac8d2bab70b83e14c32b2355141",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:36.816Z",
+ "ver": 1,
+ "oh": "0aa28057c517bee55affb43335ae21c3d8533bbd46037488ca030f9385dcaecd",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

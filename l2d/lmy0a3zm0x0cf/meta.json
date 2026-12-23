@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3zm0x0cf",
+ "name": "棕色塵埃2-葛蘭西特 惡作劇幽靈（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12111356,
+ "sha": "705315ed8297fd8013ad886c21faae7cb9d4feb406d86a9c9006cf5b8a046f2f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:51.816Z",
+ "ver": 1,
+ "oh": "6b858003ae6c1b8c4363731ffbd0de261ebce69a3f18d998273b82e424f17039",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

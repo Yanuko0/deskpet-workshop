@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3wiw463h",
+ "name": "棕色塵埃2-葛蘭西特 虛無之星（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11864169,
+ "sha": "a1e5fcafb74556ce9b9fdb63e18a324c8ee92a93344a74efc0f990703ad50115",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:47.816Z",
+ "ver": 1,
+ "oh": "9ef2b45e0875cdd02e6578845f74d49fcacbc1f9a6bf72252f45f40f7a89327d",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

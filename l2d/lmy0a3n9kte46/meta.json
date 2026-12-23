@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3n9kte46",
+ "name": "棕色塵埃2-克蕾西亞 糾察隊",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1711860,
+ "sha": "4a1f455a26fb5e28c98b2f4a80b4602319c9e0bc830d4469602e4ef62b7b6b58",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:35.816Z",
+ "ver": 1,
+ "oh": "da0293f2947792987b9ebf60e4b43abff68e7dce82587c51bc8a0423bb9bdf84",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

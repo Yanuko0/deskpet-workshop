@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3mhsz0n9",
+ "name": "棕色塵埃2-克蕾西亞 愛麗絲（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11991068,
+ "sha": "3be04326602a011f34a6a6a9d68b25e603ff0ef44c02643509942c96408dc42a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:34.816Z",
+ "ver": 1,
+ "oh": "46b17a2d864a81bca08f632cc54384f6e49bb477e4be2ced5eb81f54c9bf6bd3",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

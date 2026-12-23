@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3qcoa5g4",
+ "name": "棕色塵埃2-班塔納 白雪公主",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2294826,
+ "sha": "107dd8f3c1f8793cfc062b49a38852ce0bac1e44af5f27932ce8d9daccbf1c09",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:39.816Z",
+ "ver": 1,
+ "oh": "2b622e0f13109aabed5fdddf64ba9f7d2b0b05c55d0ffcab9498c8202b70d0ba",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

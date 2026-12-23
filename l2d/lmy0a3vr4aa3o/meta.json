@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3vr4aa3o",
+ "name": "棕色塵埃2-葛蘭西特 虛無之星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5302578,
+ "sha": "d557f398d8fcc3afd20d6ee08511bed22aad766b9214384d26be0ada81b185af",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:46.816Z",
+ "ver": 1,
+ "oh": "7440492857bc10351a6c663cf92020b661a48e33d5a46acf55efeaf938198d43",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

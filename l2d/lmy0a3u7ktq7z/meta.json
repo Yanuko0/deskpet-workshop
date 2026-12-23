@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3u7ktq7z",
+ "name": "棕色塵埃2-班塔納 溫泉修行者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8655695,
+ "sha": "a6658aed4e31e2f98ad963aede6c9ef3d28983cf200752013191444614bb129f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:44.816Z",
+ "ver": 1,
+ "oh": "3f2d21e9d390bbc0f86895f4faf9c50e1917167d932d502dc2904222de7997d8",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

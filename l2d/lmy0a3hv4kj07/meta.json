@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3hv4kj07",
+ "name": "棕色塵埃2-芮彼泰雅 貪婪之星（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11480968,
+ "sha": "63697dcd6db0f86b39a42463cbdb26980d6ed591cc5d1215d52c2c4d3f48591d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:28.816Z",
+ "ver": 1,
+ "oh": "f028a65aa52cae0a8150a4f685667b6ffd59a3674ce2ce866cae643dbafec90a",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3r4gt245",
+ "name": "棕色塵埃2-班塔納 白雪公主（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8287522,
+ "sha": "9e12ed4f34d2250d1e7a493e30dd37f4e4f70d21ad341e6730182d369726166c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:40.816Z",
+ "ver": 1,
+ "oh": "7861791ed638f5768caff0ad6b078af5fe7779a9fa9be97983d354a0931fc527",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

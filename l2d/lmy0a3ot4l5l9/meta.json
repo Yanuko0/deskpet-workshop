@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3ot4l5l9",
+ "name": "棕色塵埃2-克蕾西亞 天守繼承者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2596146,
+ "sha": "1044629e494a777237c13ce9ae95ff9384b126551c9c18ced1c6ba4d101211b2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:37.816Z",
+ "ver": 1,
+ "oh": "d370cdf54a4160afb3083eed69dd6d27a038133deb6c37e9072e06c97299a020",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

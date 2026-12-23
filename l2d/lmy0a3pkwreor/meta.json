@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3pkwreor",
+ "name": "棕色塵埃2-克蕾西亞 天守繼承者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 14514903,
+ "sha": "db15d1e3bf6b854d45f974a917832fbef568baeea3bf8f6deffb6f7d754c5a4b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:38.816Z",
+ "ver": 1,
+ "oh": "8fa29ea0079df38e761eac49b524b9490213b25c3dcaf0bf3d20e0149181bc60",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

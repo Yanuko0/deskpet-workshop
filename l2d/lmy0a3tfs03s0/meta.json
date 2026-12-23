@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a3tfs03s0",
+ "name": "棕色塵埃2-班塔納 溫泉修行者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2043598,
+ "sha": "5c92fa9add4da46bf3123e25d7253b8693de546b73ed5469bdbcfaa2e23de097",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:43.816Z",
+ "ver": 1,
+ "oh": "4bc1aebaf444473b079b97687b3544101988ef59c8bdce7bafdfcce48c5b5b3a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
