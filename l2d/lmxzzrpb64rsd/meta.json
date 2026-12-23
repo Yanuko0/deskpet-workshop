@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrpb64rsd",
+ "name": "棕色塵埃2-奧利維爾 引退的傳奇（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13772087,
+ "sha": "4f538f316ed847d96c1b3aa37afb0bde6cb1fee092757c6a7fc6b8b0fa28d64b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:22.434Z",
+ "ver": 1,
+ "oh": "36f0a07aee5f138d855c9b66379528fc7b1f8886ee19fe9244d25f8ee33f38c8",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

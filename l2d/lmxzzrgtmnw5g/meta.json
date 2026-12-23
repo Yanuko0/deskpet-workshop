@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrgtmnw5g",
+ "name": "棕色塵埃2-墨菲亞 白日夢兔女郎（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9789379,
+ "sha": "997b282091a648db99626a547a580f2181ede6375c8bd0c6b9ce1e986ea7d7f1",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:11.434Z",
+ "ver": 1,
+ "oh": "ed3204bc2415cc88d44e3ed8d8ef5b7f9520ac359d29657b5f9b9287242b517e",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

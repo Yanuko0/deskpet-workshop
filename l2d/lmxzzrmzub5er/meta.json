@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrmzub5er",
+ "name": "棕色塵埃2-奧利維爾 使者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1836455,
+ "sha": "8b69a35a814effc15617017f5245a8cda9828b91255e3d11f4cbe2da32e14be0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:19.434Z",
+ "ver": 1,
+ "oh": "91510ee7a851017ade0c8d1ddbb28f9ad619a7f4fd0cf280ecc4a0e14890f6cb",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

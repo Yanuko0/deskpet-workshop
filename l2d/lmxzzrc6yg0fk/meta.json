@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrc6yg0fk",
+ "name": "棕色塵埃2-羅安 田徑社社員",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1657113,
+ "sha": "8a6596032bb10ab6617a0e7d7d01094e1d84b95b89b47abe6e85560aa3492fad",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:05.434Z",
+ "ver": 1,
+ "oh": "587685d423168beb2ca152cac5a7196ec986a69b31f35cce64b361c77dad9281",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

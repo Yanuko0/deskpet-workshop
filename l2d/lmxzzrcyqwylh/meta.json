@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrcyqwylh",
+ "name": "棕色塵埃2-羅安 名人兔女郎（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10905846,
+ "sha": "67f67e503c926a6dd311ef108b7625ff303892176c4f753c57b4dea4996d6922",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:06.434Z",
+ "ver": 1,
+ "oh": "c578fc7a78941d441439ec6db3cee31a10d05811c1795c09d065311f7466267a",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

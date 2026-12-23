@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrfa2vmou",
+ "name": "棕色塵埃2-墨菲亞 海邊度假（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10743017,
+ "sha": "a3fab720829d2780267429aa50f414205980b42b4205df881180d44a8ab5ee9a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:09.434Z",
+ "ver": 1,
+ "oh": "d1c14c0d150646f417e181810a0bec9d05abe3626c5432a5349489a8d1aaedc9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzr9vm90ca",
+ "name": "棕色塵埃2-羅安 最後希望（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8154253,
+ "sha": "84783fe95e06373f2ce1f368fca41c6c4781091245bdf7cd032a00fefdec7ffb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:02.434Z",
+ "ver": 1,
+ "oh": "34b37b8c00c1d6dbf84cc0e239f30492a003a971fd64cfa95d05d022e9093a00",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrseadx9t",
+ "name": "棕色塵埃2-奧利維爾 魔法冬日",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3782470,
+ "sha": "5d7a6baa3f6941497fdef725aca576c5a7ac0a9faea447cee1427f76244a59d8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:26.434Z",
+ "ver": 1,
+ "oh": "9fcb9e127091e63be591214db577df848922edce495f1661baadc60fc6ae9ba1",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

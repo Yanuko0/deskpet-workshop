@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrlga6dhn",
+ "name": "棕色塵埃2-奧利維爾 忠實之翼",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4158266,
+ "sha": "5136de13b80bb51802da8e73b0a7fd019810827dd6a78425c27fbd041cb074f6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:17.434Z",
+ "ver": 1,
+ "oh": "9cc477a136c41385ebbd449546ba34838067c2b0426179df880af24b36bfdf6b",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

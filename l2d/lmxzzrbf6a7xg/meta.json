@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrbf6a7xg",
+ "name": "棕色塵埃2-羅安 田徑社社員（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9348831,
+ "sha": "ce78dfd8978701e2577a3f9297d063b7e64c43655938ff2ca4f93aba7b2b5613",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:04.434Z",
+ "ver": 1,
+ "oh": "5179c89c99762d64a982e2b89133d0e3f2bf146017fc3e070defcb4f47cc9543",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

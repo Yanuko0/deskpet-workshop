@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzreiau6uf",
+ "name": "棕色塵埃2-羅安 名人兔女郎",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2209087,
+ "sha": "6cfc4af9b2ce29ebeba1e883c9038be65d1a8ba0b976c14df8802d3dfc497274",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:08.434Z",
+ "ver": 1,
+ "oh": "dd359b9a023028227288f2f145990fe07ba45a15dacf807d086fcebf6de55ea3",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

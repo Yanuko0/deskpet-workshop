@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrj4ykjn7",
+ "name": "棕色塵埃2-墨菲亞 使者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15027673,
+ "sha": "f42962c2abad53ece4e39db7989b5b7838bfc1d703d26bc36d5b4609ff63b65d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:14.434Z",
+ "ver": 1,
+ "oh": "92be3fa4555366270c7ac8b5f84165922d23cd575a087be303df1570c629d8b4",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

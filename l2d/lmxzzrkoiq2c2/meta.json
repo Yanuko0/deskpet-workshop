@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrkoiq2c2",
+ "name": "棕色塵埃2-奧利維爾 忠實之翼（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 18312971,
+ "sha": "c6d1281157150cd80ad62d705c72a9502c2acc34291632b91c9d42150bb1eb44",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:16.434Z",
+ "ver": 1,
+ "oh": "81d13fe316ac8d8c3db9dc0477ff848f35f2bd223e8e4dc25c53e9ac13f040b5",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrquq3363",
+ "name": "棕色塵埃2-奧利維爾 引退的傳奇",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2551379,
+ "sha": "ab892e01dd761e8285c98ff8abd7c95547442fa1d97ce1e5f88be9bcdec5d0be",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:24.434Z",
+ "ver": 1,
+ "oh": "f153953248fcced32d3a7a316cdfe2f7a262edc6eefc3b01ee7293880e224aca",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrm82dt83",
+ "name": "棕色塵埃2-奧利維爾 使者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11597396,
+ "sha": "df13bd61e7025e23a997c38cf993f777a78d6fb9fa01222d03c0ede664138d74",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:18.434Z",
+ "ver": 1,
+ "oh": "47b9363eb507a07b1a03b5f08df9cb5fed8b654e7f07a9cfaf95597350e220d2",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

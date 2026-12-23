@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrjwq2l3r",
+ "name": "棕色塵埃2-墨菲亞 使者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2705566,
+ "sha": "8ec8533311722d0da6bdd4d75e7371452ab5814e7f644da5fd5f44319fb609ca",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:15.434Z",
+ "ver": 1,
+ "oh": "2cb8d631aa5ef5ef5ce752b3c8892daca226c4636711334e43139e8456d381ef",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

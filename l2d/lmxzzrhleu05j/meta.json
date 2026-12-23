@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrhleu05j",
+ "name": "棕色塵埃2-墨菲亞 白日夢兔女郎（緣之客）",
+ "desc": "三段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15267129,
+ "sha": "80c55f74170ece532d4c2f4327d28d206485ac7cf012ff181e853f0d58ddb498",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:12.434Z",
+ "ver": 1,
+ "oh": "66c7df1d5e7e5d01949da784cf64d04f540b0770c7886e71afe4fdbc78bd6707",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrg1u97b4",
+ "name": "棕色塵埃2-墨菲亞 海邊度假",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1668572,
+ "sha": "fba28377e34a566cddcec3d848da1472501185b466be8675eaa71dee01e71445",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:10.434Z",
+ "ver": 1,
+ "oh": "1f565d693a96b5676fe784a53b23992fc5bf7e1670937f57f8b3ccf90c336b25",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

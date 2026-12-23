@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzrdqik40r",
+ "name": "棕色塵埃2-羅安 名人兔女郎（緣之客）",
+ "desc": "二段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 20791372,
+ "sha": "556f7f3f2d6992ae74f7f4e8f36b4dfb2af13b5d6c1c7744341f24dfb397ad5f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:07.434Z",
+ "ver": 1,
+ "oh": "a2aafc6a1848d9c8946e48248f144d638947407788e8591fb3eefa987cb9131d",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

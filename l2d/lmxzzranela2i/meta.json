@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmxzzranela2i",
+ "name": "棕色塵埃2-羅安 最後希望",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1839485,
+ "sha": "a8f63efe480440aa1efe93078edd2a157fd1ca43e9a7dcaa8c0b03dc753cb9c1",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T10:30:03.434Z",
+ "ver": 1,
+ "oh": "dfd1bb3a9f795160b6d673e614131c88811fce9e93acf477fd96e6ce55194ca6",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
