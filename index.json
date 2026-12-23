@@ -5,6 +5,40 @@
   {
    "v": 1,
    "kind": "game",
+   "id": "gmxy5m0hthxhv",
+   "name": "斬擊豆腐",
+   "desc": "",
+   "url": "https://zangeki-tofu.kumao.app/",
+   "thumb": "thumb.jpg",
+   "by": "くまお",
+   "at": "2026-12-22T03:38:22.363Z",
+   "ver": 1,
+   "up": "",
+   "oh": "7326d4902c1787f3f2fdd5dedc9c70a91e34fa594aa44321d4c1096ff006e519",
+   "tags": [
+    "模擬"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "game",
+   "id": "gmxy3p5pvlhra",
+   "name": "シャンプーの気配",
+   "desc": "",
+   "url": "https://shampoo-no-kehai.pages.dev/",
+   "thumb": "thumb.jpg",
+   "by": "ChiUTaShi",
+   "at": "2026-12-22T02:44:49.843Z",
+   "ver": 1,
+   "up": "",
+   "oh": "7721e140cab1c31bc77833760eb91d50f37d9671aedd2540ff3c05eb91340b8b",
+   "tags": [
+    "恐怖"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "game",
    "id": "gmxwqscab9etu",
    "name": "僅限人類顧客",
    "desc": "這款作品是 2026 年 12 月在瀏覽器平台發布的免費規則怪談恐怖遊戲，玩家扮演便利商店大夜班店員，依遞增的規則分辨人",
@@ -14,7 +48,10 @@
    "at": "2026-12-21T03:55:37.139Z",
    "ver": 1,
    "up": "",
-   "oh": "2bdf549e91acb30836c0a51864b0430b8b3b452604ae7d92ae6b452ef2682134"
+   "oh": "2bdf549e91acb30836c0a51864b0430b8b3b452604ae7d92ae6b452ef2682134",
+   "tags": [
+    "恐怖"
+   ]
   },
   {
    "v": 1,
@@ -28,7 +65,10 @@
    "at": "2026-12-17T04:24:24.090Z",
    "ver": 1,
    "up": "",
-   "oh": "d6386855fc80d2032af3428ee164c9fc488e98a338de6b71350269ea315c50ab"
+   "oh": "d6386855fc80d2032af3428ee164c9fc488e98a338de6b71350269ea315c50ab",
+   "tags": [
+    "恐怖"
+   ]
   },
   {
    "v": 1,
@@ -42,7 +82,10 @@
    "at": "2026-12-17T04:18:29.042Z",
    "ver": 1,
    "up": "",
-   "oh": "7b15700b0071369dd8e62bba71c9236dfbe4085edd90a3da5e990cebc1f1ed1b"
+   "oh": "7b15700b0071369dd8e62bba71c9236dfbe4085edd90a3da5e990cebc1f1ed1b",
+   "tags": [
+    "恐怖"
+   ]
   },
   {
    "v": 1,
@@ -56,7 +99,10 @@
    "at": "2026-12-17T03:53:33.088Z",
    "ver": 1,
    "up": "",
-   "oh": "aa701727212467bc5c6ddd06cf32cfa5f7c185f8e56c950d70b7a8f583f0bd4f"
+   "oh": "aa701727212467bc5c6ddd06cf32cfa5f7c185f8e56c950d70b7a8f583f0bd4f",
+   "tags": [
+    "模擬"
+   ]
   },
   {
    "v": 1,
@@ -70,7 +116,10 @@
    "at": "2026-12-17T03:47:43.258Z",
    "ver": 1,
    "up": "",
-   "oh": "b79f8356f9f4f364032bfcd3523ea9f38b1df8d35d02b1cb87feef75946ec5c0"
+   "oh": "b79f8356f9f4f364032bfcd3523ea9f38b1df8d35d02b1cb87feef75946ec5c0",
+   "tags": [
+    "恐怖"
+   ]
   },
   {
    "v": 1,
