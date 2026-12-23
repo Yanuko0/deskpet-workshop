@@ -7,17 +7,18 @@
  "thumb": "thumb.png",
  "spine": true,
  "v2": false,
- "bytes": 8276279,
- "sha": "d78167ce66655c2f5417746584c258a1ed7950748a6534595c3ffc68560dab4b",
+ "bytes": 7913303,
+ "sha": "0d07dfaa05703e3ee67dfa8a5c6dd11c376c46955168ef1d566dfef8751b143c",
  "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
  "by": "myssal/Brown-Dust-2-Asset",
  "at": "2026-12-23T15:19:53.816Z",
- "ver": 1,
+ "ver": 2,
  "oh": "fb8feac3332e70aed4bd066a51bf3406913a2cdd9cebcd92c46c9ffa2e2372aa",
  "tags": [
   "棕色塵埃2",
   "技能動畫",
   "整張場景",
   "有語音"
- ]
+ ],
+ "up": "2026-12-23T17:15:45.000Z"
 }

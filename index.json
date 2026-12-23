@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T17:07:16.000Z",
+ "updated": "2026-12-23T17:20:18.000Z",
  "games": [
   {
    "v": 1,
@@ -138,6 +138,368 @@
  ],
  "skins": [],
  "l2d": [
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0dw2gxlpoq",
+   "name": "棕色塵埃2-悠絲緹亞 劍道社（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 13729241,
+   "sha": "e5b47f6084deaa33d5bcb4cfd6463a10e56934d25c98d7ccdbb8faefc8304057",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T17:20:16.971Z",
+   "ver": 1,
+   "up": "",
+   "oh": "349a6287d3bf4a4e2b7c3f768fbdaa049ca910faaaf6a21e8b637feb61bd70e0",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy09wxp7xfm9",
+   "name": "棕色塵埃2-拉德爾 草藥獵人（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 8330150,
+   "sha": "8506830c32486c40e9550e70a31983230524b5f2c2a83b313ebea5a7b760754b",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:14:22.747Z",
+   "ver": 2,
+   "up": "2026-12-23T17:20:16.000Z",
+   "oh": "44ce13b7c6730ce4983ed5cce4b5fd35098ef297c65049350f3152b6758553f7",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy09xn5vb74o",
+   "name": "棕色塵埃2-莉亞特里斯 羅戴夫之星（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 6737406,
+   "sha": "e963fe64d6ab5f557eed8aec756757caa9c7f0f6b449003c5b25c903a21db99f",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:14:55.747Z",
+   "ver": 2,
+   "up": "2026-12-23T17:20:14.000Z",
+   "oh": "b9a54c2726983a94fcea058bf3c3170aa39d3e7fdcfc005c298539f8991649ac",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy09ztvzlzlr",
+   "name": "棕色塵埃2-洛琪希 受尊敬的師傅（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 11461979,
+   "sha": "57d8dcda440fef534115e047f15ee690f1e660dd4823c5671d766e223cb5d36b",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:16:37.775Z",
+   "ver": 2,
+   "up": "2026-12-23T17:20:13.000Z",
+   "oh": "3d569a7c316a3ca54ffcb23a13546cbc69746585b2cbb215f28ae492b8fe5096",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a1k6duj4c",
+   "name": "棕色塵埃2-海倫娜 頂尖偶像（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 7786111,
+   "sha": "9687de7e5ed5384287d2db4f85c344391e79548eca1af070ccb84fa3e3feccb1",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:17:58.501Z",
+   "ver": 2,
+   "up": "2026-12-23T17:20:11.000Z",
+   "oh": "82d8077b5fb4ecbc2cbd9b18ac451ae2ec8e5d9d6fff20054505e26d408a118d",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a2dt6vt2x",
+   "name": "棕色塵埃2-傑尼斯 羅賓漢（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 10843572,
+   "sha": "68376dd11a0b3058fe9dce9d624f9c78df4f9db3d77ac74c5378708ce1265060",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:18:36.906Z",
+   "ver": 2,
+   "up": "2026-12-23T17:20:10.000Z",
+   "oh": "a0e872502778c80afcd61ff1dd7c73d8d9a1ba95d12848e3d5f33a9a26ea054b",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy09x4n7qr5q",
+   "name": "棕色塵埃2-格雷 迷霧神射手（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 12591654,
+   "sha": "78e9a6632a32d84c5154f72541e0a1dc252901221119ff37ddfaef9c4cdeca97",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:14:31.747Z",
+   "ver": 2,
+   "up": "2026-12-23T17:20:08.000Z",
+   "oh": "ef82077af97666142c7de44d344829d1dc24275b8d4617f140555640d0125dc7",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a2vk28b5d",
+   "name": "棕色塵埃2-安潔莉卡 霓虹救星（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 11993461,
+   "sha": "c0e0d9b01ecfed7141adc738cbe8157a1b1cc9b17e67fafacca0e8c4735a6ada",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:18:59.906Z",
+   "ver": 2,
+   "up": "2026-12-23T17:17:00.000Z",
+   "oh": "4eb41599f514ac3383ecc85d9b648dff58e535fb2eeb0ad06313e28ce11e1e43",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0dxpeka1cr",
+   "name": "棕色塵埃2-帕萊特 奇蹟贈禮（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 13840980,
+   "sha": "74bf348f6b0d6f65f8a10f54a6de6652b6db19ca4a4194628fa3d59a560f2d97",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T17:15:46.783Z",
+   "ver": 1,
+   "up": "",
+   "oh": "bed28e247271c1049e857178e98ed14eb53d0002a5ffe3aa305b2b4c6918debc",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音",
+    "可切換R18"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a415kqoko",
+   "name": "棕色塵埃2-葛蘭西特 戰地醫護兵（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 7913303,
+   "sha": "0d07dfaa05703e3ee67dfa8a5c6dd11c376c46955168ef1d566dfef8751b143c",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:19:53.816Z",
+   "ver": 2,
+   "up": "2026-12-23T17:15:45.000Z",
+   "oh": "fb8feac3332e70aed4bd066a51bf3406913a2cdd9cebcd92c46c9ffa2e2372aa",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a1gbhz4o1",
+   "name": "棕色塵埃2-拉菲娜 代號A（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 9104822,
+   "sha": "bf0f3ce4223979b10a5a5e52fcca8f5f930831a12b825d76a96a23658c00e3f0",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:17:53.501Z",
+   "ver": 2,
+   "up": "2026-12-23T17:15:40.000Z",
+   "oh": "d8291609129eedd3d44f48dbaba0ed0a816dc5d05f858803ecf5029435fdb2e4",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy0a0xst26nz",
+   "name": "棕色塵埃2-出雲天花 天御鳥命（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 12901490,
+   "sha": "2c1114005a87a965edd182fcbcfe785fd7eaadbd604d7b703170d4668ab2a71d",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:17:29.501Z",
+   "ver": 2,
+   "up": "2026-12-23T17:15:38.000Z",
+   "oh": "05ed3d8b495650778ae14e1fc492cfd710fb1012f444f3b01c1988390ea4ed7b",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmy09xk2rh1yn",
+   "name": "棕色塵埃2-露比雅 女僕代號C（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 10689732,
+   "sha": "fe9a098cf9a10d919d3cbe2cdef1b3ab81c944ca0c486c8be81f8695d8531875",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T15:14:51.747Z",
+   "ver": 2,
+   "up": "2026-12-23T17:15:36.000Z",
+   "oh": "be29497f3f56d0a0a4d280b910416f9713aaa11ecc9062ad5904a18148038e1e",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzrnrmpkvm",
+   "name": "棕色塵埃2-奧利維爾 墮落之翼（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 12530160,
+   "sha": "918fb1d87971f3f6fe52b3f2e96a40e3033b31c59dfdef47b2349d7814287d5e",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:30:20.434Z",
+   "ver": 2,
+   "up": "2026-12-23T17:15:30.000Z",
+   "oh": "565a92ba7f2a717d8780e432384369a5654761ee32cb005c57de8cb5382fe7bf",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音"
+   ]
+  },
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzr7ka0r2s",
+   "name": "棕色塵埃2-泰瑞絲 奶牛比基尼（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 14644606,
+   "sha": "c41ae2514f3d6f1598c6db04a13fa8b7a6923892134ca94e11778c7dd18b962f",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:29:59.434Z",
+   "ver": 2,
+   "up": "2026-12-23T17:15:27.000Z",
+   "oh": "a1482b37e7a8eb47e28dfb4eeaeccab721410076c62d1347ffcd2692c5a24507",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "尊爵不凡",
+    "整張場景",
+    "有語音"
+   ]
+  },
   {
    "v": 1,
    "kind": "l2d",
@@ -513,31 +875,6 @@
     "棕色塵埃2",
     "立繪",
     "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmy0dxpeka1cr",
-   "name": "棕色塵埃2-帕萊特 奇蹟贈禮（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 13844211,
-   "sha": "45ca3197124e089b13e5617a2967eb1628cbbdd2cd36960db272365448a63c22",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T17:06:57.116Z",
-   "ver": 1,
-   "up": "",
-   "oh": "bed28e247271c1049e857178e98ed14eb53d0002a5ffe3aa305b2b4c6918debc",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音",
-    "可切換R18"
    ]
   },
   {
@@ -1410,30 +1747,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmy0dw2gxlpoq",
-   "name": "棕色塵埃2-悠絲緹亞 劍道社（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 13715828,
-   "sha": "1b09260b7243ec6be63c251e4082e4564f7f7bfeff584f3fe165281533fa95e2",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T17:05:40.737Z",
-   "ver": 1,
-   "up": "",
-   "oh": "349a6287d3bf4a4e2b7c3f768fbdaa049ca910faaaf6a21e8b637feb61bd70e0",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
     "有語音"
    ]
   },
@@ -3973,30 +4286,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmy0a415kqoko",
-   "name": "棕色塵埃2-葛蘭西特 戰地醫護兵（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 8276279,
-   "sha": "d78167ce66655c2f5417746584c258a1ed7950748a6534595c3ffc68560dab4b",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:19:53.816Z",
-   "ver": 1,
-   "up": "",
-   "oh": "fb8feac3332e70aed4bd066a51bf3406913a2cdd9cebcd92c46c9ffa2e2372aa",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmy0a40ds7yft",
    "name": "棕色塵埃2-葛蘭西特 戰地醫護兵",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -4608,30 +4897,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmy0a2vk28b5d",
-   "name": "棕色塵埃2-安潔莉卡 霓虹救星（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 14497313,
-   "sha": "35f3e6020fa18ba71172a76d74d47be1ab44a3657f5b884f4361484febcd446e",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:18:59.906Z",
-   "ver": 1,
-   "up": "",
-   "oh": "4eb41599f514ac3383ecc85d9b648dff58e535fb2eeb0ad06313e28ce11e1e43",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmy0a2usa0gjj",
    "name": "棕色塵埃2-安潔莉卡 霓虹救星",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -5100,30 +5365,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmy0a2dt6vt2x",
-   "name": "棕色塵埃2-傑尼斯 羅賓漢（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 10568883,
-   "sha": "4a9de9cb652e6fec65214a8a888a2ca74a829759573d9752ab9651c58a71a540",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:18:36.906Z",
-   "ver": 1,
-   "up": "",
-   "oh": "a0e872502778c80afcd61ff1dd7c73d8d9a1ba95d12848e3d5f33a9a26ea054b",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmy0a2d1ebsiv",
    "name": "棕色塵埃2-傑尼斯 羅賓漢",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -5454,30 +5695,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmy0a1k6duj4c",
-   "name": "棕色塵埃2-海倫娜 頂尖偶像（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 7558283,
-   "sha": "254940ad6bae80b4de56d018eeebb54ebe309592ba5cc7c1e58846c87225a3d5",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:17:58.501Z",
-   "ver": 1,
-   "up": "",
-   "oh": "82d8077b5fb4ecbc2cbd9b18ac451ae2ec8e5d9d6fff20054505e26d408a118d",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmy0a1jelxats",
    "name": "棕色塵埃2-海倫娜 頂尖偶像",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -5567,30 +5784,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmy0a1gbhz4o1",
-   "name": "棕色塵埃2-拉菲娜 代號A（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 11835437,
-   "sha": "fe7715fcdeda1d8d6bfa1d3f0538162c8f0d978fc366bb2b513a1d924cfafa4b",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:17:53.501Z",
-   "ver": 1,
-   "up": "",
-   "oh": "d8291609129eedd3d44f48dbaba0ed0a816dc5d05f858803ecf5029435fdb2e4",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
     "有語音"
    ]
   },
@@ -6136,30 +6329,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmy0a0xst26nz",
-   "name": "棕色塵埃2-出雲天花 天御鳥命（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 12904254,
-   "sha": "9cf276b2e2e8a78aa6a84586aec25d9aa58ea1a00ce86a3a9c13fc75b957a11a",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:17:29.501Z",
-   "ver": 1,
-   "up": "",
-   "oh": "05ed3d8b495650778ae14e1fc492cfd710fb1012f444f3b01c1988390ea4ed7b",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmy0a0x11crvu",
    "name": "棕色塵埃2-出雲天花 天御鳥命",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -6694,30 +6863,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmy09ztvzlzlr",
-   "name": "棕色塵埃2-洛琪希 受尊敬的師傅（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 11195487,
-   "sha": "269e3bc0f9984fe5b5bf26c0ce9307820a02f252122a7a1908bcdac0ec0249c6",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:16:37.775Z",
-   "ver": 1,
-   "up": "",
-   "oh": "3d569a7c316a3ca54ffcb23a13546cbc69746585b2cbb215f28ae492b8fe5096",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
     "有語音"
    ]
   },
@@ -7829,30 +7974,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmy09xn5vb74o",
-   "name": "棕色塵埃2-莉亞特里斯 羅戴夫之星（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 6501045,
-   "sha": "055acada3586a0d4dfef462b2d904ba1579083b85aedc770430955a3248615a8",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:14:55.747Z",
-   "ver": 1,
-   "up": "",
-   "oh": "b9a54c2726983a94fcea058bf3c3170aa39d3e7fdcfc005c298539f8991649ac",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmy09xme35cev",
    "name": "棕色塵埃2-莉亞特里斯 羅戴夫之星",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -7917,30 +8038,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmy09xk2rh1yn",
-   "name": "棕色塵埃2-露比雅 女僕代號C（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 10692501,
-   "sha": "e623c8630e32d924bb24decc0f5f100b2f85fc7ca7370d332575189f3d11dccb",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:14:51.747Z",
-   "ver": 1,
-   "up": "",
-   "oh": "be29497f3f56d0a0a4d280b910416f9713aaa11ecc9062ad5904a18148038e1e",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
     "有語音"
    ]
   },
@@ -8391,30 +8488,6 @@
   {
    "v": 1,
    "kind": "l2d",
-   "id": "lmy09x4n7qr5q",
-   "name": "棕色塵埃2-格雷 迷霧神射手（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 12305097,
-   "sha": "b87a6ff66a02f060dcb089acdc373f4abf5571e60b89acd9a7cf04c4c329ca2f",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:14:31.747Z",
-   "ver": 1,
-   "up": "",
-   "oh": "ef82077af97666142c7de44d344829d1dc24275b8d4617f140555640d0125dc7",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
    "id": "lmy09x3vf8utq",
    "name": "棕色塵埃2-格雷 迷霧神射手",
    "desc": "立繪，點一下會說話（韓文、日文）",
@@ -8596,30 +8669,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmy09wxp7xfm9",
-   "name": "棕色塵埃2-拉德爾 草藥獵人（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 8218954,
-   "sha": "a38d3db5e13f40dc9cd058b93577b15e66cf455884bcb108a8c259f5792b8f2f",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T15:14:22.747Z",
-   "ver": 1,
-   "up": "",
-   "oh": "44ce13b7c6730ce4983ed5cce4b5fd35098ef297c65049350f3152b6758553f7",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
     "有語音"
    ]
   },
@@ -8911,30 +8960,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzrnrmpkvm",
-   "name": "棕色塵埃2-奧利維爾 墮落之翼（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 15260773,
-   "sha": "04cd8068e51946098b9b911db4c14b340ab5e92c8f239322693a2345a2728b14",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:30:20.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "565a92ba7f2a717d8780e432384369a5654761ee32cb005c57de8cb5382fe7bf",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
     "有語音"
    ]
   },
@@ -9335,31 +9360,6 @@
     "棕色塵埃2",
     "立繪",
     "尊爵不凡",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzr7ka0r2s",
-   "name": "棕色塵埃2-泰瑞絲 奶牛比基尼（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 17375218,
-   "sha": "cf395c3c10b6f8321729884862413416c0bddedee1b65c6a8d4948394ca2bd14",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:29:59.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "a1482b37e7a8eb47e28dfb4eeaeccab721410076c62d1347ffcd2692c5a24507",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "尊爵不凡",
-    "整張場景",
     "有語音"
    ]
   },
