@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T16:04:25.000Z",
+ "updated": "2026-12-23T17:03:41.000Z",
  "games": [
   {
    "v": 1,
@@ -138,6 +138,31 @@
  ],
  "skins": [],
  "l2d": [
+  {
+   "v": 1,
+   "kind": "l2d",
+   "id": "lmxzzrrmijj5g",
+   "name": "棕色塵埃2-奧利維爾 魔法冬日（技能動畫）",
+   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+   "thumb": "thumb.png",
+   "spine": true,
+   "v2": false,
+   "bytes": 14759885,
+   "sha": "d236e1750da856c3f28a4605981114caff35a03f54124eb19c204d723e53f28c",
+   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+   "by": "myssal/Brown-Dust-2-Asset",
+   "at": "2026-12-23T10:30:25.434Z",
+   "ver": 2,
+   "up": "2026-12-23T17:03:41.000Z",
+   "oh": "4951eae561c843ed3805b2d2e3ad9d6357cf9e7b485651ab7a32f9b64d977a2e",
+   "tags": [
+    "棕色塵埃2",
+    "技能動畫",
+    "整張場景",
+    "有語音",
+    "可切換R18"
+   ]
+  },
   {
    "v": 1,
    "kind": "l2d",
@@ -7343,30 +7368,6 @@
    "tags": [
     "棕色塵埃2",
     "立繪",
-    "有語音"
-   ]
-  },
-  {
-   "v": 1,
-   "kind": "l2d",
-   "id": "lmxzzrrmijj5g",
-   "name": "棕色塵埃2-奧利維爾 魔法冬日（技能動畫）",
-   "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
-   "thumb": "thumb.png",
-   "spine": true,
-   "v2": false,
-   "bytes": 14759699,
-   "sha": "deb833010f62e729db036b9ec63ee474ff54ac76aa967cc38ba8bbf7e8db3e91",
-   "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
-   "by": "myssal/Brown-Dust-2-Asset",
-   "at": "2026-12-23T10:30:25.434Z",
-   "ver": 1,
-   "up": "",
-   "oh": "4951eae561c843ed3805b2d2e3ad9d6357cf9e7b485651ab7a32f9b64d977a2e",
-   "tags": [
-    "棕色塵埃2",
-    "技能動畫",
-    "整張場景",
     "有語音"
    ]
   },
