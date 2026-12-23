@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxvks4qlo",
+ "name": "棕色塵埃2-達非 明月（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8782434,
+ "sha": "88830ebea9546c41b2fa05a7e8040692476d12169b3dd70ae2995a03ba5a22dc",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:05.116Z",
+ "ver": 1,
+ "oh": "df723a5bf5cc3a64d68fd1bcb59976167359feb5abf7aa093e9aef3d733cffc9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

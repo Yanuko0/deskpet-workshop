@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxljo2rge",
+ "name": "棕色塵埃2-帕萊特 恐懼之夢",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4344257,
+ "sha": "9109dfad0abcc593d86ed596628d506ab1cc73ce5243b40c648a60c1d20b8ec2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:52.116Z",
+ "ver": 1,
+ "oh": "cc992766dc69cbf4ef06b99bd7b96621d6ee6002ecfd904d052ce11c0ab3f0bb",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

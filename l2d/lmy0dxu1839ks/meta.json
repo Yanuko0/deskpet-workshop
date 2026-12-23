@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxu1839ks",
+ "name": "棕色塵埃2-愛麗潔 天真的小姐（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11055978,
+ "sha": "5e45b1b4394002997bfeed5b44404cd30864f93cb4bafab1a49f224a14b86f36",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:03.116Z",
+ "ver": 1,
+ "oh": "fa83e8d83f072aa7c9624750c580e169688745d1d19c90c009b31e8a6fed4c1f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

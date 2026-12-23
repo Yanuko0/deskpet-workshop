@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxwck2zdp",
+ "name": "棕色塵埃2-達非 暑假",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1712190,
+ "sha": "d0c05503c02535b47fda61f4da96c63cc97b5e88f9b171c2b83984c98fd6a7c9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:06.116Z",
+ "ver": 1,
+ "oh": "9cb9d1d75eb59daa19336f1200093187122b48533bf0b5739c8e801e626cf542",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

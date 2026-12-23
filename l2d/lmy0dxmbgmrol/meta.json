@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxmbgmrol",
+ "name": "棕色塵埃2-帕萊特 恐懼之夢（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13231585,
+ "sha": "ec17b60cde0dfdff66514da545077def68e561c858a16b7e943d51f16b801c5e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:53.116Z",
+ "ver": 1,
+ "oh": "4b28bcec25d7050aa892ff8b7b715e13003f896f0599a68cba9e6f249078b9c4",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

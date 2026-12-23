@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxzfodh9p",
+ "name": "棕色塵埃2-達非 蝶夢",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4056888,
+ "sha": "3c4f3300312a04c3734ffc1fc853fa23c5665741d1a56dd81a4a0d69eef04d39",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:10.116Z",
+ "ver": 1,
+ "oh": "159c65e0a25f683e92a378b640cfe5541592b19681d515347c59a5b7b0835aaf",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

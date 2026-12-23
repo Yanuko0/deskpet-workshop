@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxrpwcbqs",
+ "name": "棕色塵埃2-愛麗潔 代號O",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2856953,
+ "sha": "a82951a9f9f9e5acd7e5e4e428e9ed8e7388be4b952365665ae7e3740a54a7bf",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:00.116Z",
+ "ver": 1,
+ "oh": "b94a50a3487454277b36acc18c3755d44108165c11308f3d209335e5b10633b8",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

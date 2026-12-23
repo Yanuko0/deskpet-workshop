@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxx4cbs0q",
+ "name": "棕色塵埃2-達非 暑假（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10850837,
+ "sha": "fb04b32166c390f79b6b13bbe51381f1bd467f11250f6e647dfa3e24901f3e91",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:07.116Z",
+ "ver": 1,
+ "oh": "878cb5ffc96d1e6095b589da0819f56fb05289cf391bd26fdf90f5d69f3d4bf9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

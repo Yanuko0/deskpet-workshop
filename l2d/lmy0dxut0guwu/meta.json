@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxut0guwu",
+ "name": "棕色塵埃2-達非 明月",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3304953,
+ "sha": "eb948625554d6c450e0c72f76aed1e1399998c8f64d3bc3290f13de63603e57b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:04.116Z",
+ "ver": 1,
+ "oh": "0b95bf8c50cd622bbed0963faffeff77c49c05371dca1d3babd689372d884033",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dy07gyec5",
+ "name": "棕色塵埃2-達非 蝶夢（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10523934,
+ "sha": "e7004c772d32842cdc63f365989846cd6327086ba18de1862d1803c12efbac4f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:11.116Z",
+ "ver": 1,
+ "oh": "239347f940a1bfe27e3d307965d70e1f2e4334960227b022baf2a0be58f9fd9f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

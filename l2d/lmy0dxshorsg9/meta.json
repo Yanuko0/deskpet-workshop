@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxshorsg9",
+ "name": "棕色塵埃2-愛麗潔 代號O（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5048557,
+ "sha": "6cd769271ac75bbfde0ae595ce4d88a5cc3b937eecc21b4efabd43a71eca5d49",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:01.116Z",
+ "ver": 1,
+ "oh": "815c94317a9bba10c85948bd7aaaac06bf3f7d7ec7a230c8bdf95a8b20a7ad01",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxxw4ya40",
+ "name": "棕色塵埃2-達非 詭計戀人",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2367320,
+ "sha": "e8b58dd5f3040e9697201db99c6a008d2739ba6dcd15a40314620b4bcb716570",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:08.116Z",
+ "ver": 1,
+ "oh": "d566310cc82e215708e615498b6385d34ba68dc835a24cb2cef5b9f619db93b7",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

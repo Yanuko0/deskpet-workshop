@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dy1r0xnhg",
+ "name": "棕色塵埃2-斐傑 王牌獵人（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12325345,
+ "sha": "1b1ca74568d98f2938976edd0c920596f3679bcf0ba619ba766c992a0a5652b7",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:13.116Z",
+ "ver": 1,
+ "oh": "021c1111f9bb217a15af5cf5c8541d5ae458ff2fe2b5b8217202cbae08ed7312",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音",
+  "可切換R18"
+ ]
+}

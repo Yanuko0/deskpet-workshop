@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dy0z8lq7r",
+ "name": "棕色塵埃2-斐傑 王牌獵人",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2050493,
+ "sha": "ff31fcf08a29d9ab2e70b8cd3f6e5f14ff4a39ea50832e4635ba5eb4a7ec8b4f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:12.116Z",
+ "ver": 1,
+ "oh": "84d1fb35502b46cc9827265b91a98d20faf9e1ca4ba88f31cf90eaddeb629d9d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

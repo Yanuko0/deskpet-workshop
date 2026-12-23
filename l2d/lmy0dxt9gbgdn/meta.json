@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxt9gbgdn",
+ "name": "棕色塵埃2-愛麗潔 天真的小姐",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1902061,
+ "sha": "2d53b85699e3b0b50a443a9d832cf3ad22c127a13c244cba26c3f389931d37d2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:07:02.116Z",
+ "ver": 1,
+ "oh": "413c5e47de391db311a5d8ca31891839bbbdc0b3f5040d1c3494e88638b46685",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

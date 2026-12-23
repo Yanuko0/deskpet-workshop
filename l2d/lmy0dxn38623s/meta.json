@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxn38623s",
+ "name": "棕色塵埃2-帕萊特 奇蹟紫羅蘭",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4509784,
+ "sha": "0dfb35835d86287c688f712ecbc4e241de70e90c1d17aaf49f1ff498821bd272",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:54.116Z",
+ "ver": 1,
+ "oh": "a962109e810c140552082fc77561fd505d100d68db5d690a865c57700dc35b48",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dxomsexlb",
+ "name": "棕色塵埃2-帕萊特 奇蹟贈禮",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5755776,
+ "sha": "1e4cc768122457a1a5e6087e2195f6b5a12afcc13c51a2c70e8c01e41f5b17a8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:56.116Z",
+ "ver": 1,
+ "oh": "1c6b63fd07c4d109055b577170a882d69f3d40944814366b582fa91a1999f4e0",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
