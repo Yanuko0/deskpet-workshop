@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2vk28b5d",
+ "name": "棕色塵埃2-安潔莉卡 霓虹救星（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 14497313,
+ "sha": "35f3e6020fa18ba71172a76d74d47be1ab44a3657f5b884f4361484febcd446e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:59.906Z",
+ "ver": 1,
+ "oh": "4eb41599f514ac3383ecc85d9b648dff58e535fb2eeb0ad06313e28ce11e1e43",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

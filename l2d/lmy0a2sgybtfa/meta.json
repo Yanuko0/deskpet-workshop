@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2sgybtfa",
+ "name": "棕色塵埃2-安潔莉卡 墮落之星（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3916535,
+ "sha": "0ada25557c6ef8d2c505146737f8bbe3f2eaa710e7ab094867a10dc63787a1e5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:55.906Z",
+ "ver": 1,
+ "oh": "eda186b5687a1a04f5d0b8f6ceceac45187caa3e8408bea60d2d0914ed830e7c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

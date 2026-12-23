@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2eky55e4",
+ "name": "棕色塵埃2-傑尼斯 水上守護者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1760058,
+ "sha": "b4530cc067c78b630c0245b8cc2bb0e4589027e38fdf0936dc50a4d4d8bc691d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:37.906Z",
+ "ver": 1,
+ "oh": "e2bceab5052a82eb8066e8906409140b80eacce7d5bdc1074a7a359c2091d74f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

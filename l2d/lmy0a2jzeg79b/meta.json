@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2jzeg79b",
+ "name": "棕色塵埃2-辛西亞 酷寒中的熱氣",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2022945,
+ "sha": "24a39b4352da0a1469114484d3ad7c591c1652bfd2c912f04e5ade85c78757c0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:44.906Z",
+ "ver": 1,
+ "oh": "a109e6f284a8750f260c34e9c8c2dfbc608ed184824be8a906f2daddfe43f5f3",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

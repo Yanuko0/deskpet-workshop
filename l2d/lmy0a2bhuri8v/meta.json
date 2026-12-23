@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2bhuri8v",
+ "name": "棕色塵埃2-艾尼爾 酷魅兔女郎（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12679584,
+ "sha": "b4c1ecfa06bf39e8cd0d7cd244d52e62464d51a9b6a622dea75abc37a14860f7",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:33.906Z",
+ "ver": 1,
+ "oh": "64a02250cff28b213368e9cc645fcd8d22887658fd2803f2159d38cdb11caba2",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

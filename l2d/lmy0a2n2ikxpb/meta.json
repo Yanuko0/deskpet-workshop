@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2n2ikxpb",
+ "name": "棕色塵埃2-尤里 回歸偶像",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1675850,
+ "sha": "f3af36f520ad028f288d84aabb3342b54605625eb79f7cca153c836fb1687ebb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:48.906Z",
+ "ver": 1,
+ "oh": "17ac8f90af80c09b33f2f262ef60e418ec65d09e3ec7f592faae8eb8e2ee3ad9",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

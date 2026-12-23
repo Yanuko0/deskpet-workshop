@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2d1ebsiv",
+ "name": "棕色塵埃2-傑尼斯 羅賓漢",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1592416,
+ "sha": "f6ac227dc605f97d19ceff2e8bf75bd5f442ba42bdca4985c96f6be96f9696bd",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:35.906Z",
+ "ver": 1,
+ "oh": "e53143bca8314b8dcbadbe90ddd01125d4035b2b3f4e2ed2bc77497ef6378edc",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

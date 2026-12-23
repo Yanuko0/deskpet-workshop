@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2pdujfb6",
+ "name": "棕色塵埃2-尤里 永遠的吉祥物（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 18828018,
+ "sha": "ee624882c5d2eaa2e963b9bf5e904e18fa04f21b7d0a42864d86c80ba32fa54a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:51.906Z",
+ "ver": 1,
+ "oh": "d42a89f1cd1b5cca4730a6f3771c22650608bfbdfbc13afd59619eb8c9556728",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "尊爵不凡",
+  "整張場景",
+  "有語音"
+ ]
+}

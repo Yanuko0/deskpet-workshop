@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2fcqg61l",
+ "name": "棕色塵埃2-傑尼斯 水上守護者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13645728,
+ "sha": "b8894353d30e924a4bdaa994a57db36fe52e72e38873897890d62cc1944594bb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:38.906Z",
+ "ver": 1,
+ "oh": "0a28056b31418ec16da92010fe435ded0d0e9bb3520e46e17d98d617964e4686",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

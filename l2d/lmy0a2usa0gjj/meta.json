@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2usa0gjj",
+ "name": "棕色塵埃2-安潔莉卡 霓虹救星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2986873,
+ "sha": "ad5d8049a6713b37b834f8c87683223c9a85b3382d97bfc92040e000a53adde3",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:58.906Z",
+ "ver": 1,
+ "oh": "c2809cc161688eab37cd9594da382cb50a73028b663a7eaafa42a0a63322eca2",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

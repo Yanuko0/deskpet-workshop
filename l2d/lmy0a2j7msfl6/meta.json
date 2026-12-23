@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2j7msfl6",
+ "name": "棕色塵埃2-英格利得 卡迪斯的子彈",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1415121,
+ "sha": "9d3b589cba348b5ff041ffcbd6e6e488d8474dcc01561ed83c8cb2095e372d13",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:43.906Z",
+ "ver": 1,
+ "oh": "ea452d8547053c8e1345cae1c5b303f52e4ce095fce815bbab3cd05d7fe1befa",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

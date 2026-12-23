@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2aq26bvv",
+ "name": "棕色塵埃2-艾尼爾 酷魅兔女郎",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1837268,
+ "sha": "103d70ce1301c4b849d840a26cce784b8f8a78c21b22def6da7eeafadb90a140",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:32.906Z",
+ "ver": 1,
+ "oh": "9802174b6eb2134beb6c2eeeb5e266c4d099ae94b90fc4879ce95599bac68c60",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

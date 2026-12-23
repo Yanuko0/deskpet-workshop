@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2ho2yrds",
+ "name": "棕色塵埃2-安德魯 忠誠耿直的管家",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1694461,
+ "sha": "c7b4261ef4f2925449611dd1f6b0c87fcd7f36c8502166cce0bb8bcb2ac87a14",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:41.906Z",
+ "ver": 1,
+ "oh": "36b2a87e12e58b28df8a89740356c55e23b86e764e6bf96723a76f4e3f7fa157",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

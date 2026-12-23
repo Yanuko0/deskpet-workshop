@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2om2lyw1",
+ "name": "棕色塵埃2-尤里 永遠的吉祥物",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3951421,
+ "sha": "b2b839d9811be856283f9b57f2c7e8499f012d6f521b3ddabe5b3cb670d21539",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:50.906Z",
+ "ver": 1,
+ "oh": "57b0aac7d33008d75be7d380aa23242c4ed4298872791da252960c01ac1f55b9",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "尊爵不凡",
+  "有語音"
+ ]
+}

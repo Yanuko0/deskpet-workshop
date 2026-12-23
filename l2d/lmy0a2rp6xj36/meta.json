@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2rp6xj36",
+ "name": "棕色塵埃2-安潔莉卡 墮落之星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1878470,
+ "sha": "79bdd09bb9da11cfaadc2ff24ccccc320c88b168f1eaccf1acf2a17ab3641a32",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:54.906Z",
+ "ver": 1,
+ "oh": "4fa976b9b8bde0fd1ec81d8cdec6fda20daabab8ab8852349bcd50b7d727e7ab",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a29ya7up2",
+ "name": "棕色塵埃2-艾尼爾 B級偶像（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10294616,
+ "sha": "e97ce275ed7e56f79f53752f509e58fea94743372ed8ea1fa333e131ca88b573",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:31.906Z",
+ "ver": 1,
+ "oh": "39f5f65eff6cea4b99bf9fc561805fa7d46cc58d2dab3155b888e59b04c4f198",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

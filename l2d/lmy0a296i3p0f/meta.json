@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a296i3p0f",
+ "name": "棕色塵埃2-艾尼爾 B級偶像",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1390418,
+ "sha": "ad684268808061f4008678cfe95a01c46707458f35cd457dc6612fae895e8d03",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:30.906Z",
+ "ver": 1,
+ "oh": "f872cd7c2684440ffe592b9b3f76d8ac6728db9b272d4cfb1b393acf0a9b07ec",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

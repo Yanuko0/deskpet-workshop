@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a28eq2eux",
+ "name": "棕色塵埃2-艾尼爾 貫穿的魔弓（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9285912,
+ "sha": "2a480acb2deb4ba9f2ed2616a51d86b32145c8eeff5e1d2cf18718c6607856b5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:29.906Z",
+ "ver": 1,
+ "oh": "4689d63a2a24604c3f44e32f70677552f423aeb6d79caba8045b906a43cbac40",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

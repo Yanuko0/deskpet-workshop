@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2q5m3qc5",
+ "name": "棕色塵埃2-納羅達斯 無名道士",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1997867,
+ "sha": "a207184fcf9dfb4c2a4093b4f64a725a9206c32b6bec595c049b4796f18179fb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:52.906Z",
+ "ver": 1,
+ "oh": "4dc2c97311cf34b456c973a1f56719b7d6cc08bec476fad94202026225576e5d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

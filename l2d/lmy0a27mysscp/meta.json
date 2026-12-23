@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a27mysscp",
+ "name": "棕色塵埃2-艾尼爾 貫穿的魔弓",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2653169,
+ "sha": "203ae2b6a583553379945e8d7546341f08344164d732bb005ae003779e0ad606",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:28.906Z",
+ "ver": 1,
+ "oh": "b3e32fac48c413e2cdc1b626e0449286d3bcac0d883a630b80ca1a055a712ea1",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

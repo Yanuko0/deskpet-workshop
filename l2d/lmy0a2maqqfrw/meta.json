@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2maqqfrw",
+ "name": "棕色塵埃2-尤里 白雷（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13195235,
+ "sha": "107b523b4614b2fb5a60a3a7a500fb868e9d6927b6ce9e426af72d301f0027cb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:47.906Z",
+ "ver": 1,
+ "oh": "1f330e46954cbeff7256d26570ff075cfbede0003acc3bed0c8e0a41ce2cfc4b",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

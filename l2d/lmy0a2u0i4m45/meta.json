@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2u0i4m45",
+ "name": "棕色塵埃2-安潔莉卡 泳池派對（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5893486,
+ "sha": "eb04f076a9c08fdb4c8aca6a9765849f6d693378f9aebbbaa7d309e54884e8ae",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:57.906Z",
+ "ver": 1,
+ "oh": "2d521ab722843faf647beeadf7ade432aa0de0eb67571dc15576df51b3b9a528",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

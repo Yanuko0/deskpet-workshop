@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2wbug7kt",
+ "name": "棕色塵埃2-安潔莉卡 霓虹救星（緣之客）",
+ "desc": "三段互動，可以換道具：手、道具13。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 24210594,
+ "sha": "b4867d649caca30e160b702ac02a13ac4e0ea7af4a4c0a75a37a51f5d62ba96d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:19:00.906Z",
+ "ver": 1,
+ "oh": "c77d1c4399d1f5919b2bf4b46460959b94c3925873402ad1745abc6239e2d66c",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

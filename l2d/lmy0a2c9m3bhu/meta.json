@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a2c9m3bhu",
+ "name": "棕色塵埃2-達非 明月（緣之客）",
+ "desc": "七段互動，可以換道具：手、酒壺。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 24155030,
+ "sha": "11da6114b0389ccf8fb42a42bccab5762804e696ef2ef562a2b7f6392033080f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:34.906Z",
+ "ver": 1,
+ "oh": "7c3b445582050e5f4dd770f984987b52ad307b3b6e695b279ebf4b7e6ef67847",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}
