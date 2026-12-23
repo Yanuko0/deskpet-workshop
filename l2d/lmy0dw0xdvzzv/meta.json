@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw0xdvzzv",
+ "name": "棕色塵埃2-悠絲緹亞 血之貪食者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 6105265,
+ "sha": "42234468b09ce927913d737ee1c0847231d2493bfcd6af31546313b76f5b96ed",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:38.737Z",
+ "ver": 1,
+ "oh": "482544419ad995bbe25db9978c41cbbe258939678122d927a9c4fecff9e480d0",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

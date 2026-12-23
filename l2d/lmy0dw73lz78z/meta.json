@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw73lz78z",
+ "name": "棕色塵埃2-莎赫拉查德 魔法學校教授（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9734789,
+ "sha": "23d3690634d7338e36cb641fa5f56a4daab08cb353282d729bd912c022c4b330",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:46.737Z",
+ "ver": 1,
+ "oh": "2ac5857c9f06ee528f6e424143d756cd92156ea08c40b3d9aa210cc982cf9428",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

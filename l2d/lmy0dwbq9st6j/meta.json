@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwbq9st6j",
+ "name": "棕色塵埃2-莎赫拉查德 致勝王牌（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8748488,
+ "sha": "b713fc6921dac0040b79cd302c809205d3aac848a44735c35f824a73cd600e07",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:52.737Z",
+ "ver": 1,
+ "oh": "1741604b1d384f1fbcaf8f2c8130877ce0f3c30ed8a4c7e51f8cd7f7e8398fb2",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "尊爵不凡",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwkzlxqsh",
+ "name": "棕色塵埃2-黎維塔 奇蹟玫瑰（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 14324728,
+ "sha": "77bdf9be8a857b200ad6c92403b292361fd03b793ece552398e5a3ebda475100",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:04.737Z",
+ "ver": 1,
+ "oh": "7c45e3eb028deadf2d473d68c8285e68622918bfadcdf50f7e6b51eefe7b9bdd",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

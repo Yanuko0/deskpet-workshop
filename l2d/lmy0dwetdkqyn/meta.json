@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwetdkqyn",
+ "name": "棕色塵埃2-內布利斯 鬆散的救生員（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9284108,
+ "sha": "ce6a189571c2122d366d7aef0acd2c70ed27e539c33c71da2cc26d7ebc6e0ef8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:56.737Z",
+ "ver": 1,
+ "oh": "6494d2d42dd700f924fb77758482c6f75292f691985c1f960e09ab3a91675616",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwpm9mcrx",
+ "name": "棕色塵埃2-提爾 軟萌兔女郎（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7124856,
+ "sha": "9d7439a34dea1ab5d2db63316436738510a3e5373c54459094bd5a829e8b17e5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:10.737Z",
+ "ver": 1,
+ "oh": "e0ebb39839074b447438b05cc1d250a5fc7410ac21fe124b6c31750d8664f0f3",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

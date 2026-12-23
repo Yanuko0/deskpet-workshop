@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwe1lybd1",
+ "name": "棕色塵埃2-內布利斯 鬆散的救生員",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1740129,
+ "sha": "8aadff3ba17a9916b40d6678eea8a7c1508236b91c09273c0a3b448da38ece82",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:55.737Z",
+ "ver": 1,
+ "oh": "01422d772aed7ef91fd69864dca34bdc4378090df034d53f67cf594688aa5b56",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

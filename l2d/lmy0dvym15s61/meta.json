@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dvym15s61",
+ "name": "棕色塵埃2-悠絲緹亞 皎潔死神",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2504079,
+ "sha": "e9e3cf834a2af5361992cb9424a8ce1ebf34f4c769229499b1faa62adacec573",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:35.737Z",
+ "ver": 1,
+ "oh": "b9f86628791405eecd240b7c9146fe4d42ff658a6ee4b2f52ffd01971e812113",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

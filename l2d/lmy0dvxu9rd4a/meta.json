@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dvxu9rd4a",
+ "name": "棕色塵埃2-悠絲緹亞 血騎士（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8572861,
+ "sha": "673643fd0336fa2139b716a8f3c2917e9f65210a11bc6092667c358a74119ec7",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:34.737Z",
+ "ver": 1,
+ "oh": "581ef8f52d2f73802dfc5913ed432ee1e01e95a3ecb669b54d75b6b59de318ca",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

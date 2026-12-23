@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dvx2h8tgz",
+ "name": "棕色塵埃2-悠絲緹亞 血騎士",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1930019,
+ "sha": "7830d3a43847402c5c8fbf2021e631b49ad5996c636f055635fbe60babbe6c66",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:33.737Z",
+ "ver": 1,
+ "oh": "fbacd2af1882401fe97b17e745f25c42b3f8e81088da7873c05bf045c19858ac",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

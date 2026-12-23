@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwio960p9",
+ "name": "棕色塵埃2-黎維塔 溫泉管理者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1671399,
+ "sha": "3fca08b2fda14a82ae89d6078df42e15f5cfe51fe7d78796cb98b672a84dc8cc",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:01.737Z",
+ "ver": 1,
+ "oh": "d9c93923a013fd868eae954cab4ba071ad7abd23635fad7d62d9506a878bce53",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

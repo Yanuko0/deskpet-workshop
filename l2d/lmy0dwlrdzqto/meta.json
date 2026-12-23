@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwlrdzqto",
+ "name": "棕色塵埃2-黎維塔 享樂主義者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1811763,
+ "sha": "0e4ca78cfa5c8dc54cca34ccc0d10d04ba459bf2d9d9caf54553c705edf56d17",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:05.737Z",
+ "ver": 1,
+ "oh": "cd7f5d1219c3be98b4299de5a6fa3c328b939dd31373e328631cd3817d37c640",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "尊爵不凡",
+  "有語音"
+ ]
+}

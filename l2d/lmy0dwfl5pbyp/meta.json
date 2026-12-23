@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwfl5pbyp",
+ "name": "棕色塵埃2-內布利斯 幸運比基尼",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2907643,
+ "sha": "7937a5f0718c96e3a08caae13c0a0e34494dd597d96331a09b7851d3c514e934",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:57.737Z",
+ "ver": 1,
+ "oh": "836471a89bc217eb38278f6551f0134cf1c839d03c4c41ab683cc1dba04ddd2e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

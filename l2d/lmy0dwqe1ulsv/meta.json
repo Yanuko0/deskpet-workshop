@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwqe1ulsv",
+ "name": "棕色塵埃2-提爾 傻呼呼小狼",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2122528,
+ "sha": "0c159d26ba6260529248197f3dfbb3331ec522ef03e8ab9daae2ccfb70c958b9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:11.737Z",
+ "ver": 1,
+ "oh": "0d2716ab88b8a568782a33d3d30476acabed7eb6da52809ce4b0081c7019b8f9",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

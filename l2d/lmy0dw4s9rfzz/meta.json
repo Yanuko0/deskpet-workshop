@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw4s9rfzz",
+ "name": "棕色塵埃2-莎赫拉查德 蒼藍魔女",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1469075,
+ "sha": "c3550a75dcf8cc3f5fe324087075e85a165ce4da83fab113d41a662d724c2769",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:43.737Z",
+ "ver": 1,
+ "oh": "a7eb61e5a3b3c6e65a5f6a7d76cb039942f229e7001533673e6dc6addf00c350",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

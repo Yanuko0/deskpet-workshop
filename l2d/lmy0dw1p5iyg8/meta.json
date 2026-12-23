@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw1p5iyg8",
+ "name": "棕色塵埃2-悠絲緹亞 劍道社",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2868379,
+ "sha": "5614d92dfe35c67acdd0aae64eb3d0d086732772b9712b0bae19f49c5d0d83ed",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:39.737Z",
+ "ver": 1,
+ "oh": "3891db2c6e3106a077fc7526018b402bab96a8bc50b41aa7cdeb2028a451c8e6",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

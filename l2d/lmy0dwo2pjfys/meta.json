@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwo2pjfys",
+ "name": "棕色塵埃2-提爾 星光守護者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 14513710,
+ "sha": "14567fec5d272646c9d3ff7fcb2cdac847f91d0e75a45feadfe10436c97eb204",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:08.737Z",
+ "ver": 1,
+ "oh": "16ebbb26f076b65291a0fe1f53add54200a853c70c9a42d1236e17da8cb4eae8",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

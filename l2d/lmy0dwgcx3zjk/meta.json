@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwgcx3zjk",
+ "name": "棕色塵埃2-內布利斯 幸運比基尼（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10487859,
+ "sha": "63f65e8b9f5e2ab91b979d8f9f8936a455005f06bff3357d9b1ebfeac38a0630",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:58.737Z",
+ "ver": 1,
+ "oh": "a60946ea95767e16b4f41a2a4fb29d20f518daca4030165911d789aa80124955",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwjg1q6cm",
+ "name": "棕色塵埃2-黎維塔 溫泉管理者（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10093107,
+ "sha": "c503f4f5bf473bd3a99640c37334f94a883df235683f0c353f85c823664905eb",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:02.737Z",
+ "ver": 1,
+ "oh": "8e976d35c8a2e77304abc3f680a0b78b78eb1072c3da212496ca9b14288af78c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

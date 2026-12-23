@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw05lfeyj",
+ "name": "棕色塵埃2-悠絲緹亞 血之貪食者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1839855,
+ "sha": "8a50ba8c5b625df59dcdfec9279e41a45aac035317a83fe75ec233534b77dabc",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:37.737Z",
+ "ver": 1,
+ "oh": "0c43c083ca059026e807a1f14ebe7a7ec40890cd29df3c62d46ca8bc3783c41e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

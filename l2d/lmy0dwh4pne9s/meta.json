@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwh4pne9s",
+ "name": "棕色塵埃2-黎維塔 暗黑聖女",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2158590,
+ "sha": "cafc0be2de4ae280f5447aa7dc17f86d5b85246c9055c3af3d054e2f9412387c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:59.737Z",
+ "ver": 1,
+ "oh": "7405f17bd4d72826a496ab595653a47b95f291f5b2ba5800df0aafbf5a4a6274",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

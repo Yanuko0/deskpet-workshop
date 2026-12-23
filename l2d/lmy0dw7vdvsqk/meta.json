@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw7vdvsqk",
+ "name": "棕色塵埃2-莎赫拉查德 代號S",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2006739,
+ "sha": "a79e6247d23742c9491daf9bf835ebffbc0095b7732ed35017a27f2809703cff",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:47.737Z",
+ "ver": 1,
+ "oh": "f35af53dcd7e7c6ae854a8175b02fb8e2da175b85c0cc4a773097168bd19a874",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwk7tnq61",
+ "name": "棕色塵埃2-黎維塔 奇蹟玫瑰",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4078096,
+ "sha": "9490b2f0ff89fc52c7b2f54d9d9840d525ef0d599fa4d5d328a07b76b0ebea1d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:03.737Z",
+ "ver": 1,
+ "oh": "29f9209ba2a8196cc3f3f164efde5c3ef36c8f937fb10ee91ecad53cdcc43282",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

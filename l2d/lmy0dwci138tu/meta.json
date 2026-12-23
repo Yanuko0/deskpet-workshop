@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwci138tu",
+ "name": "棕色塵埃2-內布利斯 迷宮的門衛",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1252991,
+ "sha": "3c56330e39a1edeea8dd6880b28581dbb1441d4d45e99de181edc11f82420040",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:53.737Z",
+ "ver": 1,
+ "oh": "2b31873c7754d2c260c6ff3aff2bb464a20d15ccf3f78ef94aab0b34330a133f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

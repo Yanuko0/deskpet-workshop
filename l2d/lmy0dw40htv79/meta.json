@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw40htv79",
+ "name": "棕色塵埃2-悠絲緹亞 泳池派對（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3965909,
+ "sha": "0ada67c99e2faf371d8404cdc1ad0580042dedde4c1e500c8901c44a5f60f4a9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:42.737Z",
+ "ver": 1,
+ "oh": "2a47ca628c0968c3a937b4eb3de3b0e0a0704a385d5a6ac5bd82d90ab351d215",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

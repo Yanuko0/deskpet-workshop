@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dvzdtv6xh",
+ "name": "棕色塵埃2-悠絲緹亞 皎潔死神（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15631599,
+ "sha": "3c81b9ef824222d28452db6476cbca1e0e35ddde2618a09412f0ecf2b87ba89c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:36.737Z",
+ "ver": 1,
+ "oh": "9dca5f70ff1f7c4be98a45c1f9ae6aa7113815f145daca856a68fdd20ab52f6c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

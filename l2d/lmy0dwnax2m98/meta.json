@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwnax2m98",
+ "name": "棕色塵埃2-提爾 星光守護者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1961136,
+ "sha": "1308386f9bda146d5f6ed398548cabc73051947e1325ba5cd3377c402b6b82fc",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:07.737Z",
+ "ver": 1,
+ "oh": "15932511c7cabc04dc1bd185dc23c7d0d6ff96d61f104b2f03bade4cab916ef7",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

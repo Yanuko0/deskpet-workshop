@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw8n568hb",
+ "name": "棕色塵埃2-莎赫拉查德 代號S（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9814506,
+ "sha": "7acc62d25b446e138c7888c746ef68d1eef087ce411fedbd009e50fe5b0201b8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:48.737Z",
+ "ver": 1,
+ "oh": "0dbe58d32d87633baf80f80f050934eb3c528a2ae3f236e1e2b106ae159dad69",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw6bth517",
+ "name": "棕色塵埃2-莎赫拉查德 魔法學校教授",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2696823,
+ "sha": "88db6784098a5d8d11290e2048421f9667838e2f4c7db23907f096b06e4168ad",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:45.737Z",
+ "ver": 1,
+ "oh": "3e424bada6898a6cffd5bb7a96f37eb2b8f2514f3e608ad8173118003bae8750",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

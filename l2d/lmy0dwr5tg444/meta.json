@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwr5tg444",
+ "name": "棕色塵埃2-提爾 傻呼呼小狼（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13283074,
+ "sha": "bd700904e714661f31c7e6ef0aedb0a440a48f77ece077c2f8d35ac2efeb57b5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:12.737Z",
+ "ver": 1,
+ "oh": "27825cf6f5aeb4bdb7bbc02e8409269c84c91c0cc15a8cfb5f7256d4d20506d3",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

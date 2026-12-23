@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwhwhj5pb",
+ "name": "棕色塵埃2-黎維塔 暗黑聖女（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9550476,
+ "sha": "725087f69ca1eca6c77b4e4f1aaa4361507c7a62c7244fb94bbd6c71c3fd3eb2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:06:00.737Z",
+ "ver": 1,
+ "oh": "2e7f2246d43cca2dc7ecce0e2d9739cc308784dcb0764c0b803366796ed7e4be",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

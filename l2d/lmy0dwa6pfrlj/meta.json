@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwa6pfrlj",
+ "name": "棕色塵埃2-莎赫拉查德 泳池派對（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12598363,
+ "sha": "32cc1e211bf7813848df2ac32aa6033070b7ef90eae69f82d027081606c0486c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:50.737Z",
+ "ver": 1,
+ "oh": "bdfbd59c8896309e09faabf3f7c74ef2cb5e9bc341850041fd2aa3efd8fd216d",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

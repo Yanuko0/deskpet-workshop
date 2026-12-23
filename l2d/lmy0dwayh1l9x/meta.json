@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwayh1l9x",
+ "name": "棕色塵埃2-莎赫拉查德 致勝王牌",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1835822,
+ "sha": "ff077074c0670f92a1863e7917c719286c729b3183d00d3c2d0303d699662185",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:51.737Z",
+ "ver": 1,
+ "oh": "12073eb3ca5dbf9e58ecd1f61cc1687b600c46028f00e4c5c0f6302aa602b88a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "尊爵不凡",
+  "有語音"
+ ]
+}

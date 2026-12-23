@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw2gxlpoq",
+ "name": "棕色塵埃2-悠絲緹亞 劍道社（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13715828,
+ "sha": "1b09260b7243ec6be63c251e4082e4564f7f7bfeff584f3fe165281533fa95e2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:40.737Z",
+ "ver": 1,
+ "oh": "349a6287d3bf4a4e2b7c3f768fbdaa049ca910faaaf6a21e8b637feb61bd70e0",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

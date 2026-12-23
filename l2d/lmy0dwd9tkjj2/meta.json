@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dwd9tkjj2",
+ "name": "棕色塵埃2-內布利斯 迷宮的門衛（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8496486,
+ "sha": "8681137ddcccadfc062ef64d1894175800484ccd17b8f8d96add83dcdf38a2a6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:54.737Z",
+ "ver": 1,
+ "oh": "91dc209342c217432eb504304cfdc7444752b439d225c22a782c31e85dca1c7b",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

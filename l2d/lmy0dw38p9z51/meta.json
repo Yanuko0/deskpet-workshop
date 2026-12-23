@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw38p9z51",
+ "name": "棕色塵埃2-悠絲緹亞 泳池派對",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2397330,
+ "sha": "b3f4bc0122f6b19d2cdd0ec03b2a9075ad5f04955cca6e1977a5b143c11fd381",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:41.737Z",
+ "ver": 1,
+ "oh": "08629a019b3a286a0c23f37e548ad6a314ba0c191b35ef2fba86140beffed5ae",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

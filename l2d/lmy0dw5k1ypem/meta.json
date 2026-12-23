@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0dw5k1ypem",
+ "name": "棕色塵埃2-莎赫拉查德 蒼藍魔女（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8491965,
+ "sha": "d84ecdc2baa686882d7bae33d9ba8575b120b3468396f536aeebcb1834bf1da9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T17:05:44.737Z",
+ "ver": 1,
+ "oh": "460edabea9c205ba6193c0917e19270bf5e5fbb7687b0efe97314fdfdb5bef81",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}
