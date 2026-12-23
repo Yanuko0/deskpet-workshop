@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a65gt6p7d",
+ "name": "棕色塵埃2-阿奇拉 封印的欲望",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2902023,
+ "sha": "3147ef5a6215c6aa5bd9556c0481361dd3262a3eca617b86b9d33fe2998a7389",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:32.717Z",
+ "ver": 1,
+ "oh": "1a7c7d49fd1251d5dc717394910e13af00ac5352cce5320d43b7c480cee99732",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

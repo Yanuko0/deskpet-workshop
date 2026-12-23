@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a6av99vqh",
+ "name": "棕色塵埃2-弗雷德 盧戈守衛隊",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1628774,
+ "sha": "33bc91dd597aca4c4b469bc7602cb854ebee2aca8568adf2f76e8438da84184e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:39.717Z",
+ "ver": 1,
+ "oh": "d62a28fc59da2e6059b064fbacca0650c1be101a4f3e0b7e4423e2c004576e0d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

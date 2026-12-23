@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a6eq5gnc7",
+ "name": "棕色塵埃2-威格 帽T下的炸彈",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2329922,
+ "sha": "4dca9b6d5b4055352a254c1ac1cdb869cc0650615c1c727d7805053b92df0152",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:44.717Z",
+ "ver": 1,
+ "oh": "ecf0cd972a537119e8b12dd61e418a14799e3d2fc7858e0341101174d8ca5db6",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5vfpe47l",
+ "name": "棕色塵埃2-威廉明娜 冰雪女王（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15084245,
+ "sha": "fc6a82e1ddcc3b672528febb6e4b3906827576afd18f5b66baf71f762d989c37",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:19.717Z",
+ "ver": 1,
+ "oh": "0cdc404c0461a0c4629c4b18074bb868c233ff03840a6369a80c4d05e100278e",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a6d6l7hsg",
+ "name": "棕色塵埃2-威格 炸彈狂",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1722571,
+ "sha": "c2d4e4ef7745bbdf4c03db158244a692a3e12d43c8bd81846a14f5eb1b55682d",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:42.717Z",
+ "ver": 1,
+ "oh": "1419f6763f1ecfeb06297813a3483584d61756426f6ab0a44583b5eab3901236",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a6cet68py",
+ "name": "棕色塵埃2-雷南特 戰鬥醫師",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1826624,
+ "sha": "3b112f37a9915c07711d641681caca0b6d0c3dd408333e68daf6062ac1c9c2b0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:41.717Z",
+ "ver": 1,
+ "oh": "ea7b9ee00d5c405ac08216f6025a0a2163cc92185a47cb295bf5117e325eda48",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

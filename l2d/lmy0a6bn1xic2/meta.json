@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a6bn1xic2",
+ "name": "棕色塵埃2-莉西安 流浪神職人員",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1813990,
+ "sha": "f3fe504f5854d0a5e371e5d8143a9837241d53fc36a97cadcab1b5066df63e57",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:40.717Z",
+ "ver": 1,
+ "oh": "3440b7ff5da2a2e508a66ef7b2a0815fc3711513c80391d1ce2fee63e26cc4e3",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

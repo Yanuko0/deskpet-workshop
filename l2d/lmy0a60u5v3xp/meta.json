@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a60u5v3xp",
+ "name": "棕色塵埃2-馬莫尼勒 奇蹟海洋",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4719563,
+ "sha": "beaa03551ecbcfae78d6175415c705725cbdbfd3ca9f345cf7ec7739e43b41fc",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:26.717Z",
+ "ver": 1,
+ "oh": "1c1e0679494528a3979b92b14d07f43b72366eadb31a94c05fe9f0132a47e24f",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

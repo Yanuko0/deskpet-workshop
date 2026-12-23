@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a668l4d76",
+ "name": "棕色塵埃2-阿奇拉 封印的欲望（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15363597,
+ "sha": "e76bcddade287a2ed33d4300b7301b81507fb544854658437fadd32428d6dfe0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:33.717Z",
+ "ver": 1,
+ "oh": "9ab4eaa6a9e9566fefb90ebacc78f0f75312bba798c487a0c93ee5f2796e5bc6",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5t4dmfyk",
+ "name": "棕色塵埃2-威廉明娜 水上樂園女王（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10712726,
+ "sha": "48e4e2e13c5daf51840e681f27df2fd16dfc670ed921decb23092245f97b517f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:16.717Z",
+ "ver": 1,
+ "oh": "dfcdb0e979172af8311d082d77e3c2190da17f087e814077dcd5e38541d1dea8",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

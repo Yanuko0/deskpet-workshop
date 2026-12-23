@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a69bp7zqp",
+ "name": "棕色塵埃2-斐傑 聖誕主宰（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 14906446,
+ "sha": "a0531ac6adce922a8c09d1ebadc648a706b4466837f10fe05b2a4fa077a5c51e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:37.717Z",
+ "ver": 1,
+ "oh": "e75abe46ddfb3360ee45323b6726c442ff22b511ac0666ff3d7eac90df0809fc",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

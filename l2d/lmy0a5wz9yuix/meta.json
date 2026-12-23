@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5wz9yuix",
+ "name": "棕色塵埃2-葛拉娜德 淨化巫女（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11743049,
+ "sha": "5ca3f328af0630ebbf071db756fa7e86a31a213f178c880eaa96b20492ac1422",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:21.717Z",
+ "ver": 1,
+ "oh": "2cee0d84e803847514e91ca3795df75ef63d913f548043e3c092a19a11c854f6",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

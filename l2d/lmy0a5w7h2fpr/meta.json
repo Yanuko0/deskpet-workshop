@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5w7h2fpr",
+ "name": "棕色塵埃2-葛拉娜德 淨化巫女",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1955757,
+ "sha": "6c9b59d94edf149bbe1f5527fd106523e5df50e93d9ec63b9cebd347b7fd8caf",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:20.717Z",
+ "ver": 1,
+ "oh": "101571a21279455e425dd7b4527aadda76d13954bf8e89ef05191ae098084121",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

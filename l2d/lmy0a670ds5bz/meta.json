@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a670ds5bz",
+ "name": "棕色塵埃2-斐傑 背叛之夜",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3908532,
+ "sha": "3a0e636a02399fc462c7132ca0274dac16d8be22aab776ad75a7e51e2a9a8573",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:34.717Z",
+ "ver": 1,
+ "oh": "60ae2cef1b02a0c89adacb751d4ef4d6bddc9beea25318c6c055906202be71d1",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

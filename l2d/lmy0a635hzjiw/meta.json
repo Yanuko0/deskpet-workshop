@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a635hzjiw",
+ "name": "棕色塵埃2-馬莫尼勒 奇蹟聖誕（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 16154942,
+ "sha": "2aa5e21f25754d9d9f755812d44763e154ed41af0a94e8fd80a245b98026d29b",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:29.717Z",
+ "ver": 1,
+ "oh": "625f33a73998fccc1c5bec6a0827e2c1a08ae5fc479dbd77ee6d2d25e0a9854a",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

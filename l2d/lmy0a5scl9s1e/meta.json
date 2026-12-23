@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5scl9s1e",
+ "name": "棕色塵埃2-威廉明娜 水上樂園女王",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2305355,
+ "sha": "73df0a64b78c3b4952c3af9b1e87f0b9a5cdc792f35e4b40dfd40643bab24b2e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:15.717Z",
+ "ver": 1,
+ "oh": "127860e6ea711f056725b3f6eafa9eac9c9a320c72e5fe4d043d2e37196e3c4e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

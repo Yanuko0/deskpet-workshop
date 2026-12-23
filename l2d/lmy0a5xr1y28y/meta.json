@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5xr1y28y",
+ "name": "棕色塵埃2-葛拉娜德 葛洛堤女王",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1920324,
+ "sha": "807d631e1b9db873838ae84fb9f0e5daa919042a29c15b70e99fc5f12f72c6a0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:22.717Z",
+ "ver": 1,
+ "oh": "10daf9a398199652cb47e828c705ad4c056d9852e99fbaf2e5fc46d28c043468",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a62dp0bi8",
+ "name": "棕色塵埃2-馬莫尼勒 奇蹟聖誕",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4388039,
+ "sha": "ac0a937cab932c4cd6609cc581524cbdbde213fd4f3bd7cbb51348705c7846a8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:28.717Z",
+ "ver": 1,
+ "oh": "f208ec1740eff8df9bdb5eee1d97a54606f71fd1e59c54de195d68003b724ddc",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

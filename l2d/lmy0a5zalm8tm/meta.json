@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5zalm8tm",
+ "name": "棕色塵埃2-馬莫尼勒 死亡之夜",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3933887,
+ "sha": "93e9a66c98e91d5b2a6bd8d7afdf511125cdfb0b3149160e6cbccf37f0cbe4b6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:24.717Z",
+ "ver": 1,
+ "oh": "4665832874f446b92809b4e0f75aebaa3f4be7c06a7dd1551727abccbfa2927c",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

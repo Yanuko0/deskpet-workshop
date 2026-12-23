@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a68jxgh8a",
+ "name": "棕色塵埃2-斐傑 聖誕主宰",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2133233,
+ "sha": "c1c90b71584822e4086c194061f30dc4f0abed0da42e51d8f502237147747dce",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:36.717Z",
+ "ver": 1,
+ "oh": "8971df3934cbff302ce3ca37bcdd5043c1140e1cb57dc0609bc5b61453f1a01b",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

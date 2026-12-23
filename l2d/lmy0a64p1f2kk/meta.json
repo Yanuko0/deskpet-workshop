@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a64p1f2kk",
+ "name": "棕色塵埃2-阿奇拉 戰場猛獸（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10967513,
+ "sha": "164a1bde880c64c5ba29b0477d83b26061353e5f3988e5631694edc4cd24857c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:31.717Z",
+ "ver": 1,
+ "oh": "186f7d676da4b19085e9760018c2db575e112b4b569db05dde1bb6335929dcde",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景"
+ ]
+}

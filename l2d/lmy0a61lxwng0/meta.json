@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a61lxwng0",
+ "name": "棕色塵埃2-馬莫尼勒 奇蹟海洋（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15184055,
+ "sha": "fdcde40162ebab85ebcb29c97ba5aebaeae7772c311d0c3708de1be41caa524f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:27.717Z",
+ "ver": 1,
+ "oh": "d16ca192c54acfd66370b2a3392d954a0855f3b69884ff424f5d4199a0e24c4f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

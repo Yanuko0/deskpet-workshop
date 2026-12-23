@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5yitmcie",
+ "name": "棕色塵埃2-葛拉娜德 葛洛堤女王（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10990231,
+ "sha": "df2ade300d753c25725d62037496002a232eae74e22a06c478dad1e48ab90b9a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:23.717Z",
+ "ver": 1,
+ "oh": "2b300ef715d439a7788d5595ddf81d89e7fad4a94333e3b4347e8be60bb3ec3f",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

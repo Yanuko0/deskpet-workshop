@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a6dydua8r",
+ "name": "棕色塵埃2-威格 炸彈狂（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11615405,
+ "sha": "7502d8ad70c2ea4e7a865ece514fdcb28b74418141e4412fb3745b304768231e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:43.717Z",
+ "ver": 1,
+ "oh": "4e6ea17957c9af3aef3fd06ad274b5de478f72bd56610957186729460c0a8e5e",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

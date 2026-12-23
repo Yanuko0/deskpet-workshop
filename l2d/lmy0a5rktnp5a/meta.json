@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5rktnp5a",
+ "name": "棕色塵埃2-威廉明娜 鋼鐵君主（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12698388,
+ "sha": "d6ff8c1ff3be97242371b1f3a49f88ecdaee839c1ee1772f0e0e86921d047dc9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:14.717Z",
+ "ver": 1,
+ "oh": "1e9f1d5c3ce53cafce0c0a913b6807ed10a1c5d9b0ed2c9249f1759223f3f7d4",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5tw50lq7",
+ "name": "棕色塵埃2-威廉明娜 水上樂園女王（緣之客）",
+ "desc": "六段互動，可以點、可以拉（韓文語音）。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 19861404,
+ "sha": "07a423a469e72f16cc6ba90d344fafa85fbd3203939358a9a2a89679f248eb16",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:17.717Z",
+ "ver": 1,
+ "oh": "c0bea1a3c9ece541938f6d9a8b902f8743c69918631d4e94a3eff391a41b6e42",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

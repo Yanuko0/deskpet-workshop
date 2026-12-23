@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a5qt1bocm",
+ "name": "棕色塵埃2-威廉明娜 鋼鐵君主",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1527713,
+ "sha": "31c7cfa5c007180b1f812c57ebff61697795d383d190b5f5ef0742343d39d853",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:13.717Z",
+ "ver": 1,
+ "oh": "672698af3bf9ecdd0fe3453722393e2f0318508aab78999de30a31e1b815ca85",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

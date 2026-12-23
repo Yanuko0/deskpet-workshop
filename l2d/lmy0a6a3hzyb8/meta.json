@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a6a3hzyb8",
+ "name": "棕色塵埃2-君特 盧戈獵人",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1440201,
+ "sha": "2dad2d3a74dc32840987cf85e263289a533caa43c0473ce2a43a0ce61a7c5bb1",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:38.717Z",
+ "ver": 1,
+ "oh": "dce2e5edca86227e0e4ed687ba7025359ab34f0728a89c3e7690d383e097c4af",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

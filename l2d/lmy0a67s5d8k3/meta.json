@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a67s5d8k3",
+ "name": "棕色塵埃2-斐傑 背叛之夜（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12055044,
+ "sha": "51a681cf2d42cc3e572ffce46394b44cb3a8e7609a216b86aeeda852a69ed376",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:21:35.717Z",
+ "ver": 1,
+ "oh": "13b7ab515e879ee1791f9cc46f98816605c4acaabc162db21c2bd885439ea602",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}
