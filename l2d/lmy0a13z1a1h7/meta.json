@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a13z1a1h7",
+ "name": "棕色塵埃2-艾瑞克 劍之毀滅者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2510967,
+ "sha": "5f0ff2f5868182c2b0f4804e5e5f9ee10460f1760149fd123493b6c9eef7e962",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:37.501Z",
+ "ver": 1,
+ "oh": "2184963017aa7a5ae5244e050eb6431290a434b57aff7f3b4f2529284515b8a7",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1hv15y3x",
+ "name": "棕色塵埃2-拉菲娜 遊戲社（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9469568,
+ "sha": "ffe09543b2fcf42d089bd805570c3dcc173d3109ae380dd62e7b8ab98c72cd31",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:55.501Z",
+ "ver": 1,
+ "oh": "2ed5533d43bed6ab21728fbc9655edd9822f911628e07223d7d7a7482d5a1010",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

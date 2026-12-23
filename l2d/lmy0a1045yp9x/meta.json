@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1045yp9x",
+ "name": "棕色塵埃2-山城戀 無限宇宙之全一",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1759886,
+ "sha": "c0db08522093074695566061e7a12bc0dd5805018b27ae82233f2dbbf0bfb7e6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:32.501Z",
+ "ver": 1,
+ "oh": "f2fb187ea5469f8994a7fb1844736a36c54f50e07d2a32c04dbe0d5674b39e52",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

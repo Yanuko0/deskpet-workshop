@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1ot1e3ou",
+ "name": "棕色塵埃2-海倫娜 閃耀新星（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8673590,
+ "sha": "cb30568f3e6c44c7f5d5ab8b3de2ac33129da747f2d4b818223ec9053a7bc334",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:04.501Z",
+ "ver": 1,
+ "oh": "6d2ac3a5ad14a7a5bb48d970611a9a3ff4bc98401c037765234a57454a4c8a24",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

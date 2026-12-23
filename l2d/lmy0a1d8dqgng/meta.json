@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1d8dqgng",
+ "name": "棕色塵埃2-萊克莉斯 安卓女王（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7195021,
+ "sha": "cc88a2a8786bc8e0fb9855b1bb9c0391cf0581bb21c10111154ebdf4604ea1e1",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:49.501Z",
+ "ver": 1,
+ "oh": "2c59f5eabc16f6e64730b13d258fd2eba74ffbccb6b36eba29ca13b7d7c7ac4c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

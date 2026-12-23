@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a15ile13s",
+ "name": "棕色塵埃2-西利亞 大魔女的後裔（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 6489249,
+ "sha": "1ff2444ff3dcea8e92fd887bcd557e5768df440deb51d4fd829b51a6d6704395",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:39.501Z",
+ "ver": 1,
+ "oh": "aaf4abcec90c7d70a1d0dd1c68a8f810520ad9edf829a978f206aba759ca32a9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

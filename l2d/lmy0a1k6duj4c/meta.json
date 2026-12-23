@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1k6duj4c",
+ "name": "棕色塵埃2-海倫娜 頂尖偶像（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7558283,
+ "sha": "254940ad6bae80b4de56d018eeebb54ebe309592ba5cc7c1e58846c87225a3d5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:58.501Z",
+ "ver": 1,
+ "oh": "82d8077b5fb4ecbc2cbd9b18ac451ae2ec8e5d9d6fff20054505e26d408a118d",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

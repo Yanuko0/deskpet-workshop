@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a0zcdopiu",
+ "name": "棕色塵埃2-出雲天花 特別外出（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11807927,
+ "sha": "f2acf2d0b8652b046549c1046f9e4a3bfc7e14aa9760fb285d310d218566a44a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:31.501Z",
+ "ver": 1,
+ "oh": "d3a6c3f7b3fb63fe4a6d4d37e33638ccfb08b7fbd3d939281b022234c19f3f43",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

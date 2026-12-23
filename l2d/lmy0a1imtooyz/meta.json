@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1imtooyz",
+ "name": "棕色塵埃2-愛麗潔 代號O（緣之客）",
+ "desc": "二段互動，可以換道具：手、畫筆、按摩棒、鞭子。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 15323767,
+ "sha": "b1b1c9265a3a1db7c6168e9515cc02e6edc47951d2f79b4643592adf81bc97e8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:56.501Z",
+ "ver": 1,
+ "oh": "6238ea6e0b8e9a7546934b3982c512643508db495f0da37f82d4b3cc533e4c70",
+ "tags": [
+  "棕色塵埃2",
+  "緣之客",
+  "多段互動",
+  "可拖曳",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a18lp5b15",
+ "name": "棕色塵埃2-安娜塔西亞 和藹的女僕（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 5756537,
+ "sha": "7b44ce5bd5140508ff5b391046a9d2fc8f56f02c82142bb7e527840eed50d091",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:43.501Z",
+ "ver": 1,
+ "oh": "8166a3bf86fc7cbd72fa49d15a8b2953cfdc4d1cbc3aa3e49bd0169a252c28ac",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

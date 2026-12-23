@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a0ykler5c",
+ "name": "棕色塵埃2-出雲天花 特別外出",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1869708,
+ "sha": "9c25b6c97145115c6fef4ce10b38ea816c5fc12a85e3f710c20046cdc43d6c96",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:30.501Z",
+ "ver": 1,
+ "oh": "a220d8d116bf3a014475ccec3fc330f965e2f374c93d64f358be3a3c6b83c8b5",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

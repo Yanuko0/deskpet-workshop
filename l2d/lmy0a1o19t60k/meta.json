@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1o19t60k",
+ "name": "棕色塵埃2-海倫娜 閃耀新星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1527165,
+ "sha": "d6e72f27c65c89dc35b96d3b1b15452c51e7738aabed5643e6015821ec3515db",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:03.501Z",
+ "ver": 1,
+ "oh": "33f4186ee05836dba96c103fdb1389d8a71b398f967d1495ac9e9d0d8fe51352",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1ax1ealp",
+ "name": "棕色塵埃2-萊克莉斯 殺人娃娃",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3086891,
+ "sha": "82c7cbff9e4f11372d748a228ddd293e3bbe07431dfeb08f025e82aea684de9e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:46.501Z",
+ "ver": 1,
+ "oh": "18cabe2a01bc5db0d4db784f252604f488fd65e7f296c9db9a35264fe5ff3341",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

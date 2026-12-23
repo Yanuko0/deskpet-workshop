@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a11npto60",
+ "name": "棕色塵埃2-山城戀 主僕逆轉",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2437202,
+ "sha": "3b7b8d8c4daa08f2b65ab5e84a141a843093ed73854053f9a4a450e1e2160c95",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:34.501Z",
+ "ver": 1,
+ "oh": "ced0860a41c55f55f16f879a055052cbc7c4800e14e6768c72aca2f8ba1b7fe2",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

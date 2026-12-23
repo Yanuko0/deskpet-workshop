@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1mhpn827",
+ "name": "棕色塵埃2-海倫娜 客棧暖陽",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2666150,
+ "sha": "0af4a46d371a97295523e020c0d4d7cf88769958d2c8ddafe99877221feb3fdf",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:01.501Z",
+ "ver": 1,
+ "oh": "0dd8888bcedeb25280846d55227c0cf2ab06ca0e22fb35da57b6f7d98bb6eb4c",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

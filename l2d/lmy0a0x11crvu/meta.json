@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a0x11crvu",
+ "name": "棕色塵埃2-出雲天花 天御鳥命",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 3073156,
+ "sha": "e1310130bbde10c986e558755a69230b58d193402f3733591f469184c74b42d9",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:28.501Z",
+ "ver": 1,
+ "oh": "d9da0024e8a61d7f887c6fb306c10a5798c96ab5a1ed7028a21643a3acf9ce0b",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

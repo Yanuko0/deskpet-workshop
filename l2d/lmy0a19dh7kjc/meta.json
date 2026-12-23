@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a19dh7kjc",
+ "name": "棕色塵埃2-安娜塔西亞 火之塗鴉",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2729638,
+ "sha": "3c5bca98561051fc04edb8bf36e17335fd87e30c2bafcdef5dd12daaca489c8e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:44.501Z",
+ "ver": 1,
+ "oh": "b0048a6e54dae156b1fc020f2e775a91095ac01b41c1cb6d5b5a345f92dfc006",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

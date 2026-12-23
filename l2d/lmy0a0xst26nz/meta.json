@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a0xst26nz",
+ "name": "棕色塵埃2-出雲天花 天御鳥命（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12904254,
+ "sha": "9cf276b2e2e8a78aa6a84586aec25d9aa58ea1a00ce86a3a9c13fc75b957a11a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:29.501Z",
+ "ver": 1,
+ "oh": "05ed3d8b495650778ae14e1fc492cfd710fb1012f444f3b01c1988390ea4ed7b",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

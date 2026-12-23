@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1erxj3xa",
+ "name": "棕色塵埃2-拉菲娜 鋼鐵引擎（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 11430211,
+ "sha": "166d4f2e261980301f1977b4df543cb461bf9a45da3af829ce44905f203957d2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:51.501Z",
+ "ver": 1,
+ "oh": "bf60257c13236ae92e0051151e325ff83e985ef481e6cd84b6c37a6aad70ac95",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

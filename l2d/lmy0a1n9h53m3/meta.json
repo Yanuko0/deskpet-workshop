@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1n9h53m3",
+ "name": "棕色塵埃2-海倫娜 客棧暖陽（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 16323809,
+ "sha": "4e24e355b4dbd743f6802c11370dc33ea668faa1312fcfb9a8d34b56a94ee42e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:18:02.501Z",
+ "ver": 1,
+ "oh": "32d9553802fbaf4d83a7a5b212f4f01dd4424b2285b9990470c518e0d3a4b2da",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1725dm45",
+ "name": "棕色塵埃2-西利亞 化裝舞會兔女郎（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8169380,
+ "sha": "2ae2d2d2ce3527da2264d470b09029fde90a9741760347ff19d873d18812b810",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:41.501Z",
+ "ver": 1,
+ "oh": "da9e4adb94bb03dc3f41fc7f24ed4e9821e5a36b500e0a733b691281be722bd9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

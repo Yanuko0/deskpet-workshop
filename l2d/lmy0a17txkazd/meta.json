@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a17txkazd",
+ "name": "棕色塵埃2-安娜塔西亞 和藹的女僕",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2776231,
+ "sha": "056fecae4a8bc5278269925785615d9cbed29070df728d5d3b6f78213fdc1ff6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:42.501Z",
+ "ver": 1,
+ "oh": "e9ca550a51068bff284fa80319904251984e50647ca7fa62b12cec21ddc1c8d7",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

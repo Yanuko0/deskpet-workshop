@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1h390rd4",
+ "name": "棕色塵埃2-拉菲娜 遊戲社",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1548021,
+ "sha": "57791711bf1e3b54b56c8409987f698391853e7e09bf1d2f165c5b6d9637dc4a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:54.501Z",
+ "ver": 1,
+ "oh": "953d13f7b9741b698930a7934446d87839b2aca5cc56c4b4ef3bf5ca2ceaf443",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

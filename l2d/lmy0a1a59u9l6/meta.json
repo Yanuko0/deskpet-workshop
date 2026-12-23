@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1a59u9l6",
+ "name": "棕色塵埃2-安娜塔西亞 火之塗鴉（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 8529705,
+ "sha": "d29bf934b6dec9143644e2e3042347e2416d47677fdedc8ddd1a2cce429d2eb8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:45.501Z",
+ "ver": 1,
+ "oh": "8951e0ba13923779cce8ecd360405b4cb16dc896c2c6db8df9fef1fc3be41c56",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a10vxf5j4",
+ "name": "棕色塵埃2-山城戀 無限宇宙之全一（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 13272616,
+ "sha": "abfe8feacfd30b40208442c6b041f78a453082bf4a67746f3cca9d3dc0572969",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:33.501Z",
+ "ver": 1,
+ "oh": "d8d4bc8b27cdbdf32ce37f9745616bee187ab190c3c97b1b2f1471a0fa2db48c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1jelxats",
+ "name": "棕色塵埃2-海倫娜 頂尖偶像",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1634625,
+ "sha": "60da40c264927b7432675a8d3c59cf18d07fc43bd11dbe92fa744d4f60b5d4f2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:57.501Z",
+ "ver": 1,
+ "oh": "a8d8b8c7eae197c7e3b12d795ed8397642690f96f97383d03b0a09cd53beb566",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

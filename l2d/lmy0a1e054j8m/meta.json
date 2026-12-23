@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1e054j8m",
+ "name": "棕色塵埃2-拉菲娜 鋼鐵引擎",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2801589,
+ "sha": "d0fba2e09dd8d06cf8502c1605e7b63ba4981b6136acc9cc3d4a32ee6b9fac91",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:50.501Z",
+ "ver": 1,
+ "oh": "6cd467f44cec7102427ab2608e06d2c51bea9001e169711a067cdd7cd3b0384e",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

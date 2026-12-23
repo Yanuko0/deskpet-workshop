@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1379k848",
+ "name": "棕色塵埃2-艾瑞克 毀滅之星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2581068,
+ "sha": "15a69810f8490deda42a5ce9a5f48606ad3f9136207c468d2d8225f9ef38245f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:36.501Z",
+ "ver": 1,
+ "oh": "65086c708d67dcada6895a9d5abd179e70eb0f7d32a8a60dd7547d85308cce6a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a1botgjoo",
+ "name": "棕色塵埃2-萊克莉斯 殺人娃娃（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 9453738,
+ "sha": "2abf1bba8aadfe67e90ad72bb184ea83dfbb1d785566547c5a12193586688665",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:47.501Z",
+ "ver": 1,
+ "oh": "50ea21d1b6cc2495eb08787fd83a3b3f4399ac3cb9b2a6cf51ea9718e62cfb51",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

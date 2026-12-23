@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a16ad1ggx",
+ "name": "棕色塵埃2-西利亞 化裝舞會兔女郎",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2196284,
+ "sha": "e9b112b80efe9622f8ce801be4da901ef39a8464307f6a1e0fd50ab465df31f0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:40.501Z",
+ "ver": 1,
+ "oh": "26abed28c9f920d71b617f825bb817ad54ab115839d4c4aafa63901e4a5ad45d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a14qtlqos",
+ "name": "棕色塵埃2-西利亞 大魔女的後裔",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1845537,
+ "sha": "433495922e046bd617d3253b39544724b0e1659844398e0abc4f2f89b08d7e2c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:17:38.501Z",
+ "ver": 1,
+ "oh": "54dea0012190f3af3f3ddd1dc7ae836e4264d9ac91337f48495a28cdb2741b48",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
