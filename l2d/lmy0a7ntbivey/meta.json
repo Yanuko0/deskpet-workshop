@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7ntbivey",
+ "name": "棕色塵埃2-阿里內斯 活力的祭司",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1210732,
+ "sha": "fa6cf1651b200ba5d43a5caedc741b87f71e85c5df4f88f0d782875dc50d70a3",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:43.151Z",
+ "ver": 1,
+ "oh": "9ff386f74a0dc762807cb0aa36013e5bddd0476db3bb246dd62217b968aa010d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

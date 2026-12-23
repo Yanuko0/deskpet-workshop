@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7m9r7t83",
+ "name": "棕色塵埃2-比阿特麗絲 部族的大戰士（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12549154,
+ "sha": "b961cc52f1db2d8c679e1975b081bae36b0d78600eb67274548c6038b3c3886f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:41.151Z",
+ "ver": 1,
+ "oh": "cf798472f7b8c0951beace21e78934cc225819ce758566a69028cced9f468f1c",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

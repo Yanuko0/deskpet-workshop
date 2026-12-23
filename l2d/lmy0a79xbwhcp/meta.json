@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a79xbwhcp",
+ "name": "棕色塵埃2-傑登 漫畫研究社",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1945464,
+ "sha": "2cfa2e3348fcd5f9d1489f8ff5750946fbd419aa9c47b5ab72dc6db072c246c6",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:25.151Z",
+ "ver": 1,
+ "oh": "762b7258514c15c113c4c7f0be8cdccba90d6b552f7598b17807bbe5f29683b2",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

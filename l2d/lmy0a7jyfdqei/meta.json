@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7jyfdqei",
+ "name": "棕色塵埃2-莉茲內 小獵人",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1025115,
+ "sha": "505eef10084ad4c928eb8d2b61b374795f0c0b1ae6ab40dc8311c4f82bba3ff8",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:38.151Z",
+ "ver": 1,
+ "oh": "c98263418c684320a2cfc7df991283dc04db8d583089b0f97a5b59587adf1c8a",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7bgvx70x",
+ "name": "棕色塵埃2-艾瑪 學校女王",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1718837,
+ "sha": "e52504fe4c7588e32b073c2f7b6a7e5a4ecb59943e89d8c5e0decb3eadc0c23c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:27.151Z",
+ "ver": 1,
+ "oh": "31f4685f247315723a98f3cb64c8120b7de829d73edcf1eced82f2c5775eee50",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

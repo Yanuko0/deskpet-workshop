@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7n1j6bs4",
+ "name": "棕色塵埃2-瑪麗亞 大魔法師",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1747002,
+ "sha": "38a9aab13b7ecf49fe10596da0f718df78da1e25e41363bf1230975086871bc2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:42.151Z",
+ "ver": 1,
+ "oh": "a51167cdb0cf5d93b3cb570445722bce7c88404cb23744865c2b03e55de6ecb7",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

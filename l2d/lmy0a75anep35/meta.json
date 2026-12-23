@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a75anep35",
+ "name": "棕色塵埃2-賽爾 惡魔之女（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 4452781,
+ "sha": "57c72ad1a648313266ae7107dfc2fa81195ab1fbd701bb17862186c9e07576c2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:19.151Z",
+ "ver": 1,
+ "oh": "a3ff8c2aea181826bd901bec6bb1fd38f530759c2484941483abe97691da1382",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

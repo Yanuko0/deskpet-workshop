@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7kq70ibl",
+ "name": "棕色塵埃2-莉茲內 小獵人（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7256317,
+ "sha": "4fd09495630c0b98463878a259e75f54d16936d132ce7343071be5c0a7a309cd",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:39.151Z",
+ "ver": 1,
+ "oh": "6bcfaafdb06e3688328d44ad7157f623753691b3f0cd361c218dcf5046b288f9",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

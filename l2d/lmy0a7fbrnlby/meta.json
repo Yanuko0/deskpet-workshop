@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7fbrnlby",
+ "name": "棕色塵埃2-西利亞 詛咒之星",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1778497,
+ "sha": "5cbcd8ecd8bee4111f35d77311b8579256409f993e7dfdeb72306ffe25ec84a5",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:32.151Z",
+ "ver": 1,
+ "oh": "7b0c0b5a8ff748a31fc0dbc06deba7bc98ac213c66151d6695f7d19873dbf40d",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

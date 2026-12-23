@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7lhzg5xt",
+ "name": "棕色塵埃2-比阿特麗絲 部族的大戰士",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1303953,
+ "sha": "55b53802a2b0de7ad3e96f9ebb2d4b713913d7c09dbaab95ea30a2ee7c46e534",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:40.151Z",
+ "ver": 1,
+ "oh": "c5ed2c334a1bbf182ff3b8474d9c2bc54a75c92f519e0ca94e2b43d421d4c680",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

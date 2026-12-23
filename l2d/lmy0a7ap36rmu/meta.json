@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7ap36rmu",
+ "name": "棕色塵埃2-艾瑪 難伺候的問題學生",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1698623,
+ "sha": "5d1483325360c6b236f20d399441e0ad8533e1bf8b8e9bcee64d12db962b3b30",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:26.151Z",
+ "ver": 1,
+ "oh": "bda6cb6be87edc48834904f06061719450f6b4af8d0adc99b0b67615365cabb2",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

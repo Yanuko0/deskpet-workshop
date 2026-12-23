@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7d0fopc4",
+ "name": "棕色塵埃2-莎美 和藹的學生",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1658187,
+ "sha": "f5cf904a8b94242116715338bdf68a35b8a17219f6b6167d0f04270f12a4506e",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:29.151Z",
+ "ver": 1,
+ "oh": "fdc3d4dedb8dfedb8f94f31f604915cb6ac1c2b25d337c53899026226afe214b",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

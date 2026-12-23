@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a78driu3m",
+ "name": "棕色塵埃2-賽爾 新進員工（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 10520884,
+ "sha": "f9821e8e16127893fea9963f2cd76ea214981e57c780ead75a141c74e8225ff2",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:23.151Z",
+ "ver": 1,
+ "oh": "b161f992a2dcf95ee04a2a3c23434f02f504d958efef17d69dc6a640a6330679",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

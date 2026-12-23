@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7j6nimtg",
+ "name": "棕色塵埃2-黎迪雅 實習槍兵（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 7553388,
+ "sha": "88f50f242356bdafb92ee34a88d8adf9e6bd2a12f17925fdfb24f32b16b64510",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:37.151Z",
+ "ver": 1,
+ "oh": "684fb6511807d5bee41b2b6200b07aab61cd8b6e7045b654aa4a59e3dc3c75c5",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

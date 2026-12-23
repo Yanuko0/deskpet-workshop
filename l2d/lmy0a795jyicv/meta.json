@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a795jyicv",
+ "name": "棕色塵埃2-傑登 美少女信奉者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2273684,
+ "sha": "65e9399da5be6b170f3efd55082886c7844ed963a8aa9979183e94e90d17646a",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:24.151Z",
+ "ver": 1,
+ "oh": "c2fe98564c4183c9d5e15045400c565025c806353a68ad5d9d6e58dea698d5b4",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

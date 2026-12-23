@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7ievhc7h",
+ "name": "棕色塵埃2-黎迪雅 實習槍兵",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1100771,
+ "sha": "6acffb84cb8e755a897f43ee23ba0d6c2aea4d2ad42d13f6b9ac811d3717bb5f",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:36.151Z",
+ "ver": 1,
+ "oh": "9507989a93f6507bb8f52cd1611e1bfea8898609e8fd68093cf2bd0a79b5a874",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7hn3sers",
+ "name": "棕色塵埃2-卡森 傭兵騎士（技能動畫）",
+ "desc": "整面的技能動畫，點一下重播。要先把桌寵更新到最新版",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 12576968,
+ "sha": "565c866b80701fbe7f5d1f646e866c02408f13b57d8d10879176f7df008e3cd0",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:35.151Z",
+ "ver": 1,
+ "oh": "19fbcc8dd479cd9515317a47afb141ea6e11dedc3632cc3aefd6a7d758cbf0fe",
+ "tags": [
+  "棕色塵埃2",
+  "技能動畫",
+  "整張場景",
+  "有語音"
+ ]
+}

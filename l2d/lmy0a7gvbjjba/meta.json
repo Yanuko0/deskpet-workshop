@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7gvbjjba",
+ "name": "棕色塵埃2-卡森 傭兵騎士",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 1739840,
+ "sha": "66e93625f185344c1430cf1c4f0c3dc455da208bfae48e1dbc9d28909e67f63c",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:34.151Z",
+ "ver": 1,
+ "oh": "5171cfdc6df86ed8433bfb54e4daddd45a93ad5215b026a50c25bcd4eb08a786",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}

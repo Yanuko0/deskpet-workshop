@@ -1,0 +1,22 @@
+{
+ "v": 1,
+ "kind": "l2d",
+ "id": "lmy0a7c8nc80m",
+ "name": "棕色塵埃2-莎美 溫柔的解放者",
+ "desc": "立繪，點一下會說話（韓文、日文）",
+ "thumb": "thumb.png",
+ "spine": true,
+ "v2": false,
+ "bytes": 2007777,
+ "sha": "de55089b527097504d0715594b71666da3ee69be2dd145e323992427adfd4f80",
+ "lic": "© NEOWIZ・GAMFS N（棕色塵埃2）",
+ "by": "myssal/Brown-Dust-2-Asset",
+ "at": "2026-12-23T15:22:28.151Z",
+ "ver": 1,
+ "oh": "df20d3110d1241ba72fe5ad0a13235e93feb38d9f913d78e230fee733df7fedc",
+ "tags": [
+  "棕色塵埃2",
+  "立繪",
+  "有語音"
+ ]
+}
