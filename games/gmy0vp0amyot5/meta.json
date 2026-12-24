@@ -1,0 +1,17 @@
+{
+ "v": 1,
+ "kind": "game",
+ "id": "gmy0vp0amyot5",
+ "name": "波浪理論",
+ "desc": "學習波浪理論",
+ "url": "https://wave-lab.baredragon0.workers.dev/",
+ "thumb": "thumb.jpg",
+ "by": "立瑜",
+ "at": "2026-12-24T01:24:04.437Z",
+ "tags": [
+  "模擬",
+  "股票"
+ ],
+ "ver": 1,
+ "oh": "c3298de83a7f98db3377973b9ffb7c27785821ae1449fa9ee89affb2299c0545"
+}
